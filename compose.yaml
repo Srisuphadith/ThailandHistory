@@ -13,8 +13,8 @@ services:
       build:
         condition: service_completed_successfully
     ports:
-      # เปิดได้เฉพาะเครื่องนี้ ลบ 127.0.0.1: ออกถ้าต้องการให้เครื่องอื่นในวงเข้าได้
-      - "127.0.0.1:${PORT:-8080}:80"
+      # เครื่องอื่นในวงเดียวกันเข้าได้ เติม 127.0.0.1: ข้างหน้าถ้าต้องการให้เปิดได้เฉพาะเครื่องนี้
+      - "${PORT:-8080}:80"
     volumes:
       - site:/usr/share/nginx/html:ro
       - ./docker/nginx.conf:/etc/nginx/conf.d/default.conf:ro
