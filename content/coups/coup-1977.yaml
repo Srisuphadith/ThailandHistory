@@ -1,0 +1,65 @@
+id: coup-1977
+title: "รัฐประหาร 20 ตุลาคม 2520"
+date: "1977-10-20"
+outcome: success
+during_term: thanin
+government: "รัฐบาลธานินทร์ กรัยวิเชียร"
+aliases: ["คณะปฏิวัติ 2520"]
+people:
+  - { id: sangad, role: leader }
+  - { id: thanin, role: ousted }
+  - { id: kriangsak, role: installed }
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      คณะทหารที่นำโดยพลเรือเอกสงัด ชลออยู่ ยึดอำนาจจากรัฐบาลธานินทร์ โดยพลเอกเกรียงศักดิ์ ชมะนันทน์ มีบทบาทสำคัญ
+    sources: [{ id: kpi-2520-10-20 }, { id: kpi-sangad }, { id: loc-1976-80 }]
+  - section: cause
+    kind: fact
+    body: >-
+      คณะผู้ยึดอำนาจให้เหตุผลว่าประชาชนและข้าราชการแตกแยก และการลงทุนจากต่างประเทศลดลง
+    sources: [{ id: kpi-2520-10-20 }]
+  - section: cause
+    kind: fact
+    body: >-
+      ก่อนหน้านั้นคณะทหารต้องการให้ปรับคณะรัฐมนตรี แต่มีรายงานว่าธานินทร์เห็นว่าหากเปลี่ยนรัฐมนตรีก็ต้องลาออกทั้งคณะ
+    sources: [{ id: kpi-2520-10-20 }]
+  - section: cause
+    kind: fact
+    body: >-
+      Library of Congress อธิบายว่าชนชั้นนำทางการเมืองเริ่มเห็นว่ารัฐบาลธานินทร์เข้มงวดเกินไปและปฏิบัติต่อนักศึกษาไม่เหมาะสม
+    sources: [{ id: loc-1976-80 }]
+  - section: cause
+    kind: fact
+    body: >-
+      สภาที่ปรึกษาซึ่งเป็นคณะทหารขอให้ปรับรัฐมนตรี 9 กระทรวง แต่นายกรัฐมนตรีปฏิเสธ
+    sources: [{ id: kpi-2519-10-08 }]
+  - section: result
+    kind: fact
+    body: >-
+      พลเอกเกรียงศักดิ์เป็นนายกรัฐมนตรีวันที่ 11 พฤศจิกายน 2520
+    sources: [{ id: kpi-2520-11-11 }, { id: loc-1976-80 }]
+  - section: result
+    kind: fact
+    body: >-
+      รัฐบาลเกรียงศักดิ์ขึ้นค่าแรงขั้นต่ำในกรุงเทพฯ ปี 2521 และ 2522 และเปิดให้สื่อมีเสรีภาพมากขึ้นในขอบเขตจำกัด
+    sources: [{ id: loc-1976-80 }]
+  - section: constitution
+    kind: fact
+    body: >-
+      รัฐธรรมนูญ 2519 ถูกยกเลิก ต่อมามีรัฐธรรมนูญวันที่ 22 ธันวาคม 2521 และการเลือกตั้งวันที่ 22 เมษายน 2522
+    sources: [{ id: kpi-2521-12-22 }, { id: kpi-2522-04-22 }, { id: bangkokbiz-constitutions }, { id: ipu-1979 }]
+  - section: impact
+    kind: fact
+    body: >-
+      รัฐบาลใหม่ผ่อนคลายการควบคุมและนิรโทษกรรมผู้ต้องหาคดี 6 ตุลาคมในปี 2521
+    sources: [{ id: loc-1976-80 }, { id: kpi-kriangsak }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      GDP โต 9.3%, 9.8% และ 10.3% ในปี 2519–2521 ขณะที่โลกโต 5.2%, 3.9% และ 4.1% แรงส่งมีมาก่อนรัฐประหาร จึงไม่อาจยกการเติบโตปี 2521 ให้การยึดอำนาจ ส่วนเหตุผลเรื่องการลงทุนจากต่างประเทศลดลงตรวจจากตัวเลข GDP รวมไม่ได้
+    sources: [{ id: wb-gdp-growth }, { id: kpi-2520-10-20 }]

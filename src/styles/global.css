@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f6f6f4; --surface: #ffffff; --sunk: #ecece8; --ink: #1b1b1a; --ink-2: #54534f;
+  --rule: #d8d7d1; --rule-strong: #8c8a83; --link: #1f4e9c; --focus: #1f5fd0;
+  --red: #a3221c; --yellow: #f0c02c; --photo: #e2e1dc; --photo-ink: #54534f;
+  --world: #6f6d67; --mys: #1baf7a; --idn: #4a3aa7;
+  --page: clamp(16px, 4vw, 48px); --gap: 16px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121211; --surface: #1a1a19; --sunk: #262624; --ink: #f0efeb; --ink-2: #b7b5ad;
+    --rule: #383733; --rule-strong: #7d7b73; --link: #9dbdf5; --focus: #8ab4ff;
+    --red: #a52a24; --yellow: #e3b42a; --photo: #33322e; --photo-ink: #c9c7bf;
+    --world: #a19f97; --mys: #199e70; --idn: #9085e9;
+  }
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; font-size: 1.0625rem; line-height: 1.75;
+  font-family: 'Sukhumvit Set', 'Noto Sans Thai', 'Leelawadee UI', Thonburi, system-ui, sans-serif;
+}
+h1 { font-size: clamp(1.6rem, 4.5vw, 2.2rem); line-height: 1.35; margin: 0; text-wrap: balance; }
+h2 { font-size: 1.35rem; line-height: 1.45; margin: 40px 0 12px; }
+h3 { font-size: 1.1rem; line-height: 1.5; margin: 20px 0 6px; }
+a { color: var(--link); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+main { display: block; }
+main:focus { outline: none; }
+input, select, button { font: inherit; color: inherit; }
+input[type='search'], input[type='number'], select {
+  background: var(--surface); border: 1px solid var(--rule-strong); border-radius: 6px; padding: 6px 10px; min-height: 40px;
+}
+input::placeholder { color: var(--ink-2); opacity: 1; }
+input[type='checkbox'] { width: 18px; height: 18px; accent-color: var(--ink); margin: 0; }
+form button, .btn {
+  background: var(--surface); border: 1px solid var(--rule-strong); border-radius: 6px; padding: 6px 14px; min-height: 40px; cursor: pointer;
+}
+form button:hover, .btn:hover:not(:disabled) { background: var(--sunk); }
+.btn:disabled { opacity: .5; cursor: default; }
+.page { max-width: 820px; margin: 0 auto; padding: 28px var(--page) 0; }
+.muted { color: var(--ink-2); }
+.table { overflow-x: auto; }
+table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 6px 14px; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+th:first-child { text-align: left; padding-left: 0; }
+thead th { font-weight: 600; color: var(--ink-2); font-size: .9rem; }
+tbody th { font-weight: 400; }
+summary { cursor: pointer; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (prefers-reduced-motion: no-preference) { :root { --scroll: smooth; } }

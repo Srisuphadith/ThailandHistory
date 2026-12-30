@@ -1,0 +1,60 @@
+id: coup-1948
+title: "รัฐประหาร 6 เมษายน 2491 (จี้นายควง)"
+date: "1948-04-06"
+outcome: success
+during_term: khuang-3
+leader_label: "กลุ่มนายทหารชุดรัฐประหาร 2490"
+government: "รัฐบาลควง อภัยวงศ์"
+aliases: ["จี้นายควง", "รัฐประหารเงียบ"]
+people:
+  - { id: khuang, role: ousted }
+  - { id: phibun, role: installed }
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      นายทหาร 4 คนที่เป็นตัวแทนคณะรัฐประหารยื่นคำขาดให้ควง อภัยวงศ์ ลาออกภายใน 24 ชั่วโมง
+    sources: [{ id: kpi-2491-04-06 }, { id: kpi-khuang-2491 }]
+  - section: what
+    kind: fact
+    body: >-
+      เกิดขึ้นเพียง 1 เดือนกับ 1 วันหลังสภาลงมติไว้วางใจรัฐบาลควงด้วยคะแนน 122 ต่อ 23 เสียงเมื่อ 5 มีนาคม 2491
+    sources: [{ id: kpi-2491-04-06 }]
+  - section: cause
+    kind: fact
+    body: >-
+      ฝ่ายทหารอ้างว่ารัฐบาลแก้ปัญหาค่าครองชีพไม่ได้ ส่วนอีกคำอธิบายคือรัฐบาลลดอำนาจของฝ่ายทหาร
+    sources: [{ id: kpi-khuang-2491 }, { id: kpi-2491-04-06 }]
+  - section: cause
+    kind: fact
+    body: >-
+      Library of Congress อธิบายว่าคณะทหารเก็บควงไว้เพื่อเอาใจฝ่ายอนุรักษนิยม จนเห็นว่าเขาดำเนินนโยบายเป็นอิสระเกินไป
+    sources: [{ id: loc-1947 }]
+  - section: result
+    kind: fact
+    body: >-
+      ควงลาออกเมื่อ 8 เมษายน 2491 และจอมพล ป. พิบูลสงคราม กลับมาเป็นนายกรัฐมนตรี
+    sources: [{ id: kpi-2491-04-06 }, { id: loc-1947 }]
+  - section: result
+    kind: fact
+    body: >-
+      อีก 3 ปีต่อมารัฐบาลจอมพล ป. ต้องรับมือกับความพยายามยึดอำนาจจากทหารกลุ่มอื่นหลายครั้ง
+    sources: [{ id: loc-1947 }]
+  - section: constitution
+    kind: fact
+    body: >-
+      ไม่มีการยกเลิกรัฐธรรมนูญหรือยุบสภา การเปลี่ยนรัฐบาลเกิดจากแรงกดดันของทหาร
+    sources: [{ id: kpi-2491-04-06 }, { id: kpi-khuang-2491 }]
+  - section: counting
+    kind: fact
+    body: >-
+      บางตำราไม่แยกครั้งนี้เป็นรัฐประหารต่างหาก เพราะนายกรัฐมนตรีลาออกเองหลังถูกบังคับ เว็บนี้นับตามรายการ 13 ครั้ง
+    sources: [{ id: bangkokbiz-13 }, { id: pridi-coup-count }, { id: tcij-coups }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      การกลับมาของจอมพล ป. ชี้ว่าผู้ถืออำนาจจริงหลังปี 2490 คือกลุ่มทหาร ไม่ใช่รัฐบาลที่ได้รับแต่งตั้ง ข้ออ้างเรื่องค่าครองชีพมีฐานจากภาวะหลังสงครามที่ทั่วภูมิภาคเผชิญ จึงแยกความจำเป็นออกจากเหตุผลทางการเมืองได้ยาก
+    sources: [{ id: loc-1947 }, { id: kpi-khuang-2491 }]

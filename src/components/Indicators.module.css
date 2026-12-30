@@ -1,0 +1,13 @@
+.groups { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 10px; }
+.groups button[aria-pressed='true'], .groups button[aria-pressed='true']:hover:not(:disabled) { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.coup { height: 18px; border-left: 2px dashed var(--red); margin-left: 6px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 32px 28px; margin-top: 12px; }
+.card { min-width: 0; }
+.card h3 { margin: 0; }
+.now { margin: 0 0 8px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; }
+.now strong { font-size: 1.25rem; }
+.rank { margin-left: auto; }
+.note { margin: 6px 0 0; font-size: .9rem; line-height: 1.6; color: var(--ink-2); }
+.pm { max-width: 220px; white-space: normal; color: var(--ink-2); }
+.table { max-height: 320px; overflow: auto; }
+@media (max-width: 480px) { .rank { margin-left: 0; width: 100%; } }

@@ -1,0 +1,38 @@
+id: political-reform-1996
+title: "เริ่มกระบวนการร่างรัฐธรรมนูญใหม่"
+start_date: "1996"
+end_date: "1997-10-11"
+category: politics
+terms: [banharn, chavalit]
+aliases: ["รัฐธรรมนูญ 2540", "รัฐธรรมนูญฉบับประชาชน", "สสร."]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      มีการตั้งสภาร่างรัฐธรรมนูญ และประกาศใช้รัฐธรรมนูญ 2540 เมื่อ 11 ตุลาคม 2540
+    sources: [{ id: kpi-2540-10-11 }, { id: kpi-anand }, { id: bangkokbiz-constitutions }]
+  - section: what
+    kind: fact
+    body: >-
+      สภาร่างรัฐธรรมนูญมี 99 คน เป็นตัวแทนจังหวัด 76 คนและผู้เชี่ยวชาญ 23 คน อุทัย พิมพ์ใจชน เป็นประธาน และอานันท์ ปันยารชุน เป็นประธานกรรมาธิการยกร่าง
+    sources: [{ id: kpi-2540-10-11 }]
+  - section: cause
+    kind: fact
+    body: >-
+      กระแสปฏิรูปการเมืองหลังเหตุการณ์พฤษภาคม 2535 และความไม่พอใจการเมืองแบบเดิม
+    sources: [{ id: kpi-2540-10-11 }]
+  - section: result
+    kind: fact
+    body: >-
+      รัฐธรรมนูญ 2540 ถูกเรียกว่าฉบับประชาชน เพราะผู้ร่างมาจากการคัดเลือกและมีการรับฟังความเห็น
+    sources: [{ id: kpi-2540-10-11 }, { id: kpi-anand }]
+  - section: result
+    kind: fact
+    body: >-
+      รัฐธรรมนูญฉบับนี้ให้วุฒิสภามาจากการเลือกตั้งเป็นครั้งแรก
+    sources: [{ id: kpi-2540-10-11 }]
+  - section: impact
+    kind: fact
+    body: >-
+      ใช้จนถึงรัฐประหาร 19 กันยายน 2549
+    sources: [{ id: kpi-coup-2549 }, { id: bangkokbiz-constitutions }]

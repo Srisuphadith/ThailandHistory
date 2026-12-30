@@ -1,0 +1,37 @@
+id: election-1933
+title: "การเลือกตั้งทั่วไปครั้งแรก"
+start_date: "1933-11"
+category: politics
+terms: [phahon]
+aliases: ["เลือกตั้ง 2476"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      จัดการเลือกตั้งผู้แทนราษฎรครั้งแรกในเดือนพฤศจิกายน 2476
+    sources: [{ id: loc-1932 }]
+  - section: what
+    kind: fact
+    body: >-
+      จัดขึ้นไม่กี่สัปดาห์หลังรัฐบาลปราบกบฏบวรเดชได้ โดยสมาชิกอีกครึ่งหนึ่งยังมาจากการแต่งตั้ง
+    sources: [{ id: pridi-boworadet }, { id: loc-1932 }]
+  - section: result
+    kind: fact
+    body: >-
+      ตัวเลขผู้ใช้สิทธิไม่ตรงกัน ศิลปวัฒนธรรมลงไว้ร้อยละ 41.45 ส่วน Library of Congress ระบุว่าไม่ถึงร้อยละ 10
+    sources: [{ id: silpa-elections }, { id: loc-1932 }]
+  - section: result
+    kind: fact
+    body: >-
+      ผลการเลือกตั้งยืนยันความนิยมในตัวปรีดี พนมยงค์ ตามคำอธิบายของ Library of Congress
+    sources: [{ id: loc-1932 }]
+  - section: result
+    kind: fact
+    body: >-
+      มีพระราชกฤษฎีกาแต่งตั้งสมาชิกประเภทที่ 2 จำนวน 78 คนเมื่อ 9 ธันวาคม ซึ่งต่อมาเป็นข้อขัดแย้งว่าใครควรมีอำนาจเลือกสมาชิกประเภทนี้
+    sources: [{ id: pridi-boworadet }]
+  - section: cause
+    kind: fact
+    body: >-
+      รัฐธรรมนูญ 2475 กำหนดให้สมาชิกสภาครึ่งหนึ่งมาจากการเลือกตั้ง
+    sources: [{ id: loc-1932 }]

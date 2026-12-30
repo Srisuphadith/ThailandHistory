@@ -1,0 +1,38 @@
+id: somchai
+person: somchai
+start_date: "2008-09-18"
+end_date: "2008-12-02"
+claims:
+  - section: entry
+    kind: fact
+    body: >-
+      ได้รับเลือกจากสภาผู้แทนราษฎรเมื่อ 17 กันยายน 2551 ด้วยเสียง 298 ต่อ 163 หลังศาลให้สมัครพ้นตำแหน่ง
+    sources: [{ id: kpi-somchai }, { id: irish-examiner-2008 }]
+  - section: exit
+    kind: fact
+    body: >-
+      พ้นตำแหน่งวันที่ 2 ธันวาคม 2551 เมื่อศาลรัฐธรรมนูญยุบพรรคพลังประชาชนจากคดีทุจริตเลือกตั้งและตัดสิทธิกรรมการบริหารพรรค
+    sources: [{ id: aj-2008 }, { id: csm-2008 }, { id: gov-pm-2 }]
+  - section: exit
+    kind: fact
+    body: >-
+      คำวินิจฉัยเดียวกันยุบพรรคชาติไทยและพรรคมัชฌิมาธิปไตยซึ่งร่วมรัฐบาลด้วย
+    sources: [{ id: csm-2008 }, { id: aj-2008 }]
+  - section: summary
+    kind: fact
+    body: >-
+      เคยเป็นปลัดกระทรวงยุติธรรม และเป็นน้องเขยของทักษิณ ชินวัตร
+    sources: [{ id: kpi-somchai }, { id: irish-examiner-2008 }]
+  - section: summary
+    kind: fact
+    body: >-
+      ทำงานในทำเนียบรัฐบาลไม่ได้เพราะผู้ชุมนุมยึดพื้นที่อยู่ และรัฐบาลสลายการชุมนุมหน้ารัฐสภาในวันแถลงนโยบาย 7 ตุลาคม 2551
+    sources: [{ id: irish-examiner-2008 }, { id: hrw-2010 }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      สมัยนี้ยาวราว 2 เดือนครึ่งและทับกับช่วงที่วิกฤตการเงินโลกรุนแรง GDP ไทยปี 2552 หดตัว 0.7% ขณะที่โลกหดตัว 1.3% การปิดสนามบินน่าจะซ้ำเติมการท่องเที่ยว แต่แรงฉุดหลักของปีถัดมาน่าจะมาจากภายนอก
+    sources: [{ id: wb-gdp-growth }, { id: aj-2008 }]

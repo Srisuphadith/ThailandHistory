@@ -1,0 +1,28 @@
+id: cambodia-crisis
+title: "วิกฤตกัมพูชาและผู้ลี้ภัย"
+start_date: "1978-12"
+end_date: "1988"
+category: external
+terms: [kriangsak, prem]
+aliases: ["เวียดนามบุกกัมพูชา", "ผู้อพยพ"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      เวียดนามบุกกัมพูชาในเดือนธันวาคม 2521 ทำให้กองกำลังเวียดนามมาเผชิญหน้ากับไทยตามแนวชายแดน
+    sources: [{ id: loc-foreign-1977-83 }]
+  - section: cause
+    kind: fact
+    body: >-
+      ความขัดแย้งระหว่างเวียดนามกับรัฐบาลเขมรแดงในบริบทสงครามเย็น
+    sources: [{ id: loc-foreign-1977-83 }]
+  - section: result
+    kind: fact
+    body: >-
+      ผู้ลี้ภัยจำนวนมากหลั่งไหลเข้าไทย และมีการรุกล้ำชายแดนหลายครั้ง
+    sources: [{ id: loc-foreign-1977-83 }]
+  - section: impact
+    kind: fact
+    body: >-
+      ไทยร่วมกับอาเซียน จีน และสหรัฐฯ กดดันให้เวียดนามถอนทหาร และความสัมพันธ์กับจีนดีขึ้นมาก
+    sources: [{ id: loc-foreign-1977-83 }]

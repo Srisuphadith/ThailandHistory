@@ -1,0 +1,27 @@
+id: election-2011
+title: "ยุบสภาและการเลือกตั้ง 2554"
+start_date: "2011-05"
+end_date: "2011-07-03"
+category: politics
+terms: [abhisit]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      รัฐบาลยุบสภาในเดือนพฤษภาคม 2554 และเลือกตั้งเมื่อ 3 กรกฎาคม 2554
+    sources: [{ id: kpi-2554-07-03 }, { id: kpi-yingluck }, { id: ipu-2011 }]
+  - section: result
+    kind: fact
+    body: >-
+      พรรคเพื่อไทยได้ 265 ที่นั่ง พรรคประชาธิปัตย์ได้ 159 ที่นั่ง
+    sources: [{ id: kpi-2554-07-03 }, { id: kpi-abhisit }]
+  - section: impact
+    kind: fact
+    body: >-
+      ยิ่งลักษณ์ ชินวัตร เป็นนายกรัฐมนตรีหญิงคนแรก
+    sources: [{ id: kpi-2554-08-08 }, { id: ipu-2011 }]
+  - section: cause
+    kind: fact
+    body: >-
+      พรรคเพื่อไทยเสนอยิ่งลักษณ์ น้องสาวของทักษิณ เป็นผู้สมัครบัญชีรายชื่อลำดับที่ 1 และหาเสียงด้วยเงินเดือนปริญญาตรี 15,000 บาท โครงการรถยนต์คันแรก และรับจำนำข้าวทุกเมล็ด
+    sources: [{ id: kpi-yingluck }]

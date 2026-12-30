@@ -1,0 +1,28 @@
+id: chatichai-military-conflict
+title: "ความขัดแย้งกับกองทัพและข้อกล่าวหาทุจริต"
+start_date: "1990"
+end_date: "1991-02-23"
+category: politics
+terms: [chatichai]
+aliases: ["บุฟเฟต์คาบิเนต", "รถโมบายล์"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      รัฐบาลถูกวิจารณ์เรื่องการทุจริต และขัดแย้งกับผู้นำทหารหลายเรื่อง
+    sources: [{ id: kpi-coup-2534 }, { id: kpi-2534-02-23 }, { id: line-chatichai }]
+  - section: cause
+    kind: fact
+    body: >-
+      ข้อพิพาทรวมถึงกรณีรถถ่ายทอดเคลื่อนที่ (โมบายล์) และการแต่งตั้งบุคคลที่กองทัพไม่ยอมรับ
+    sources: [{ id: kpi-coup-2534 }, { id: line-chatichai }]
+  - section: result
+    kind: fact
+    body: >-
+      พลเอกชาติชายลาออกและตั้งรัฐบาลใหม่ในเดือนธันวาคม 2533 แต่ความขัดแย้งไม่ยุติ
+    sources: [{ id: kpi-coup-2534 }, { id: kpi-2534-02-23 }]
+  - section: impact
+    kind: fact
+    body: >-
+      ข้อกล่าวหาเหล่านี้เป็นเหตุผลที่ รสช. ใช้ในการยึดอำนาจ
+    sources: [{ id: kpi-coup-2534 }, { id: kpi-2534-02-23 }]

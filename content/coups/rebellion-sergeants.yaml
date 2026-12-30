@@ -1,0 +1,64 @@
+id: rebellion-sergeants
+title: "กบฏนายสิบ"
+date: "1935-08-03"
+outcome: plot
+during_term: phahon
+government: "รัฐบาลพระยาพหลพลพยุหเสนา"
+aliases: ["กบฏนายสิบ 2478"]
+people:
+  - { id: sawat, role: accused }
+  - { id: phahon, role: target }
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      รัฐบาลจับกุมกลุ่มนายสิบทหารบกเมื่อ 3 สิงหาคม 2478 โดยกล่าวหาว่าวางแผนยึดอำนาจในวันที่ 5 สิงหาคม
+    sources: [{ id: kpi-2478-08-05 }, { id: kpi-sergeants }, { id: kpi-rebellions }]
+  - section: what
+    kind: fact
+    body: >-
+      กำหนดลงมือในวันที่ 5 สิงหาคม 2478 แต่ผู้บังคับบัญชารู้แผนก่อน จึงจับกุมตั้งแต่วันที่ 3 ถึง 7 สิงหาคม รวมนายทหารชั้นประทวนและพลทหาร 22 นาย กับพลเรือน 1 คน
+    sources: [{ id: kpi-2478-08-05 }, { id: kpi-sergeants }]
+  - section: what
+    kind: fact
+    body: >-
+      ต่างจากการยึดอำนาจครั้งอื่นตรงที่ผู้วางแผนเป็นทหารชั้นประทวน ไม่ใช่นายทหารชั้นผู้ใหญ่
+    sources: [{ id: kpi-sergeants }]
+  - section: cause
+    kind: fact
+    body: >-
+      ตามข้อกล่าวหาของรัฐบาล กลุ่มนี้มุ่งกำจัดผู้นำรัฐบาลและเปลี่ยนการปกครอง หลังความขัดแย้งที่ต่อเนื่องจากกบฏบวรเดช
+    sources: [{ id: kpi-sergeants }, { id: kpi-2478-08-05 }]
+  - section: cause
+    kind: fact
+    body: >-
+      แผนที่ถูกกล่าวหาคือสังหารบุคคลสำคัญ เช่น หลวงพิบูลสงคราม จับพระยาพหลพลพยุหเสนาเป็นตัวประกัน และฟื้นระบอบเดิม
+    sources: [{ id: kpi-sergeants }]
+  - section: fate
+    kind: fact
+    body: >-
+      ถูกจับก่อนลงมือ มีผู้ถูกฟ้อง 13 คน ส.อ.สวัสดิ์ มะหะหมัด ถูกประหารชีวิต คนอื่นถูกจำคุกและได้รับอภัยโทษในภายหลัง
+    sources: [{ id: kpi-sergeants }, { id: kpi-2478-08-05 }]
+  - section: fate
+    kind: fact
+    body: >-
+      ผู้ร่วมคิดบางคนไม่เห็นด้วยกับการสังหารและนำเรื่องไปแจ้งผู้บังคับบัญชา การจับกุมจึงไม่มีการต่อสู้
+    sources: [{ id: kpi-sergeants }]
+  - section: fate
+    kind: fact
+    body: >-
+      ศาลพิเศษตัดสินเมื่อ 3 กันยายน 2478 ให้ประหารชีวิตสิบเอกสวัสดิ์ มะหะหมัด ซึ่งปฏิเสธข้อกล่าวหา จำคุกตลอดชีวิต 8 คน จำคุก 20 ปี 3 คน และ 16 ปี 1 คน
+    sources: [{ id: kpi-sergeants }]
+  - section: result
+    kind: fact
+    body: >-
+      คดีพิจารณาโดยศาลพิเศษที่รัฐบาลตั้งขึ้น
+    sources: [{ id: kpi-sergeants }]
+  - section: impact
+    kind: analysis
+    confidence: low
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      หลักฐานส่วนใหญ่มาจากฝ่ายรัฐบาลซึ่งเป็นคู่กรณี จึงยืนยันขนาดและเป้าหมายจริงของแผนได้ยาก ข้อสังเกตคือการใช้ศาลพิเศษหลังเหตุความมั่นคงเกิดซ้ำในคดีปี 2481 แต่ความเชื่อมโยงนี้เป็นการตั้งข้อสังเกต ไม่ใช่ข้อพิสูจน์
+    sources: [{ id: kpi-sergeants }, { id: kpi-2478-08-05 }, { id: pridi-police-state }]

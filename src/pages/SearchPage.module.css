@@ -1,0 +1,9 @@
+.form { display: flex; gap: 8px; margin-top: 16px; }
+.form input { flex: 1; min-width: 0; }
+.filters { display: flex; flex-wrap: wrap; gap: 10px 20px; margin-top: 12px; font-size: .95rem; }
+.hits { list-style: none; margin: 0; padding: 0; }
+.hits li { padding: 14px 0; border-top: 1px solid var(--rule); }
+.hits li > a { font-weight: 600; font-size: 1.05rem; margin-right: 12px; }
+.hits li > span { font-size: .9rem; }
+.hits p { margin: 2px 0 0; font-size: .95rem; overflow-wrap: anywhere; }
+.hits mark { background: none; color: inherit; font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }

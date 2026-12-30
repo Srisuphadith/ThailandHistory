@@ -1,0 +1,60 @@
+id: rebellion-general-staff
+title: "กบฏเสนาธิการ"
+date: "1948-10-01"
+outcome: plot
+during_term: phibun-2
+government: "รัฐบาลจอมพล ป. พิบูลสงคราม"
+aliases: ["กบฏ 1 ตุลาคม 2491", "กบฏนายพล"]
+people:
+  - { id: somboon, role: accused }
+  - { id: net, role: accused }
+  - { id: phibun, role: target }
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      รัฐบาลจับกุมนายทหารที่วางแผนยึดอำนาจในคืนวันที่ 1 ตุลาคม 2491 โดยมีพลตรีสมบูรณ์ ศรานุชิต และพลตรีเนตร เขมะโยธิน เป็นแกนนำ
+    sources: [{ id: kpi-2491-10-01 }, { id: kpi-general-staff }, { id: pridi-general-staff }]
+  - section: what
+    kind: fact
+    body: >-
+      แผนคือบุกจับผู้นำคณะรัฐประหารขณะรวมตัวที่ทำเนียบรัฐบาลในงานแต่งงานของสฤษดิ์ ธนะรัชต์ และใช้กระทรวงกลาโหมเป็นกองบัญชาการ
+    sources: [{ id: kpi-general-staff }, { id: kpi-2491-10-01 }]
+  - section: cause
+    kind: fact
+    body: >-
+      นายทหารกลุ่มนี้ไม่พอใจที่ทหารเข้าไปเล่นการเมืองและการทุจริตในกองทัพ และต้องการปรับปรุงกองทัพ
+    sources: [{ id: kpi-general-staff }, { id: pridi-general-staff }]
+  - section: cause
+    kind: fact
+    body: >-
+      ผู้นำหลายคนเป็นนายทหารฝ่ายเสนาธิการที่จบจากต่างประเทศและเคยมีบทบาทในรัฐบาลพลเรือน เห็นว่าทหารควรทำหน้าที่ทหารเท่านั้น
+    sources: [{ id: kpi-general-staff }]
+  - section: fate
+    kind: fact
+    body: >-
+      แผนรั่วไหลจึงถูกจับก่อนลงมือ มีผู้ถูกฟ้อง 22 คน ศาลพิพากษาจำคุก 9 คน คนละ 3 ปี และปล่อยตัวอีก 13 คน
+    sources: [{ id: kpi-2491-10-01 }, { id: kpi-general-staff }, { id: pridi-general-staff }]
+  - section: fate
+    kind: fact
+    body: >-
+      รัฐบาลส่งกำลังไปจับผู้ก่อการที่กระทรวงกลาโหมตั้งแต่คืนวันที่ 30 กันยายน ก่อนเวลาลงมือ และจับแกนนำเพิ่มในเช้าวันรุ่งขึ้น
+    sources: [{ id: kpi-general-staff }]
+  - section: result
+    kind: fact
+    body: >-
+      กลุ่มทหารชุดรัฐประหาร 2490 กระชับอำนาจในกองทัพมากขึ้น
+    sources: [{ id: loc-1947 }, { id: kpi-general-staff }]
+  - section: impact
+    kind: fact
+    body: >-
+      รัฐบาลใช้เหตุนี้ขยายการจับกุมไปยังกลุ่มที่ใกล้ชิดปรีดี รวมถึงอดีต ส.ส. ภาคอีสานที่ถูกตั้งข้อหาแบ่งแยกดินแดน
+    sources: [{ id: kpi-palace }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      เหตุนี้ชี้ว่ากองทัพไม่ได้เป็นเอกภาพ และมีนายทหารที่คัดค้านการแทรกแซงการเมืองแต่เลือกใช้วิธีเดียวกัน อีกคำอธิบายคือความขัดแย้งเรื่องตำแหน่งและรุ่น ซึ่งแหล่งที่มีไม่พอจะแยกน้ำหนัก
+    sources: [{ id: kpi-general-staff }, { id: loc-1947 }]

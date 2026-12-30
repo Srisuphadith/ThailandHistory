@@ -1,0 +1,33 @@
+id: constitution-2007
+title: "ประชามติและรัฐธรรมนูญ 2550"
+start_date: "2007-08"
+end_date: "2007-12-23"
+category: politics
+terms: [surayud]
+aliases: ["ประชามติ 2550"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      ร่างรัฐธรรมนูญที่จัดทำหลังรัฐประหารผ่านประชามติในเดือนสิงหาคม 2550
+    sources: [{ id: hrw-2008 }, { id: bbc-timeline }, { id: kpi-surayud }]
+  - section: cause
+    kind: fact
+    body: >-
+      รัฐธรรมนูญ 2540 สิ้นสุดลงจากการยึดอำนาจ และ คมช. กำหนดให้ร่างฉบับใหม่ก่อนเลือกตั้ง
+    sources: [{ id: kpi-coup-2549 }, { id: hrw-2008 }]
+  - section: result
+    kind: fact
+    body: >-
+      Human Rights Watch รายงานว่ามีการใช้กฎอัยการศึกจำกัดผู้คัดค้านร่างในช่วงก่อนประชามติ
+    sources: [{ id: hrw-2008 }]
+  - section: result
+    kind: fact
+    body: >-
+      ก่อนประชามติ คณะตุลาการรัฐธรรมนูญยุบพรรคไทยรักไทยเมื่อ 30 พฤษภาคม 2550 และตัดสิทธิทางการเมืองกรรมการบริหาร 111 คนเป็นเวลา 5 ปี
+    sources: [{ id: hrw-2010 }]
+  - section: impact
+    kind: fact
+    body: >-
+      พรรคพลังประชาชนชนะการเลือกตั้งวันที่ 23 ธันวาคม 2550 และรัฐธรรมนูญฉบับนี้ใช้จนถึงรัฐประหาร 2557
+    sources: [{ id: kpi-samak }, { id: bbc-timeline }, { id: kpi-coup-2557 }]

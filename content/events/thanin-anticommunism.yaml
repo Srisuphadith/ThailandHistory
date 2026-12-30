@@ -1,0 +1,43 @@
+id: thanin-anticommunism
+title: "นโยบายต่อต้านคอมมิวนิสต์และควบคุมสื่อ"
+start_date: "1976-10-08"
+end_date: "1977-10-20"
+category: policy
+terms: [thanin]
+aliases: ["ปิดหนังสือพิมพ์"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      รัฐบาลจำกัดการแสดงความเห็นและสั่งปิดหนังสือพิมพ์ 22 ครั้งในเวลา 1 ปี
+    sources: [{ id: kpi-thanin }]
+  - section: what
+    kind: fact
+    body: >-
+      ข้าราชการรวมถึงอาจารย์มหาวิทยาลัยต้องแต่งเครื่องแบบ ผู้บริหารต้องอบรมหลักสูตรความมั่นคง และมีการคัดคนที่ถูกมองว่าเป็นคอมมิวนิสต์ออกจากราชการและสถานศึกษา
+    sources: [{ id: kpi-hoi }, { id: loc-1976-80 }]
+  - section: cause
+    kind: fact
+    body: >-
+      รัฐบาลมองว่าคอมมิวนิสต์เป็นภัยหลักของประเทศหลังเหตุการณ์ 6 ตุลาคม 2519
+    sources: [{ id: kpi-hoi }, { id: loc-1976-80 }]
+  - section: cause
+    kind: fact
+    body: >-
+      นโยบายที่แถลงเมื่อ 29 ตุลาคม 2519 กำหนดให้ปราบคอมมิวนิสต์อย่างเด็ดขาดเป็นหนึ่งใน 11 ด้าน
+    sources: [{ id: kpi-thanin }]
+  - section: result
+    kind: fact
+    body: >-
+      รัฐบาลขัดแย้งทั้งกับสื่อ ปัญญาชน และผู้นำทหารที่เห็นว่านโยบายแข็งกร้าวเกินไป
+    sources: [{ id: loc-1976-80 }, { id: kpi-thanin }]
+  - section: result
+    kind: fact
+    body: >-
+      สหภาพแรงงานถูกควบคุมอย่างเข้มงวด Library of Congress เห็นว่ารัฐบาลนี้กดดันประชาชนมากกว่ารัฐบาลทหารก่อนหน้าในหลายด้าน
+    sources: [{ id: loc-1976-80 }]
+  - section: impact
+    kind: fact
+    body: >-
+      นักศึกษาและปัญญาชนที่เห็นต่างจำนวนมากหนีเข้าป่าร่วมกับพรรคคอมมิวนิสต์
+    sources: [{ id: kpi-thanin }, { id: loc-1976-80 }]

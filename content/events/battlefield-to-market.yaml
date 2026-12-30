@@ -1,0 +1,51 @@
+id: battlefield-to-market
+title: "เปลี่ยนสนามรบเป็นสนามการค้า"
+start_date: "1988-08"
+end_date: "1991-02"
+category: policy
+terms: [chatichai]
+aliases: ["นโยบายอินโดจีน", "บ้านพิษณุโลก"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      รัฐบาลเปลี่ยนนโยบายต่ออินโดจีนจากการเผชิญหน้าเป็นการค้าและการลงทุน
+    sources: [{ id: kpi-battlefield }, { id: kpi-coup-2534 }, { id: buu-battlefield }]
+  - section: what
+    kind: fact
+    body: >-
+      รัฐบาลเชิญฮุน เซน ผู้นำรัฐบาลพนมเปญซึ่งไทยยังไม่รับรอง มาเยือนกรุงเทพฯ ในเดือนมกราคม 2532 และจัดให้พบกับสมเด็จนโรดม สีหนุ ที่บ้านพิษณุโลก
+    sources: [{ id: line-chatichai }, { id: kpi-battlefield }]
+  - section: cause
+    kind: fact
+    body: >-
+      สงครามเย็นผ่อนคลาย และรัฐบาลเห็นโอกาสทางเศรษฐกิจในประเทศเพื่อนบ้าน
+    sources: [{ id: kpi-battlefield }]
+  - section: result
+    kind: fact
+    body: >-
+      ไทยเปิดเจรจากับทุกฝ่ายในกัมพูชา แต่หน่วยงานความมั่นคงหลายส่วนคัดค้าน
+    sources: [{ id: kpi-battlefield }, { id: buu-battlefield }]
+  - section: result
+    kind: fact
+    body: >-
+      มูลค่าการค้าชายแดนกับอินโดจีนเพิ่มจาก 300 ล้านบาทในปี 2531 เป็น 1,200 ล้านบาทในปี 2532 และ 2,000 ล้านบาทในปี 2533
+    sources: [{ id: kpi-battlefield }]
+  - section: result
+    kind: fact
+    body: >-
+      ระยะแรกผู้นำจีนบางส่วนและประเทศเพื่อนบ้านในอาเซียนไม่เห็นด้วย เพราะขณะนั้นสหประชาชาติยังรับรองฝ่ายเขมรแดงเป็นรัฐบาลของกัมพูชา
+    sources: [{ id: kpi-battlefield }]
+  - section: impact
+    kind: fact
+    body: >-
+      แนวทางนี้หนุนกระบวนการที่นำไปสู่ข้อตกลงสันติภาพกัมพูชาที่กรุงปารีสในปี 2534
+    sources: [{ id: kpi-battlefield }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      นโยบายนี้เร่งการเปิดตลาดอินโดจีน แต่เวียดนามเริ่มปฏิรูปและถอนทหารจากกัมพูชาด้วยเหตุผลของตนเองและแรงกดดันจากโซเวียตที่อ่อนลง ผลของไทยจึงน่าจะเป็นตัวเร่งมากกว่าตัวเริ่ม
+    sources: [{ id: kpi-battlefield }, { id: loc-foreign-1977-83 }]

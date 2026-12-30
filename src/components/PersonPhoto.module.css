@@ -1,0 +1,11 @@
+.frame {
+  display: grid; place-items: center; aspect-ratio: 4 / 5; overflow: hidden; border-radius: 4px; flex: none;
+  background: var(--photo); color: var(--photo-ink); font-weight: 600; line-height: 1;
+}
+.frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.s { width: 60px; font-size: 1.25rem; }
+.m { width: 84px; font-size: 1.6rem; }
+.l { width: 128px; font-size: 2.3rem; }
+.figure { margin: 0; min-width: 0; display: grid; gap: 6px; justify-items: start; align-content: start; }
+.figure figcaption { display: grid; font-size: .85rem; line-height: 1.4; overflow-wrap: anywhere; }
+.role { opacity: .85; }

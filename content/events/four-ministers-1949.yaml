@@ -1,0 +1,27 @@
+id: four-ministers-1949
+title: "การสังหาร 4 อดีตรัฐมนตรี"
+start_date: "1949-03-04"
+category: politics
+terms: [phibun-2]
+aliases: ["ทองอินทร์ ภูริพัฒน์", "ถวิล อุดล", "จำลอง ดาวเรือง", "ทองเปลว ชลภูมิ"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      อดีตรัฐมนตรี 4 คนที่ถูกจับในข้อหากบฏถูกยิงเสียชีวิตขณะอยู่ในความควบคุมของตำรวจ เมื่อ 4 มีนาคม 2492
+    sources: [{ id: kpi-four-ministers }, { id: pridi-four-ministers }, { id: supreme-court-1009-2504 }]
+  - section: what
+    kind: fact
+    body: >-
+      ผู้เสียชีวิตคือทองอินทร์ ภูริพัฒน์ ถวิล อุดล จำลอง ดาวเรือง และทองเปลว ชลภูมิ เหตุเกิดบนถนนพหลโยธิน ช่วงกิโลเมตรที่ 14–15 เขตบางเขน
+    sources: [{ id: kpi-four-ministers }]
+  - section: cause
+    kind: fact
+    body: >-
+      กรมตำรวจในขณะนั้นอ้างว่าโจรจีนมลายูเข้ามาชิงตัวนักโทษ แต่ต่อมาศาลฎีกา (คำพิพากษาที่ 1009/2504) ไม่รับฟังข้ออ้างนี้ และยืนโทษตำรวจที่ร่วมสังหาร
+    sources: [{ id: kpi-four-ministers }, { id: pridi-four-ministers }, { id: supreme-court-1009-2504 }]
+  - section: cause
+    kind: fact
+    body: >-
+      ทั้งสี่คนอยู่ในกลุ่มการเมืองที่หนุนปรีดี และถูกจับในการกวาดล้างหลังกบฏวังหลวง ทองเปลวซึ่งลี้ภัยอยู่ที่ปีนังถูกลวงด้วยโทรเลขให้กลับมาแล้วถูกจับที่ดอนเมือง
+    sources: [{ id: kpi-four-ministers }, { id: kpi-palace }]

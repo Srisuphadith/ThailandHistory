@@ -1,0 +1,38 @@
+id: abhisit
+person: abhisit
+start_date: "2008-12-17"
+end_date: "2011-08-05"
+claims:
+  - section: entry
+    kind: fact
+    body: >-
+      เป็นนายกรัฐมนตรีวันที่ 17 ธันวาคม 2551 หลังสภาลงมติเลือก
+    sources: [{ id: kpi-abhisit }, { id: bbc-timeline }]
+  - section: entry
+    kind: fact
+    body: >-
+      ได้เสียงข้างมากเพราะกลุ่มการเมืองที่เคยอยู่กับพรรคพลังประชาชนย้ายมาสนับสนุน Human Rights Watch ระบุว่ากองทัพมีส่วนหนุนการเปลี่ยนขั้วครั้งนี้
+    sources: [{ id: kpi-abhisit }, { id: hrw-2010 }]
+  - section: exit
+    kind: fact
+    body: >-
+      พ้นตำแหน่งหลังพรรคเพื่อไทยชนะการเลือกตั้งวันที่ 3 กรกฎาคม 2554
+    sources: [{ id: kpi-2554-07-03 }, { id: bbc-timeline }]
+  - section: summary
+    kind: fact
+    body: >-
+      ในเดือนเมษายน 2552 ผู้ชุมนุม นปช. บุกที่ประชุมอาเซียนที่พัทยาจนต้องยกเลิกการประชุม และในปี 2553 มีการชุมนุมใหญ่ในกรุงเทพฯ ที่จบด้วยการใช้กำลังทหาร
+    sources: [{ id: hrw-2010 }]
+  - section: summary
+    kind: fact
+    body: >-
+      นโยบายสำคัญคือเรียนฟรี 15 ปี เบี้ยยังชีพผู้สูงอายุ และประกันรายได้ชาวนาแทนการรับจำนำข้าว
+    sources: [{ id: kpi-abhisit }, { id: kpi-rice-case }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      GDP หดตัว 0.7% ในปี 2552 แล้วโต 7.5% ในปี 2553 รูปแบบนี้ใกล้กับมาเลเซียที่หดตัว 1.5% แล้วโต 7.4% ชี้ว่าการฟื้นของการค้าโลกและฐานต่ำเป็นปัจจัยหลัก มาตรการกระตุ้นของรัฐอาจช่วยเสริม แต่แยกขนาดผลจากข้อมูลนี้ไม่ได้
+    sources: [{ id: wb-gdp-growth }]

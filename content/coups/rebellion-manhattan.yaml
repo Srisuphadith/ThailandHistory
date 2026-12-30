@@ -1,0 +1,66 @@
+id: rebellion-manhattan
+title: "กบฏแมนฮัตตัน"
+date: "1951-06-29"
+end_date: "1951-06-30"
+outcome: failed
+during_term: phibun-2
+government: "รัฐบาลจอมพล ป. พิบูลสงคราม"
+aliases: ["เรือหลวงศรีอยุธยา", "เรือขุดแมนฮัตตัน"]
+people:
+  - { id: anon, role: leader }
+  - { id: manat-charupha, role: leader }
+  - { id: phibun, role: target }
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      ทหารเรือกลุ่มหนึ่งจับจอมพล ป. พิบูลสงคราม ระหว่างพิธีรับมอบเรือขุดแมนฮัตตัน แล้วนำไปกักไว้บนเรือหลวงศรีอยุธยา
+    sources: [{ id: kpi-manhattan }, { id: loc-1947 }, { id: pridi-palace }]
+  - section: what
+    kind: fact
+    body: >-
+      เกิดขึ้นราว 15.00 น. ของวันที่ 29 มิถุนายน 2494 ที่ท่าราชวรดิฐ นาวาตรีมนัส จารุภา นำกำลังใช้ปืนกลบังคับจอมพล ป. ลงเรือ เรือขุดลำนี้สหรัฐฯ มอบให้ไทยตามโครงการช่วยเหลือทางเศรษฐกิจ
+    sources: [{ id: kpi-manhattan }]
+  - section: cause
+    kind: fact
+    body: >-
+      นายทหารเรือกลุ่มนี้ไม่พอใจการครองอำนาจของคณะรัฐประหาร 2490 และการลดบทบาทกองทัพเรือหลังกบฏวังหลวง
+    sources: [{ id: kpi-manhattan }, { id: loc-1947 }]
+  - section: cause
+    kind: fact
+    body: >-
+      สถาบันพระปกเกล้าสรุปสาเหตุไว้ 3 ด้าน คือความไม่พอใจรัฐบาล ความตึงเครียดที่สะสมระหว่างทหารเรือกับทหารบกและตำรวจ และการที่กองทัพเรือถูกตัดกำลังและงบประมาณ
+    sources: [{ id: kpi-manhattan }]
+  - section: fate
+    kind: fact
+    body: >-
+      ฝ่ายรัฐบาลโจมตีจนเรือศรีอยุธยาจม จอมพล ป. ว่ายน้ำหนีรอดมาได้ และผู้ก่อการพ่ายแพ้ในวันที่ 30 มิถุนายน
+    sources: [{ id: kpi-manhattan }, { id: pridi-palace }]
+  - section: fate
+    kind: fact
+    body: >-
+      เมื่อการเจรจาไม่สำเร็จ การสู้รบเริ่มราว 04.30 น. ของวันที่ 30 มิถุนายน กองทัพอากาศทิ้งระเบิดกรมอู่ทหารเรือและเรือศรีอยุธยาทั้งที่จอมพล ป. ยังอยู่บนเรือ
+    sources: [{ id: kpi-manhattan }]
+  - section: fate
+    kind: fact
+    body: >-
+      ผู้นำชักชวนทหารเรือหน่วยอื่นโดยไม่มีคำมั่นที่ชัดเจน จึงได้กำลังร่วมไม่พอ
+    sources: [{ id: kpi-manhattan }]
+  - section: result
+    kind: fact
+    body: >-
+      สถาบันพระปกเกล้าระบุผู้เสียชีวิตเป็นประชาชน 118 คน ทหารเรือ 43 คน ทหารบก 17 คน และตำรวจ 9 คน ยอดในแหล่งอื่นอาจต่างจากนี้
+    sources: [{ id: kpi-manhattan }]
+  - section: impact
+    kind: fact
+    body: >-
+      กองทัพเรือถูกลดกำลังและอิทธิพลลงมาก
+    sources: [{ id: kpi-manhattan }, { id: loc-1947 }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      หลังเหตุนี้กองทัพบกและตำรวจแทบไม่มีคู่แข่งด้านกำลัง การแข่งขันจึงย้ายมาอยู่ระหว่างสฤษดิ์กับเผ่าในเวลาต่อมา ความช่วยเหลือทางทหารจากสหรัฐฯ ในช่วงสงครามเย็นเป็นปัจจัยภายนอกที่เสริมกำลังทั้งสองฝ่าย จึงไม่ควรอธิบายด้วยเหตุนี้เพียงเหตุเดียว
+    sources: [{ id: kpi-manhattan }, { id: loc-1951 }, { id: loc-1957 }]

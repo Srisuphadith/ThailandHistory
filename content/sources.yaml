@@ -1,0 +1,2079 @@
+# tier: 1 ปฐมภูมิ, 2 วิชาการ/สถาบันวิจัย, 3 สื่อและองค์กร, 4 สารานุกรม
+# accessed_at = วันที่เปิดอ่านครั้งล่าสุด
+- id: wb-gdp-growth
+  title: "GDP growth (annual %) – Thailand, World, Malaysia, Indonesia (NY.GDP.MKTP.KD.ZG)"
+  publisher: "World Bank, World Development Indicators"
+  accessed_at: "2026-12-30"
+  url: "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TH-1W-MY-ID"
+  tier: 1
+- id: wb-national-accounts
+  title: "เอกสารเศรษฐกิจไทย หัวข้อคุณภาพข้อมูลรายได้ประชาชาติ"
+  publisher: "World Bank"
+  accessed_at: "2026-12-30"
+  url: "https://documents1.worldbank.org/curated/en/471461468129889469/pdf/multi0page.pdf"
+  tier: 1
+- id: wb-overview
+  title: "Thailand Overview"
+  publisher: "World Bank"
+  accessed_at: "2026-12-30"
+  url: "https://www.worldbank.org/en/country/thailand/overview"
+  tier: 1
+- id: imf-1997
+  title: "IMF Approves US$3.9 Billion Stand-by Credit for Thailand"
+  publisher: "International Monetary Fund"
+  published_at: "1997-08"
+  accessed_at: "2026-12-30"
+  url: "https://www.imf.org/external/np/sec/pr/1997/pr9737.htm"
+  tier: 1
+- id: imf-1998
+  title: "IMF Concludes Article IV Consultation with Thailand"
+  publisher: "International Monetary Fund"
+  published_at: "1998-06-25"
+  accessed_at: "2026-12-30"
+  url: "https://www.imf.org/external/np/sec/pn/1998/pn9844.htm"
+  tier: 1
+- id: imf-1999
+  title: "IMF News Brief 99/16: Thailand"
+  publisher: "International Monetary Fund"
+  published_at: "1999"
+  accessed_at: "2026-12-30"
+  url: "https://www.imf.org/external/np/sec/nb/1999/nb9916.htm"
+  tier: 1
+- id: frbsf-1997
+  title: "Lessons from Thailand"
+  publisher: "Federal Reserve Bank of San Francisco, Economic Letter"
+  published_at: "1997-11-07"
+  accessed_at: "2026-12-30"
+  url: "https://www.frbsf.org/research-and-insights/publications/economic-letter/lessons-from-thailand"
+  tier: 2
+- id: yale-fidf
+  title: "Broad-Based Emergency Liquidity (Thailand, FIDF)"
+  publisher: "Yale Program on Financial Stability, New Bagehot Project"
+  accessed_at: "2026-12-30"
+  url: "https://newbagehot.yale.edu/node/239"
+  tier: 2
+- id: unu-thai-exports
+  title: "หนังสือว่าด้วยการส่งออกสินค้าอุตสาหกรรมของไทย บทที่ว่าด้วยนโยบายอัตราแลกเปลี่ยน"
+  publisher: "United Nations University Press"
+  accessed_at: "2026-12-30"
+  url: "https://archive.unu.edu/unupress/unupbooks/uu11ee/uu11ee0x.htm"
+  archive_url: "https://web.archive.org/web/20211023053035/https://archive.unu.edu/unupress/unupbooks/uu11ee/uu11ee0x.htm"
+  tier: 2
+- id: loc-1932
+  title: "Thailand: 1932 Coup"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/19.htm"
+  tier: 2
+- id: loc-1944-47
+  title: "Thailand: Pridi and the Civilian Regime, 1944–47"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/22.htm"
+  tier: 2
+- id: loc-1947
+  title: "Thailand: November 1947 Coup"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/24.htm"
+  tier: 2
+- id: loc-1951
+  title: "Thailand: November 1951 Coup"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/25.htm"
+  tier: 2
+- id: loc-1957
+  title: "Thailand: Phibun's Experiment with \"Democracy\""
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/26.htm"
+  tier: 2
+- id: loc-1958
+  title: "Thailand: Sarit's Return"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/28.htm"
+  tier: 2
+- id: loc-1963-71
+  title: "Thailand: Thai Politics and Foreign Policy, 1963–71"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/29.htm"
+  tier: 2
+- id: loc-1971
+  title: "Thailand: Thanom and the November 1971 Coup"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/30.htm"
+  tier: 2
+- id: loc-1973-77
+  title: "Thailand: End of Thanom Regime"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/31.htm"
+  tier: 2
+- id: loc-1976-80
+  title: "Thailand: Military Rule and a Limited Democracy"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/32.htm"
+  tier: 2
+- id: loc-prem
+  title: "Thailand: Prem in Power"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/33.htm"
+  tier: 2
+- id: loc-foreign-1977-83
+  title: "Thailand: Foreign Relations, 1977–83"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/34.htm"
+  tier: 2
+- id: loc-economy
+  title: "Thailand: Economic and Financial Development"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/62.htm"
+  tier: 2
+- id: kpi-prorogue-2476
+  title: "การเปลี่ยนแปลงทางการเมืองโดยพระราชกฤษฎีกา"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B9%81%E0%B8%9B%E0%B8%A5%E0%B8%87%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%94%E0%B8%A2%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%A4%E0%B8%A9%E0%B8%8E%E0%B8%B5%E0%B8%81%E0%B8%B2"
+  tier: 2
+- id: kpi-2476-04-01
+  title: "1 เมษายน พ.ศ. 2476"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=1_%E0%B9%80%E0%B8%A1%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2476"
+  tier: 2
+- id: kpi-2476-06-20
+  title: "20 มิถุนายน พ.ศ. 2476"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=20_%E0%B8%A1%E0%B8%B4%E0%B8%96%E0%B8%B8%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2476"
+  tier: 2
+- id: kpi-2476-11-02
+  title: "2 พฤศจิกายน พ.ศ. 2476"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=2_%E0%B8%9E%E0%B8%A4%E0%B8%A8%E0%B8%88%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2476"
+  tier: 2
+- id: kpi-sergeants
+  title: "กบฎนายสิบ"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%81%E0%B8%9A%E0%B8%8E%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%AA%E0%B8%B4%E0%B8%9A"
+  tier: 2
+- id: kpi-2478-08-05
+  title: "5 สิงหาคม พ.ศ. 2478"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=5_%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2478"
+  tier: 2
+- id: kpi-coup-2490
+  title: "รัฐประหาร พ.ศ. 2490"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=รัฐประหาร_พ.ศ._2490"
+  tier: 2
+- id: kpi-2490-11-08
+  title: "8 พฤศจิกายน พ.ศ. 2490"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=8_%E0%B8%9E%E0%B8%A4%E0%B8%A8%E0%B8%88%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2490"
+  tier: 2
+- id: kpi-khuang-2491
+  title: "การจี้นายควง 6 เมษายน 2491"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B5%E0%B9%89%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%A7%E0%B8%87_6_%E0%B9%80%E0%B8%A1%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B8%99_2491"
+  tier: 2
+- id: kpi-2491-04-06
+  title: "6 เมษายน พ.ศ. 2491"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=6_%E0%B9%80%E0%B8%A1%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2491"
+  tier: 2
+- id: kpi-general-staff
+  title: "กบฎเสนาธิการ"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%81%E0%B8%9A%E0%B8%8E%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B8%B2%E0%B8%98%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3"
+  tier: 2
+- id: kpi-2491-10-01
+  title: "1 ตุลาคม พ.ศ. 2491"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=1_%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2491"
+  tier: 2
+- id: kpi-palace
+  title: "กบฏวังหลวง"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%81%E0%B8%9A%E0%B8%8F%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87"
+  tier: 2
+- id: kpi-manhattan
+  title: "กบฎแมนฮัตตัน"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%81%E0%B8%9A%E0%B8%8E%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%AE%E0%B8%B1%E0%B8%95%E0%B8%95%E0%B8%B1%E0%B8%99"
+  tier: 2
+- id: kpi-coup-2494
+  title: "รัฐประหาร พ.ศ. 2494"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=รัฐประหาร_พ.ศ._2494"
+  tier: 2
+- id: kpi-2494-11-29
+  title: "29 พฤศจิกายน พ.ศ. 2494"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=29_%E0%B8%9E%E0%B8%A4%E0%B8%A8%E0%B8%88%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2494"
+  tier: 2
+- id: kpi-coup-2500
+  title: "รัฐประหาร พ.ศ. 2500"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=รัฐประหาร_พ.ศ._2500"
+  tier: 2
+- id: kpi-2501-10-20
+  title: "20 ตุลาคม พ.ศ. 2501"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=20_%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2501"
+  tier: 2
+- id: kpi-2506-12-08
+  title: "8 ธันวาคม พ.ศ. 2506"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=8_%E0%B8%98%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2506"
+  tier: 2
+- id: kpi-2511-06-20
+  title: "20 มิถุนายน พ.ศ. 2511"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=20_%E0%B8%A1%E0%B8%B4%E0%B8%96%E0%B8%B8%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2511"
+  tier: 2
+- id: kpi-coup-2514
+  title: "รัฐประหาร พ.ศ. 2514"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=รัฐประหาร_พ.ศ._2514"
+  tier: 2
+- id: kpi-2514-11-17
+  title: "17 พฤศจิกายน พ.ศ. 2514"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=17_%E0%B8%9E%E0%B8%A4%E0%B8%A8%E0%B8%88%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2514"
+  tier: 2
+- id: kpi-2516-10-14
+  title: "14 ตุลาคม พ.ศ. 2516"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=14_%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2516"
+  tier: 2
+- id: kpi-thanom
+  title: "ถนอม กิตติขจร"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%96%E0%B8%99%E0%B8%AD%E0%B8%A1_%E0%B8%81%E0%B8%B4%E0%B8%95%E0%B8%95%E0%B8%B4%E0%B8%82%E0%B8%88%E0%B8%A3"
+  tier: 2
+- id: kpi-sanya-politics
+  title: "การเมืองในสมัยนายกรัฐมนตรีพระราชทาน สัญญา ธรรมศักดิ์ (พ.ศ. 2516-2518)"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%83%E0%B8%99%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%A2%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%97%E0%B8%B2%E0%B8%99_%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2_%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%A8%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%B4%E0%B9%8C_%28%E0%B8%9E.%E0%B8%A8._2516-2518%29"
+  tier: 2
+- id: kpi-sanya
+  title: "สัญญา ธรรมศักดิ์"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2_%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%A8%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%B4%E0%B9%8C"
+  tier: 2
+- id: kpi-2517-10-07
+  title: "7 ตุลาคม พ.ศ. 2517"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=7_%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2517"
+  tier: 2
+- id: kpi-seni
+  title: "เสนีย์ ปราโมช"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B8%B5%E0%B8%A2%E0%B9%8C_%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B9%82%E0%B8%A1%E0%B8%8A"
+  tier: 2
+- id: kpi-2518-03-06
+  title: "6 มีนาคม พ.ศ. 2518"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=6_%E0%B8%A1%E0%B8%B5%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2518"
+  tier: 2
+- id: kpi-2518-03-14
+  title: "14 มีนาคม พ.ศ. 2518"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=14_%E0%B8%A1%E0%B8%B5%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2518"
+  tier: 2
+- id: kpi-ngernphan
+  title: "เงินผัน"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99%E0%B8%9C%E0%B8%B1%E0%B8%99"
+  tier: 2
+- id: kpi-2519-04-04
+  title: "4 เมษายน พ.ศ. 2519"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=4_%E0%B9%80%E0%B8%A1%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2519"
+  tier: 2
+- id: kpi-2519-10-06
+  title: "6 ตุลาคม พ.ศ. 2519"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=6_%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2519"
+  tier: 2
+- id: kpi-2519-10-08
+  title: "8 ตุลาคม พ.ศ. 2519"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=8_%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2519"
+  tier: 2
+- id: kpi-redgaurs
+  title: "กลุ่มกระทิงแดงและนวพล"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%81%E0%B8%A5%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B4%E0%B8%87%E0%B9%81%E0%B8%94%E0%B8%87%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%99%E0%B8%A7%E0%B8%9E%E0%B8%A5"
+  tier: 2
+- id: kpi-thanin
+  title: "ธานินทร์ กรัยวิเชียร"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C_%E0%B8%81%E0%B8%A3%E0%B8%B1%E0%B8%A2%E0%B8%A7%E0%B8%B4%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%A3"
+  tier: 2
+- id: kpi-hoi
+  title: "รัฐบาลหอย"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5%E0%B8%AB%E0%B8%AD%E0%B8%A2"
+  tier: 2
+- id: kpi-chalard
+  title: "กบฎพลเอกฉลาด หิรัญศิริ"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%81%E0%B8%9A%E0%B8%8E%E0%B8%9E%E0%B8%A5%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%89%E0%B8%A5%E0%B8%B2%E0%B8%94_%E0%B8%AB%E0%B8%B4%E0%B8%A3%E0%B8%B1%E0%B8%8D%E0%B8%A8%E0%B8%B4%E0%B8%A3%E0%B8%B4"
+  tier: 2
+- id: kpi-2520-03-26
+  title: "26 มีนาคม พ.ศ. 2520"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=26_%E0%B8%A1%E0%B8%B5%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2520"
+  tier: 2
+- id: kpi-2520-10-20
+  title: "20 ตุลาคม พ.ศ. 2520"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=20_%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2520"
+  tier: 2
+- id: kpi-2520-11-11
+  title: "11 พฤศจิกายน พ.ศ. 2520"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=11_%E0%B8%9E%E0%B8%A4%E0%B8%A8%E0%B8%88%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2520"
+  tier: 2
+- id: kpi-sangad
+  title: "สงัด ชลออยู่"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%AA%E0%B8%87%E0%B8%B1%E0%B8%94_%E0%B8%8A%E0%B8%A5%E0%B8%AD%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88"
+  tier: 2
+- id: kpi-2521-12-22
+  title: "22 ธันวาคม พ.ศ. 2521"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=22_%E0%B8%98%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2521"
+  tier: 2
+- id: kpi-2522-04-22
+  title: "22 เมษายน พ.ศ. 2522"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=22_%E0%B9%80%E0%B8%A1%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2522"
+  tier: 2
+- id: kpi-kriangsak
+  title: "เกรียงศักดิ์ ชมะนันทน์ : นายกฯผู้ลาออกกลางสภา"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B9%80%E0%B8%81%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%A8%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%B4%E0%B9%8C_%E0%B8%8A%E0%B8%A1%E0%B8%B0%E0%B8%99%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%99%E0%B9%8C_%3A_%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%AF%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%A5%E0%B8%B2%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%AA%E0%B8%A0%E0%B8%B2"
+  tier: 2
+- id: kpi-2523-03-03
+  title: "3 มีนาคม พ.ศ. 2523"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=3_%E0%B8%A1%E0%B8%B5%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2523"
+  tier: 2
+- id: kpi-half-democracy
+  title: "ประชาธิปไตยครึ่งใบ"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%98%E0%B8%B4%E0%B8%9B%E0%B9%84%E0%B8%95%E0%B8%A2%E0%B8%84%E0%B8%A3%E0%B8%B6%E0%B9%88%E0%B8%87%E0%B9%83%E0%B8%9A"
+  tier: 2
+- id: kpi-young-turks
+  title: "กบฏเมษาฮาวาย"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%81%E0%B8%9A%E0%B8%8F%E0%B9%80%E0%B8%A1%E0%B8%A9%E0%B8%B2%E0%B8%AE%E0%B8%B2%E0%B8%A7%E0%B8%B2%E0%B8%A2"
+  tier: 2
+- id: kpi-rebellion-2528
+  title: "กบฏ 9 กันยายน 2528"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=กบฏ_9_กันยายน_2528"
+  tier: 2
+- id: kpi-2531-04-29
+  title: "29 เมษายน พ.ศ. 2531"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=29_%E0%B9%80%E0%B8%A1%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2531"
+  tier: 2
+- id: kpi-2531-08-04
+  title: "4 สิงหาคม พ.ศ. 2531"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=4_%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2531"
+  tier: 2
+- id: kpi-battlefield
+  title: "นโยบายเปลี่ยนสนามรบให้เป็นสนามการค้า"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B8%AA%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%9A%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%AA%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B9%89%E0%B8%B2"
+  tier: 2
+- id: kpi-coup-2534
+  title: "รัฐประหาร 2534 (รสช.)"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=รัฐประหาร_2534_(รสช.)"
+  tier: 2
+- id: kpi-2534-02-23
+  title: "23 กุมภาพันธ์ พ.ศ. 2534"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=23_%E0%B8%81%E0%B8%B8%E0%B8%A1%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C_%E0%B8%9E.%E0%B8%A8._2534"
+  tier: 2
+- id: kpi-2534-03-02
+  title: "2 มีนาคม พ.ศ. 2534"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=2_%E0%B8%A1%E0%B8%B5%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2534"
+  tier: 2
+- id: kpi-anand
+  title: "อานันท์ ปันยารชุน"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%AD%E0%B8%B2%E0%B8%99%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B9%8C_%E0%B8%9B%E0%B8%B1%E0%B8%99%E0%B8%A2%E0%B8%B2%E0%B8%A3%E0%B8%8A%E0%B8%B8%E0%B8%99"
+  tier: 2
+- id: kpi-2535-04-07
+  title: "7 เมษายน พ.ศ. 2535"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=7_%E0%B9%80%E0%B8%A1%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2535"
+  tier: 2
+- id: kpi-2535-06-10
+  title: "10 มิถุนายน พ.ศ. 2535"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=10_%E0%B8%A1%E0%B8%B4%E0%B8%96%E0%B8%B8%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2535"
+  tier: 2
+- id: kpi-2535-09-13
+  title: "13 กันยายน พ.ศ. 2535"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=13_%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%A2%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2535"
+  tier: 2
+- id: kpi-chuan
+  title: "ชวน หลีกภัย"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%8A%E0%B8%A7%E0%B8%99_%E0%B8%AB%E0%B8%A5%E0%B8%B5%E0%B8%81%E0%B8%A0%E0%B8%B1%E0%B8%A2"
+  tier: 2
+- id: kpi-2538-05-19
+  title: "19 พฤษภาคม พ.ศ. 2538"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=19_%E0%B8%9E%E0%B8%A4%E0%B8%A9%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2538"
+  tier: 2
+- id: kpi-2538-07-13
+  title: "13 กรกฎาคม พ.ศ. 2538"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=13_%E0%B8%81%E0%B8%A3%E0%B8%81%E0%B8%8E%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2538"
+  tier: 2
+- id: kpi-banharn
+  title: "บรรหาร ศิลปอาชา"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B8%A8%E0%B8%B4%E0%B8%A5%E0%B8%9B%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%B2"
+  tier: 2
+- id: kpi-2539-11-25
+  title: "25 พฤศจิกายน พ.ศ. 2539"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=25_%E0%B8%9E%E0%B8%A4%E0%B8%A8%E0%B8%88%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2539"
+  tier: 2
+- id: kpi-tomyum
+  title: "วิกฤตต้มยำกุ้ง"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%A4%E0%B8%95%E0%B8%95%E0%B9%89%E0%B8%A1%E0%B8%A2%E0%B8%B3%E0%B8%81%E0%B8%B8%E0%B9%89%E0%B8%87"
+  tier: 2
+- id: kpi-2540-10-11
+  title: "11 ตุลาคม พ.ศ. 2540"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=11_%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2540"
+  tier: 2
+- id: kpi-cobra
+  title: "กลุ่มงูเห่า"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%81%E0%B8%A5%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%87%E0%B8%B9%E0%B9%80%E0%B8%AB%E0%B9%88%E0%B8%B2"
+  tier: 2
+- id: kpi-2544-01-06
+  title: "6 มกราคม พ.ศ. 2544"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=6_%E0%B8%A1%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2544"
+  tier: 2
+- id: kpi-thaksin
+  title: "ทักษิณ ชินวัตร"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%97%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B8%B4%E0%B8%93_%E0%B8%8A%E0%B8%B4%E0%B8%99%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%A3"
+  tier: 2
+- id: kpi-thaksinomics
+  title: "ทักษิโนมิค"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%97%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B8%B4%E0%B9%82%E0%B8%99%E0%B8%A1%E0%B8%B4%E0%B8%84"
+  tier: 2
+- id: kpi-populism
+  title: "นโยบายประชานิยม"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%99%E0%B8%B4%E0%B8%A2%E0%B8%A1"
+  tier: 2
+- id: kpi-coup-2549
+  title: "รัฐประหาร 19 กันยายน 2549"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=รัฐประหาร_19_กันยายน_2549"
+  tier: 2
+- id: kpi-2549-09-19
+  title: "19 กันยายน พ.ศ. 2549"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=19_%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%A2%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2549"
+  tier: 2
+- id: kpi-surayud
+  title: "สุรยุทธ์ จุลานนท์"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%AA%E0%B8%B8%E0%B8%A3%E0%B8%A2%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%8C_%E0%B8%88%E0%B8%B8%E0%B8%A5%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%97%E0%B9%8C"
+  tier: 2
+- id: kpi-samak
+  title: "สมัคร สุนทรเวช"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B8%A3_%E0%B8%AA%E0%B8%B8%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%8A"
+  tier: 2
+- id: kpi-abhisit
+  title: "อภิสิทธิ์ เวชชาชีวะ"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B4%E0%B9%8C_%E0%B9%80%E0%B8%A7%E0%B8%8A%E0%B8%8A%E0%B8%B2%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B0"
+  tier: 2
+- id: kpi-2554-07-03
+  title: "3 กรกฎาคม พ.ศ. 2554"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=3_%E0%B8%81%E0%B8%A3%E0%B8%81%E0%B8%8E%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2554"
+  tier: 2
+- id: kpi-2554-08-08
+  title: "8 สิงหาคม พ.ศ. 2554"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=8_%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2554"
+  tier: 2
+- id: kpi-yingluck
+  title: "ยิ่งลักษณ์ ชินวัตร"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%A2%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B8%93%E0%B9%8C_%E0%B8%8A%E0%B8%B4%E0%B8%99%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%A3"
+  tier: 2
+- id: kpi-rice-case
+  title: "คดีจำนำข้าว"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%B3%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7"
+  tier: 2
+- id: kpi-coup-2557
+  title: "รัฐประหาร 2557 (คสช.)"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=รัฐประหาร_2557_(คสช.)"
+  tier: 2
+- id: kpi-prayut
+  title: "ประยุทธ์ จันทร์โอชา"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%8C_%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C%E0%B9%82%E0%B8%AD%E0%B8%8A%E0%B8%B2"
+  tier: 2
+- id: kpi-eight-years
+  title: "นายกฯ 8 ปี"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%AF_8_%E0%B8%9B%E0%B8%B5"
+  tier: 2
+- id: kpi-cross-bloc
+  title: "รัฐบาลข้ามขั้ว"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B8%82%E0%B8%B1%E0%B9%89%E0%B8%A7"
+  tier: 2
+- id: kpi-paetongtarn
+  title: "แพทองธาร ชินวัตร หัวหน้าครอบครัวเพื่อไทย"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B9%81%E0%B8%9E%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%98%E0%B8%B2%E0%B8%A3_%E0%B8%8A%E0%B8%B4%E0%B8%99%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%A3_%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%97%E0%B8%A2"
+  tier: 2
+- id: globalsecurity-coups
+  title: "Government by Coup"
+  publisher: "GlobalSecurity.org"
+  accessed_at: "2026-12-30"
+  url: "https://www.globalsecurity.org/military/world/thailand/government-coup.htm"
+  tier: 3
+- id: newmandala-coups
+  title: "Who's who in the Thai coup"
+  publisher: "New Mandala, Australian National University"
+  accessed_at: "2026-12-30"
+  url: "https://www.newmandala.org/whos-who-in-the-thai-coup/"
+  tier: 2
+- id: bangkokbiz-13
+  title: "ไทม์ไลน์รัฐประหาร 13 ครั้ง"
+  publisher: "กรุงเทพธุรกิจ"
+  accessed_at: "2026-12-30"
+  url: "https://www.bangkokbiznews.com/politics/897979"
+  tier: 3
+- id: thaipbs-coups
+  title: "สถิติรัฐประหารทั่วโลก ปี 2493–2565"
+  publisher: "Thai PBS"
+  accessed_at: "2026-12-30"
+  url: "https://www.thaipbs.or.th/now/infographic/331"
+  tier: 3
+- id: bbc-timeline
+  title: "Thailand profile – Timeline"
+  publisher: "BBC News"
+  accessed_at: "2026-12-30"
+  url: "https://www.bbc.com/news/world-asia-15641745"
+  tier: 3
+- id: hrw-drugs-2004
+  title: "Not Enough Graves: The War on Drugs, HIV/AIDS, and Violations of Human Rights"
+  publisher: "Human Rights Watch"
+  published_at: "2004-07"
+  accessed_at: "2026-12-30"
+  url: "https://www.hrw.org/reports/2004/thailand0704/"
+  tier: 3
+- id: hrw-2005
+  title: "World Report 2005: Thailand"
+  publisher: "Human Rights Watch"
+  published_at: "2005"
+  accessed_at: "2026-12-30"
+  url: "https://www.hrw.org/world-report/2005/country-chapters/thailand"
+  tier: 3
+- id: hrw-2008
+  title: "World Report 2008: Thailand"
+  publisher: "Human Rights Watch"
+  published_at: "2008"
+  accessed_at: "2026-12-30"
+  url: "https://www.hrw.org/world-report/2008/country-chapters/thailand"
+  tier: 3
+- id: hrw-2010
+  title: "Descent into Chaos: Thailand's 2010 Red Shirt Protests and the Government Crackdown"
+  publisher: "Human Rights Watch"
+  published_at: "2011-05-03"
+  accessed_at: "2026-12-30"
+  url: "https://www.hrw.org/report/2011/05/03/descent-chaos/thailands-2010-red-shirt-protests-and-government-crackdown"
+  tier: 3
+- id: hrw-2015
+  title: "World Report 2015: Thailand"
+  publisher: "Human Rights Watch"
+  published_at: "2015"
+  accessed_at: "2026-12-30"
+  url: "https://www.hrw.org/world-report/2015/country-chapters/thailand"
+  tier: 3
+- id: hrw-2021
+  title: "World Report 2021: Thailand"
+  publisher: "Human Rights Watch"
+  published_at: "2021"
+  accessed_at: "2026-12-30"
+  url: "https://www.hrw.org/world-report/2021/country-chapters/thailand"
+  tier: 3
+- id: hrw-2025
+  title: "World Report 2025: Thailand"
+  publisher: "Human Rights Watch"
+  published_at: "2025"
+  accessed_at: "2026-12-30"
+  url: "https://www.hrw.org/world-report/2025/country-chapters/thailand"
+  tier: 3
+- id: hrw-2026
+  title: "World Report 2026: Thailand"
+  publisher: "Human Rights Watch"
+  published_at: "2026"
+  accessed_at: "2026-12-30"
+  url: "https://www.hrw.org/world-report/2026/country-chapters/thailand"
+  tier: 3
+- id: aj-2006
+  title: "Asia jitters as Thai stocks plunge"
+  publisher: "Al Jazeera"
+  published_at: "2006-12-19"
+  accessed_at: "2026-12-30"
+  url: "https://www.aljazeera.com/news/2006/12/19/asia-jitters-as-thai-stocks-plunge"
+  tier: 3
+- id: taipeitimes-2006
+  title: "รายงานข่าวตลาดหุ้นไทยหลังมาตรการกันสำรอง 30% (21 ธ.ค. 2549)"
+  publisher: "Taipei Times"
+  published_at: "2006-12-21"
+  accessed_at: "2026-12-30"
+  url: "https://www.taipeitimes.com/News/front/archives/2006/12/21/2003341277"
+  tier: 3
+- id: aj-2008
+  title: "Thai protesters end airport siege"
+  publisher: "Al Jazeera"
+  published_at: "2008-12-03"
+  accessed_at: "2026-12-30"
+  url: "https://www.aljazeera.com/news/2008/12/3/thai-protesters-end-airport-siege"
+  tier: 3
+- id: aj-2024
+  title: "Thai court orders dismissal of Prime Minister Srettha Thavisin"
+  publisher: "Al Jazeera"
+  published_at: "2024-08-14"
+  accessed_at: "2026-12-30"
+  url: "https://www.aljazeera.com/news/2024/8/14/thai-court-orders-dismissal-of-prime-minister-srettha-thavisin"
+  tier: 3
+- id: aj-2025-08
+  title: "Thai court removes Prime Minister Paetongtarn Shinawatra from office"
+  publisher: "Al Jazeera"
+  published_at: "2025-08-29"
+  accessed_at: "2026-12-30"
+  url: "https://www.aljazeera.com/news/2025/8/29/thai-court-removes-prime-minister-paetongtarn-shinawatra-from-office"
+  tier: 3
+- id: npr-2025
+  title: "Thai court dismisses prime minister over compromising phone call with Cambodian leader"
+  publisher: "NPR / Associated Press"
+  published_at: "2025-08-29"
+  accessed_at: "2026-12-30"
+  url: "https://www.npr.org/2025/08/29/nx-s1-5521908/thai-court-dismisses-prime-minister-compromising-phone-call-cambodia"
+  tier: 3
+- id: aj-2025-09
+  title: "Anutin Charnvirakul takes office as Thailand PM after royal endorsement"
+  publisher: "Al Jazeera"
+  published_at: "2025-09-07"
+  accessed_at: "2026-12-30"
+  url: "https://www.aljazeera.com/news/2025/9/7/anutin-charnvirakul-takes-office-as-thailand-pm-after-royal-endorsement"
+  tier: 3
+- id: star-2026
+  title: "Thai PM Anutin survives court ruling on election ballots"
+  publisher: "The Star / Bloomberg"
+  published_at: "2026-09-28"
+  accessed_at: "2026-12-30"
+  url: "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/28/thai-pm-anutin-survives-court-ruling-on-election-ballots"
+  tier: 3
+- id: wiki-pms
+  title: "List of prime ministers of Thailand"
+  publisher: "Wikipedia (อังกฤษ)"
+  accessed_at: "2026-12-30"
+  url: "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Thailand"
+  tier: 4
+- id: kpi-2481-01-29
+  title: "29 มกราคม พ.ศ. 2481"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=29_%E0%B8%A1%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2481"
+  tier: 2
+- id: kpi-prem
+  title: "เปรม ติณสูลานนท์"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B9%80%E0%B8%9B%E0%B8%A3%E0%B8%A1_%E0%B8%95%E0%B8%B4%E0%B8%93%E0%B8%AA%E0%B8%B9%E0%B8%A5%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%97%E0%B9%8C"
+  tier: 2
+- id: kpi-somchai
+  title: "สมชาย วงศ์สวัสดิ์"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%AA%E0%B8%A1%E0%B8%8A%E0%B8%B2%E0%B8%A2_%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%AA%E0%B8%94%E0%B8%B4%E0%B9%8C"
+  tier: 2
+- id: kpi-suchinda
+  title: "สุจินดา คราประยูร"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%AA%E0%B8%B8%E0%B8%88%E0%B8%B4%E0%B8%99%E0%B8%94%E0%B8%B2_%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B9%E0%B8%A3"
+  tier: 2
+- id: wb-flood-2012
+  title: "Thai Flood 2011: Rapid Assessment for Resilient Recovery and Reconstruction Planning – Overview"
+  publisher: "World Bank"
+  published_at: "2012"
+  accessed_at: "2026-12-30"
+  url: "https://documents1.worldbank.org/curated/en/677841468335414861/txt/698220WP0v10P106011020120Box370022B.txt"
+  tier: 1
+- id: scirep-covid-2022
+  title: "Reconstruction of the transmission dynamics of the first COVID-19 epidemic wave in Thailand"
+  publisher: "Scientific Reports"
+  published_at: "2022"
+  accessed_at: "2026-12-30"
+  url: "https://www.nature.com/articles/s41598-022-06008-x"
+  tier: 2
+- id: aj-2025-10
+  title: "Trump signs Thailand-Cambodia ceasefire pact at ASEAN summit in Malaysia"
+  publisher: "Al Jazeera"
+  published_at: "2025-10-26"
+  accessed_at: "2026-12-30"
+  url: "https://www.aljazeera.com/news/2025/10/26/trump-jointly-signs-thailand-cambodia-ceasefire-agreement-at-asean-summit"
+  tier: 3
+- id: thaipbs-2026
+  title: "Bhumjaithai sweeps election with 194 seats in landslide victory"
+  publisher: "Thai PBS World"
+  published_at: "2026-02-09"
+  accessed_at: "2026-12-30"
+  url: "https://www.thaipbsworld.com/election-2026/bhumjaithai-sweeps-election-with-194-seats-in-landslide-victory"
+  tier: 3
+- id: tpn-2026
+  title: "Thai Parliament Re-Elects Anutin Charnvirakul as Prime Minister in Landslide Vote"
+  publisher: "TPN National"
+  published_at: "2026-03-19"
+  accessed_at: "2026-12-30"
+  url: "https://tpnnational.com/2026/03/19/thai-parliament-re-elects-anutin-charnvirakul-as-prime-minister-in-landslide-vote/"
+  tier: 3
+- id: kpi-2475-06-24
+  title: "24 มิถุนายน พ.ศ. 2475"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=24_%E0%B8%A1%E0%B8%B4%E0%B8%96%E0%B8%B8%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2475"
+  tier: 2
+- id: kpi-2475-06-27
+  title: "27 มิถุนายน พ.ศ. 2475"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=27_%E0%B8%A1%E0%B8%B4%E0%B8%96%E0%B8%B8%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2475"
+  tier: 2
+- id: kpi-2475-06-28
+  title: "28 มิถุนายน พ.ศ. 2475"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=28_%E0%B8%A1%E0%B8%B4%E0%B8%96%E0%B8%B8%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2475"
+  tier: 2
+- id: kpi-2477-03-02
+  title: "2 มีนาคม พ.ศ. 2477"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=2_%E0%B8%A1%E0%B8%B5%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2477"
+  tier: 2
+- id: kpi-2481-12-16
+  title: "16 ธันวาคม พ.ศ. 2481"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=16_%E0%B8%98%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2481"
+  tier: 2
+- id: kpi-2484-12-08
+  title: "8 ธันวาคม พ.ศ. 2484"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=8_%E0%B8%98%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2484"
+  tier: 2
+- id: kpi-2485-01-25
+  title: "25 มกราคม พ.ศ. 2485"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=25_%E0%B8%A1%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2485"
+  tier: 2
+- id: kpi-2488-08-16
+  title: "16 สิงหาคม พ.ศ. 2488"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=16_%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2488"
+  tier: 2
+- id: kpi-2488-08-31
+  title: "31 สิงหาคม พ.ศ. 2488"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=31_%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2488"
+  tier: 2
+- id: kpi-2488-09-17
+  title: "17 กันยายน พ.ศ. 2488"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=17_%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%A2%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2488"
+  tier: 2
+- id: kpi-2489-01-06
+  title: "6 มกราคม พ.ศ. 2489"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=6_%E0%B8%A1%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2489"
+  tier: 2
+- id: kpi-2489-03-24
+  title: "24 มีนาคม พ.ศ. 2489"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=24_%E0%B8%A1%E0%B8%B5%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2489"
+  tier: 2
+- id: kpi-2489-05-09
+  title: "9 พฤษภาคม พ.ศ. 2489"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=9_%E0%B8%9E%E0%B8%A4%E0%B8%A9%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2489"
+  tier: 2
+- id: kpi-2489-08-23
+  title: "23 สิงหาคม พ.ศ. 2489"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=23_%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2489"
+  tier: 2
+- id: kpi-2490-11-10
+  title: "10 พฤศจิกายน พ.ศ. 2490"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=10_%E0%B8%9E%E0%B8%A4%E0%B8%A8%E0%B8%88%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2490"
+  tier: 2
+- id: kpi-2491-04-08
+  title: "8 เมษายน พ.ศ. 2491"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=8_%E0%B9%80%E0%B8%A1%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2491"
+  tier: 2
+- id: kpi-2492-03-23
+  title: "23 มีนาคม พ.ศ. 2492"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=23_%E0%B8%A1%E0%B8%B5%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2492"
+  tier: 2
+- id: kpi-2500-02-26
+  title: "26 กุมภาพันธ์ พ.ศ. 2500"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=26_%E0%B8%81%E0%B8%B8%E0%B8%A1%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C_%E0%B8%9E.%E0%B8%A8._2500"
+  tier: 2
+- id: kpi-2500-09-16
+  title: "16 กันยายน พ.ศ. 2500"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=16_%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%A2%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2500"
+  tier: 2
+- id: kpi-2500-09-21
+  title: "21 กันยายน พ.ศ. 2500"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=21_%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%A2%E0%B8%B2%E0%B8%A2%E0%B8%99_%E0%B8%9E.%E0%B8%A8._2500"
+  tier: 2
+- id: kpi-2500-12-15
+  title: "15 ธันวาคม พ.ศ. 2500"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=15_%E0%B8%98%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2500"
+  tier: 2
+- id: kpi-2501-01-01
+  title: "1 มกราคม พ.ศ. 2501"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=1_%E0%B8%A1%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2501"
+  tier: 2
+- id: kpi-2502-02-09
+  title: "9 กุมภาพันธ์ พ.ศ. 2502"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=9_%E0%B8%81%E0%B8%B8%E0%B8%A1%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C_%E0%B8%9E.%E0%B8%A8._2502"
+  tier: 2
+- id: kpi-phahon
+  title: "พระยาพหลพลพยุหเสนา"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B2%E0%B8%9E%E0%B8%AB%E0%B8%A5%E0%B8%9E%E0%B8%A5%E0%B8%9E%E0%B8%A2%E0%B8%B8%E0%B8%AB%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B8%B2"
+  tier: 2
+- id: kpi-phibun
+  title: "แปลก พิบูลสงคราม"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B9%81%E0%B8%9B%E0%B8%A5%E0%B8%81_%E0%B8%9E%E0%B8%B4%E0%B8%9A%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1"
+  tier: 2
+- id: kpi-khuang
+  title: "ควง อภัยวงศ์"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%84%E0%B8%A7%E0%B8%87_%E0%B8%AD%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C"
+  tier: 2
+- id: kpi-thawi
+  title: "ทวี บุณยเกตุ"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%97%E0%B8%A7%E0%B8%B5_%E0%B8%9A%E0%B8%B8%E0%B8%93%E0%B8%A2%E0%B9%80%E0%B8%81%E0%B8%95%E0%B8%B8"
+  tier: 2
+- id: kpi-pridi
+  title: "ปรีดี พนมยงค์"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%9B%E0%B8%A3%E0%B8%B5%E0%B8%94%E0%B8%B5_%E0%B8%9E%E0%B8%99%E0%B8%A1%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B9%8C"
+  tier: 2
+- id: kpi-thawan
+  title: "ถวัลย์ ธำรงนาวาสวัสดิ์"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%96%E0%B8%A7%E0%B8%B1%E0%B8%A5%E0%B8%A2%E0%B9%8C_%E0%B8%98%E0%B8%B3%E0%B8%A3%E0%B8%87%E0%B8%99%E0%B8%B2%E0%B8%A7%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%AA%E0%B8%94%E0%B8%B4%E0%B9%8C"
+  tier: 2
+- id: kpi-phote
+  title: "พจน์ สารสิน"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%9E%E0%B8%88%E0%B8%99%E0%B9%8C_%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%B4%E0%B8%99"
+  tier: 2
+- id: kpi-khana-ratsadon
+  title: "คณะราษฎร"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%84%E0%B8%93%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%A9%E0%B8%8E%E0%B8%A3"
+  tier: 2
+- id: kpi-four-ministers
+  title: "เหตุการณ์สังหาร 4 อดีตรัฐมนตรี"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3_4_%E0%B8%AD%E0%B8%94%E0%B8%B5%E0%B8%95%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B5"
+  tier: 2
+- id: loc-phibun
+  title: "Thailand: Phibun and the Nationalist Regime"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/20.htm"
+  tier: 2
+- id: loc-ww2
+  title: "Thailand: World War II"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/21.htm"
+  tier: 2
+- id: loc-1946-47
+  title: "Thailand: Return of Phibun and the Military"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/23.htm"
+  tier: 2
+- id: icj-45
+  title: "Temple of Preah Vihear (Cambodia v. Thailand)"
+  publisher: "International Court of Justice"
+  accessed_at: "2026-12-30"
+  url: "https://www.icj-cij.org/case/45"
+  tier: 1
+- id: gov-pm-1
+  title: "ทำเนียบนายกรัฐมนตรี: ประยุทธ์–อนุทิน"
+  publisher: "สำนักนายกรัฐมนตรี (E-Museum รัฐบาลไทย)"
+  accessed_at: "2026-12-30"
+  url: "https://archives.thaigov.go.th/th/history/prime-minister?page=1"
+  tier: 1
+- id: gov-pm-2
+  title: "ทำเนียบนายกรัฐมนตรี: สมัคร–ยิ่งลักษณ์"
+  publisher: "สำนักนายกรัฐมนตรี (E-Museum รัฐบาลไทย)"
+  accessed_at: "2026-12-30"
+  url: "https://archives.thaigov.go.th/th/history/prime-minister?page=2"
+  tier: 1
+- id: gov-pm-3
+  title: "ทำเนียบนายกรัฐมนตรี: บรรหาร–สุรยุทธ์"
+  publisher: "สำนักนายกรัฐมนตรี (E-Museum รัฐบาลไทย)"
+  accessed_at: "2026-12-30"
+  url: "https://archives.thaigov.go.th/th/history/prime-minister?page=3"
+  tier: 1
+- id: gov-pm-4
+  title: "ทำเนียบนายกรัฐมนตรี: ชาติชาย–ชวน"
+  publisher: "สำนักนายกรัฐมนตรี (E-Museum รัฐบาลไทย)"
+  accessed_at: "2026-12-30"
+  url: "https://archives.thaigov.go.th/th/history/prime-minister?page=4"
+  tier: 1
+- id: gov-pm-5
+  title: "ทำเนียบนายกรัฐมนตรี: คึกฤทธิ์–เปรม"
+  publisher: "สำนักนายกรัฐมนตรี (E-Museum รัฐบาลไทย)"
+  accessed_at: "2026-12-30"
+  url: "https://archives.thaigov.go.th/th/history/prime-minister?page=5"
+  tier: 1
+- id: gov-pm-6
+  title: "ทำเนียบนายกรัฐมนตรี: พจน์–สัญญา"
+  publisher: "สำนักนายกรัฐมนตรี (E-Museum รัฐบาลไทย)"
+  accessed_at: "2026-12-30"
+  url: "https://archives.thaigov.go.th/th/history/prime-minister?page=6"
+  tier: 1
+- id: gov-pm-7
+  title: "ทำเนียบนายกรัฐมนตรี: ทวี–ถวัลย์"
+  publisher: "สำนักนายกรัฐมนตรี (E-Museum รัฐบาลไทย)"
+  accessed_at: "2026-12-30"
+  url: "https://archives.thaigov.go.th/th/history/prime-minister?page=7"
+  tier: 1
+- id: gov-pm-8
+  title: "ทำเนียบนายกรัฐมนตรี: พระยามโนฯ–ควง"
+  publisher: "สำนักนายกรัฐมนตรี (E-Museum รัฐบาลไทย)"
+  accessed_at: "2026-12-30"
+  url: "https://archives.thaigov.go.th/th/history/prime-minister?page=8"
+  tier: 1
+- id: soc-cabinet-66
+  title: "คณะรัฐมนตรีชุดปัจจุบัน (คณะที่ 66)"
+  publisher: "สำนักเลขาธิการคณะรัฐมนตรี"
+  accessed_at: "2026-12-30"
+  url: "https://www2.soc.go.th/page-289/"
+  tier: 1
+- id: cn-mfa-1975
+  title: "Joint Communique on the Establishment of Diplomatic Relations Between the Kingdom of Thailand and the People’s Republic of China"
+  publisher: "กระทรวงการต่างประเทศ สาธารณรัฐประชาชนจีน"
+  accessed_at: "2026-12-30"
+  url: "https://www.fmprc.gov.cn/mfa_eng/gjhdq_665435/2675_665437/2787_663568/2788_663570/202406/t20240607_11413838.html"
+  tier: 1
+- id: frus-1977
+  title: "Foreign Relations of the United States, 1977–1980, Volume XXII, Document 160"
+  publisher: "U.S. Department of State, Office of the Historian"
+  accessed_at: "2026-12-30"
+  url: "https://history.state.gov/historicaldocuments/frus1977-80v22/d160"
+  tier: 1
+- id: frus-1946
+  title: "Foreign Relations of the United States, 1946, Volume VIII, Document 877"
+  publisher: "U.S. Department of State, Office of the Historian"
+  accessed_at: "2026-12-30"
+  url: "https://history.state.gov/historicaldocuments/frus1946v08/d877"
+  tier: 1
+- id: state-seato
+  title: "Southeast Asia Treaty Organization (SEATO), 1954"
+  publisher: "U.S. Department of State, Office of the Historian"
+  accessed_at: "2026-12-30"
+  url: "https://history.state.gov/milestones/1953-1960/seato"
+  tier: 1
+- id: unscr-13
+  title: "Resolution 13 (1946) - Admission of Siam (Thailand) to membership in the United Nations"
+  publisher: "UNSCR"
+  accessed_at: "2026-12-30"
+  url: "https://unscr.com/en/resolutions/13/"
+  tier: 2
+- id: ohchr-marriage-2025
+  title: "UN Human Rights Office welcomes enactment of historic marriage equality law in Thailand"
+  publisher: "United Nations in Thailand"
+  accessed_at: "2026-12-30"
+  url: "https://thailand.un.org/en/288067-un-human-rights-office-welcomes-enactment-historic-marriage-equality-law-thailand-legalising"
+  tier: 1
+- id: who-covid-2020
+  title: "COVID-19: WHO’s Action in Countries, Thailand case study (September 2020)"
+  publisher: "World Health Organization"
+  accessed_at: "2026-12-30"
+  url: "https://www.who.int/docs/default-source/coronaviruse/country-case-studies/thailand-c19-case-study-20-september.pdf?sfvrsn=d5534183_2&download=true"
+  tier: 1
+- id: ipu-1975
+  title: "Thailand: Parliamentary election 1975"
+  publisher: "Inter-Parliamentary Union"
+  accessed_at: "2026-12-30"
+  url: "http://archive.ipu.org/parline-e/reports/arc/THAILAND_1975_E.PDF"
+  tier: 2
+- id: ipu-1979
+  title: "Thailand: Parliamentary election 1979"
+  publisher: "Inter-Parliamentary Union"
+  accessed_at: "2026-12-30"
+  url: "http://archive.ipu.org/parline-e/reports/arc/THAILAND_1979_E.PDF"
+  tier: 2
+- id: ipu-1988
+  title: "Thailand: Parliamentary election 1988"
+  publisher: "Inter-Parliamentary Union"
+  accessed_at: "2026-12-30"
+  url: "http://archive.ipu.org/parline-e/reports/arc/THAILAND_1988_E.PDF"
+  tier: 2
+- id: ipu-1992
+  title: "Thailand: Parliamentary election September 1992"
+  publisher: "Inter-Parliamentary Union"
+  accessed_at: "2026-12-30"
+  url: "http://archive.ipu.org/parline-e/reports/arc/2311_92.htm"
+  tier: 2
+- id: ipu-1995
+  title: "Thailand: Parliamentary election 1995"
+  publisher: "Inter-Parliamentary Union"
+  accessed_at: "2026-12-30"
+  url: "http://archive.ipu.org/parline-e/reports/arc/2311_95.htm"
+  tier: 2
+- id: ipu-1996
+  title: "Thailand: Parliamentary election 1996"
+  publisher: "Inter-Parliamentary Union"
+  accessed_at: "2026-12-30"
+  url: "http://archive.ipu.org/parline-e/reports/arc/2311_96.htm"
+  tier: 2
+- id: ipu-2001
+  title: "Thailand: Parliamentary election 2001"
+  publisher: "Inter-Parliamentary Union"
+  accessed_at: "2026-12-30"
+  url: "http://archive.ipu.org/parline-e/reports/arc/2311_01.htm"
+  tier: 2
+- id: ipu-2005
+  title: "Thailand: Parliamentary election 2005"
+  publisher: "Inter-Parliamentary Union"
+  accessed_at: "2026-12-30"
+  url: "http://archive.ipu.org/parline-e/reports/arc/2311_05.htm"
+  tier: 2
+- id: ipu-2007
+  title: "Thailand: Parliamentary election 2007"
+  publisher: "Inter-Parliamentary Union"
+  accessed_at: "2026-12-30"
+  url: "http://archive.ipu.org/parline-e/reports/arc/2311_07.htm"
+  tier: 2
+- id: ipu-2011
+  title: "Thailand: Parliamentary election 2011"
+  publisher: "Inter-Parliamentary Union"
+  accessed_at: "2026-12-30"
+  url: "http://archive.ipu.org/parline-e/reports/arc/2311_11.htm"
+  tier: 2
+- id: kpi-rebellions
+  title: "กบฎ"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%81%E0%B8%9A%E0%B8%8E"
+  tier: 2
+- id: anu-order-66
+  title: "The Communist Insurgency and Military-Initiated Liberalisation"
+  publisher: "ANU Press"
+  accessed_at: "2026-12-30"
+  url: "https://press-files.anu.edu.au/downloads/press/p33231/html/ch03s05.html"
+  tier: 2
+- id: pridi-boworadet
+  title: "กบฏบวรเดช ตุลาคม 2476"
+  publisher: "สถาบันปรีดี พนมยงค์"
+  accessed_at: "2026-12-30"
+  url: "https://pridi.or.th/th/content/2021/10/857"
+  tier: 2
+- id: pridi-general-staff
+  title: "กบฏเสนาธิการ ผลผลิตของการต่อต้านคณะรัฐประหาร"
+  publisher: "สถาบันปรีดี พนมยงค์"
+  accessed_at: "2026-12-30"
+  url: "https://pridi.or.th/th/content/2021/02/601"
+  tier: 2
+- id: pridi-palace
+  title: "ขบวนการประชาธิปไตย 26 กุมภาพันธ์ 2492 : ประวัติศาสตร์การเมืองไทยที่ไม่มีในหนังสือเรียน"
+  publisher: "สถาบันปรีดี พนมยงค์"
+  accessed_at: "2026-12-30"
+  url: "https://pridi.or.th/th/content/2023/02/1440"
+  tier: 2
+- id: pridi-four-ministers
+  title: "ปฏิบัติการฆาตกรรมทางการเมือง : 4 อดีตรัฐมนตรีอีสาน"
+  publisher: "สถาบันปรีดี พนมยงค์"
+  accessed_at: "2026-12-30"
+  url: "https://pridi.or.th/th/content/2021/03/629"
+  tier: 2
+- id: supreme-court-1009-2504
+  title: "อ่านคำพิพากษาคดีฆาตกรรมทางการเมือง “สี่อดีตรัฐมนตรี”"
+  publisher: "สถาบันปรีดี พนมยงค์"
+  accessed_at: "2026-12-30"
+  url: "https://pridi.or.th/th/content/2023/03/1446"
+  tier: 2
+- id: pridi-police-state
+  title: "ภายใต้ดวงอาทิตย์นี้ ไม่มีสิ่งใดที่ตำรวจไทยทำไม่ได้"
+  publisher: "สถาบันปรีดี พนมยงค์"
+  accessed_at: "2026-12-30"
+  url: "https://pridi.or.th/th/content/2021/08/815"
+  tier: 2
+- id: pridi-coup-count
+  title: "รัฐประหารครั้งแรกในระบอบประชาธิปไตย"
+  publisher: "สถาบันปรีดี พนมยงค์"
+  accessed_at: "2026-12-30"
+  url: "https://pridi.or.th/th/content/2022/04/1035"
+  tier: 2
+- id: tcij-coups
+  title: "รัฐประหารในประเทศไทย"
+  publisher: "TCIJ"
+  accessed_at: "2026-12-30"
+  url: "https://www.tcijthai.com/news/2014/05/watch/4265"
+  tier: 3
+- id: bangkokbiz-constitutions
+  title: "“9 ทศวรรษ” ประชาธิปไตยไทย ส่องรัฐธรรมนูญ 20 ฉบับ"
+  publisher: "กรุงเทพธุรกิจ"
+  accessed_at: "2026-12-30"
+  url: "https://www.bangkokbiznews.com/politics/1011773"
+  tier: 3
+- id: thaipbs-1981
+  title: "กบฏยังเติร์ก 1–3 เมษายน 2524"
+  publisher: "Thai PBS"
+  accessed_at: "2026-12-30"
+  url: "https://www.thaipbs.or.th/news/content/280542"
+  tier: 3
+- id: komchadluek-1939
+  title: "20 พ.ย. 2482 18 กบฏ โทษประหาร โดยศาลพิเศษ"
+  publisher: "คมชัดลึก"
+  accessed_at: "2026-12-30"
+  url: "https://www.komchadluek.net/today-in-history/352847"
+  tier: 3
+- id: komchadluek-chavalit
+  title: "6 พ.ย. 2540 ต้มยำกุ้งเป็นพิษ บิ๊กจิ๋วประกาศลาออกจากนายกฯ"
+  publisher: "คมชัดลึก"
+  accessed_at: "2026-12-30"
+  url: "https://www.komchadluek.net/news/today-in-history/300958"
+  tier: 3
+- id: way-coup-reasons
+  title: "‘ยึดอำนาจแล้วภาคภูมิใจ ทหารไทยทำเอง!’: ทำไมทหารไทยจึงภูมิใจกับรัฐประหาร"
+  publisher: "WAY Magazine"
+  accessed_at: "2026-12-30"
+  url: "https://waymagazine.org/coup-2534-2549-2557/"
+  tier: 3
+- id: the101-order-66
+  title: "ความเขลาของผู้มีอำนาจ"
+  publisher: "The101.world"
+  accessed_at: "2026-12-30"
+  url: "https://www.the101.world/1980-national-security-policy/"
+  tier: 3
+- id: amnesty-1992
+  title: "Thailand: The Massacre in Bangkok (ASA 39/10/92)"
+  publisher: "Amnesty International"
+  accessed_at: "2026-12-30"
+  url: "https://www.amnesty.org/es/wp-content/uploads/2021/06/asa390101992en.pdf"
+  tier: 3
+- id: nation-suchinda
+  title: "General Suchinda Kraprayoon, Thailand’s 19th Prime Minister and 1991 coup leader, dies"
+  publisher: "The Nation Thailand"
+  accessed_at: "2026-12-30"
+  url: "https://www.nationthailand.com/news/general/40051036"
+  tier: 3
+- id: buu-battlefield
+  title: "ความขัดแย้งทางการเมืองในการดำเนินนโยบายเปลี่ยนสนามรบเป็นสนามการค้า ในสมัยรัฐบาลพลเอกชาติชาย ชุณหะวัณ"
+  publisher: "มหาวิทยาลัยบูรพา"
+  accessed_at: "2026-12-30"
+  url: "https://buuir.buu.ac.th/bitstream/1234567890/4087/1/bpe8n2p151-168.pdf"
+  tier: 2
+- id: thairath-spk
+  title: "\"เปลี่ยน ส.ป.ก.เป็นที่ดินทองคำ\" พระเอกขี่ม้าขาว หรือแค่ฝันร้าย คล้าย \"สุเทพ\""
+  publisher: "ไทยรัฐ"
+  accessed_at: "2026-12-30"
+  url: "https://www.thairath.co.th/news/politic/1466101"
+  tier: 3
+- id: workpoint-spk
+  title: "ย้อนอดีต ชวน-บรรหาร ถูกอภิปรายไม่ไว้วางใจแล้วอยู่ไม่ได้ จบด้วยยุบสภา"
+  publisher: "Workpoint TODAY"
+  accessed_at: "2026-12-30"
+  url: "https://www.workpointtoday.com/mp-14"
+  tier: 3
+- id: suehiro-2014
+  title: "Technocracy and Thaksinocracy in Thailand (Suehiro Akira)"
+  publisher: "Southeast Asian Studies, Kyoto University"
+  accessed_at: "2026-12-30"
+  url: "https://englishkyoto-seas.org/wp-content/uploads/SEAS_0302_04_Suehiro.pdf"
+  tier: 2
+- id: hrw-drugs-timeline
+  title: "Timeline of Thailand’s “War on Drugs”"
+  publisher: "Human Rights Watch"
+  accessed_at: "2026-12-30"
+  url: "https://www.hrw.org/news/2004/07/07/timeline-thailands-war-drugs"
+  tier: 3
+- id: hrw-drugs-2008
+  title: "Thailand: New Anti-Drug Campaign Risks Abuses"
+  publisher: "Human Rights Watch"
+  accessed_at: "2026-12-30"
+  url: "https://www.hrw.org/news/2008/11/12/thailand-new-anti-drug-campaign-risks-abuses"
+  tier: 3
+- id: hrw-takbai-2024
+  title: "Thailand: 20 Years of Injustice for Tak Bai Massacre Victims"
+  publisher: "Human Rights Watch"
+  accessed_at: "2026-12-30"
+  url: "https://www.hrw.org/news/2024/10/28/thailand-20-years-injustice-tak-bai-massacre-victims"
+  tier: 3
+- id: icj-takbai-2024
+  title: "Thailand: As statute of limitations expires in Tak Bai massacre, justice remains elusive"
+  publisher: "International Commission of Jurists"
+  accessed_at: "2026-12-30"
+  url: "https://www.icj.org/thailand-as-statute-of-limitations-expires-in-tak-bai-massacre-justice-remains-elusive/"
+  tier: 3
+- id: chinadaily-thaksin-2006
+  title: "Thaksin Considering a Comeback"
+  publisher: "China Daily (china.org.cn)"
+  accessed_at: "2026-12-30"
+  url: "http://www.china.org.cn/english/international/169111.htm"
+  tier: 3
+- id: aj-thaksin-2006
+  title: "Thai premier resumes duties"
+  publisher: "Al Jazeera"
+  accessed_at: "2026-12-30"
+  url: "https://www.aljazeera.com/news/2006/5/23/thai-premier-resumes-duties"
+  tier: 3
+- id: abc-2006
+  title: "Thai court nullifies election"
+  publisher: "ABC News (Australia)"
+  accessed_at: "2026-12-30"
+  url: "https://www.abc.net.au/news/2006-05-08/thai-court-nullifies-election/1748578"
+  tier: 3
+- id: prachatai-court
+  title: "Constitutional Court: the ultimate arbiter of Thai politics"
+  publisher: "Prachatai English"
+  accessed_at: "2026-12-30"
+  url: "https://prachataienglish.com/node/11467"
+  tier: 3
+- id: csm-2008
+  title: "Thai court bans prime minister, ruling party from politics"
+  publisher: "The Christian Science Monitor"
+  accessed_at: "2026-12-30"
+  url: "https://www.csmonitor.com/World/terrorism-security/2008/1202/p99s01-duts.html"
+  tier: 3
+- id: irish-examiner-2008
+  title: "Thaksin’s brother-in-law appointed Thai prime minister"
+  publisher: "Irish Examiner"
+  accessed_at: "2026-12-30"
+  url: "https://www.irishexaminer.com/world/arid-30377976.html"
+  tier: 3
+- id: trct-2012
+  title: "Final Report, July 2010 – July 2012"
+  publisher: "Truth for Reconciliation Commission of Thailand"
+  accessed_at: "2026-12-30"
+  url: "https://transitionaljusticedata.org/public_files/reportTCID189.pdf"
+  tier: 2
+- id: bangkokpost-trct
+  title: "Truth commission report reopens old wounds"
+  publisher: "Bangkok Post"
+  accessed_at: "2026-12-30"
+  url: "https://www.bangkokpost.com/thailand/politics/314610/truth-commission-report-reopens-old-wounds"
+  tier: 3
+- id: guycarp-flood
+  title: "Thailand Flood 2011: One Year Retrospective"
+  publisher: "Guy Carpenter"
+  accessed_at: "2026-12-30"
+  url: "https://www.guycarp.com/content/dam/guycarp/en/documents/dynamic-content/Thailand%20Flood%202011_One%20Year%20Retrospective.pdf"
+  tier: 3
+- id: aj-rice-2017
+  title: "Yingluck Shinawatra sentenced to five years in absentia"
+  publisher: "Al Jazeera"
+  accessed_at: "2026-12-30"
+  url: "https://www.aljazeera.com/news/2017/9/27/yingluck-shinawatra-sentenced-to-five-years-in-absentia"
+  tier: 3
+- id: cbc-rice-2017
+  title: "Impeached former Thai PM sentenced to 5 years for rice subsidy scheme"
+  publisher: "CBC News"
+  accessed_at: "2026-12-30"
+  url: "https://www.cbc.ca/news/world/thailand-politics-shinawatra-sentence-1.4308942"
+  tier: 3
+- id: wbur-2014
+  title: "Thai Court Ousts Prime Minister"
+  publisher: "WBUR / NPR"
+  accessed_at: "2026-12-30"
+  url: "https://www.wbur.org/hereandnow/2014/05/07/thailand-yingluck-removed"
+  tier: 3
+- id: bangkokpost-prayut-2014
+  title: "Prayuth unanimously voted PM"
+  publisher: "Bangkok Post"
+  accessed_at: "2026-12-30"
+  url: "https://www.bangkokpost.com/thailand/politics/427925/prayuth-unanimously-voted-pm"
+  tier: 3
+- id: aj-prayut-2019
+  title: "Military government chief Prayuth Chan-ocha elected Thai PM"
+  publisher: "Al Jazeera"
+  accessed_at: "2026-12-30"
+  url: "https://www.aljazeera.com/news/2019/6/6/military-government-chief-prayuth-chan-ocha-elected-thai-pm"
+  tier: 3
+- id: amnesty-2020-08
+  title: "Thailand: More peaceful activists arrested and charged amidst pro-democracy protests"
+  publisher: "Amnesty International"
+  accessed_at: "2026-12-30"
+  url: "https://www.amnesty.org/en/latest/press-release/2020/08/thailand-more-peaceful-activists-arrested-and-charged-amidst-pro-democracy-protests/"
+  tier: 3
+- id: amnesty-2020-10
+  title: "Thailand: Drop unjustified charges and release peaceful protesters"
+  publisher: "Amnesty International"
+  accessed_at: "2026-12-30"
+  url: "https://www.amnesty.org/en/latest/press-release/2020/10/thailand-drop-unjustified-charges-release-peaceful-protesters/"
+  tier: 3
+- id: amnesty-th-2020
+  title: "#WhatsHappeningInThailand: 10 things you need to know"
+  publisher: "Amnesty International Thailand"
+  accessed_at: "2026-12-30"
+  url: "https://www.amnesty.or.th/en/news/2020/11/whatshappeninginthailand-10-things-you-need-to-know/"
+  tier: 3
+- id: aj-prayut-2022
+  title: "Thai Prime Minister Prayuth can continue in office, court rules"
+  publisher: "Al Jazeera"
+  accessed_at: "2026-12-30"
+  url: "https://www.aljazeera.com/news/2022/9/30/thai-court-to-rule-on-prime-minister-prayuths-political-future"
+  tier: 3
+- id: bangkokpost-srettha
+  title: "Parliament elects Srettha prime minister"
+  publisher: "Bangkok Post"
+  accessed_at: "2026-12-30"
+  url: "https://www.bangkokpost.com/learning/advanced/2633982/parliament-elects-srettha-prime-minister"
+  tier: 3
+- id: aj-srettha-2023
+  title: "Srettha Thavisin elected Thailand PM as Thaksin returns from exile"
+  publisher: "Al Jazeera"
+  accessed_at: "2026-12-30"
+  url: "https://www.aljazeera.com/news/2023/8/22/srettha-thavisin-elected-thailand-pm-as-thaksin-returns-from-exile"
+  tier: 3
+- id: hrw-mfp-2024
+  title: "Thailand: Constitutional Court Dissolves Opposition Party"
+  publisher: "Human Rights Watch"
+  accessed_at: "2026-12-30"
+  url: "https://www.hrw.org/news/2024/08/07/thailand-constitutional-court-dissolves-opposition-party"
+  tier: 3
+- id: aj-mfp-2024
+  title: "Thai Constitutional Court dissolves election-winning Move Forward Party"
+  publisher: "Al Jazeera"
+  accessed_at: "2026-12-30"
+  url: "https://www.aljazeera.com/news/2024/8/7/thai-constitutional-court-dissolves-progressive-move-forward-party"
+  tier: 3
+- id: nation-paetongtarn
+  title: "Paetongtarn Shinawatra elected as 31st prime minister of Thailand"
+  publisher: "The Nation Thailand"
+  accessed_at: "2026-12-30"
+  url: "https://www.nationthailand.com/news/politics/40040623"
+  tier: 3
+- id: voa-paetongtarn
+  title: "Thailand elects Paetongtarn Shinawatra as youngest prime minister"
+  publisher: "Voice of America"
+  accessed_at: "2026-12-30"
+  url: "https://www.voanews.com/a/thai-lawmakers-elect-shinawatra-heiress-as-pm/7745060.html"
+  tier: 3
+- id: nation-wallet
+  title: "Govt vows to roll out 10,000 baht handout for elderly by January"
+  publisher: "The Nation Thailand"
+  accessed_at: "2026-12-30"
+  url: "https://www.nationthailand.com/news/policy/40043429"
+  tier: 3
+- id: nation-wallet-phases
+  title: "Most Thais want digital wallet scheme to continue: NIDA Poll"
+  publisher: "The Nation Thailand"
+  accessed_at: "2026-12-30"
+  url: "https://www.nationthailand.com/news/policy/40050418"
+  tier: 3
+- id: thansettakij-wallet
+  title: "เงินดิจิทัล 10,000 บาท กลุ่มตกหล่น ต้องผูกพร้อมเพย์กับบัตรประชาชน"
+  publisher: "ฐานเศรษฐกิจ"
+  accessed_at: "2026-12-30"
+  url: "https://www.thansettakij.com/economy/620592"
+  tier: 3
+- id: aj-acting-2025
+  title: "Thailand appoints another acting prime minister amid political turmoil"
+  publisher: "Al Jazeera"
+  accessed_at: "2026-12-30"
+  url: "https://www.aljazeera.com/news/2025/7/3/thailand-appoints-another-acting-prime-minister-amid-political-turmoil"
+  tier: 3
+- id: pbs-court-2025
+  title: "Thai court ends prime minister’s term over compromising phone call with Cambodian leader"
+  publisher: "PBS NewsHour / AP"
+  accessed_at: "2026-12-30"
+  url: "https://www.pbs.org/newshour/world/thai-court-ends-prime-ministers-term-over-compromising-phone-call-with-cambodian-leader"
+  tier: 3
+- id: pbs-anutin-2025
+  title: "Anutin Charnvirakul elected prime minister of Thailand in parliamentary vote"
+  publisher: "PBS NewsHour / AP"
+  accessed_at: "2026-12-30"
+  url: "https://www.pbs.org/newshour/world/anutin-charnvirakul-elected-prime-minister-of-thailand-in-parliamentary-vote"
+  tier: 3
+- id: nation-dissolution
+  title: "Election timetable after House dissolution: February 1 or 8, 2026 in play"
+  publisher: "The Nation Thailand"
+  accessed_at: "2026-12-30"
+  url: "https://www.nationthailand.com/news/politics/40059653"
+  tier: 3
+- id: thaipbs-dissolution
+  title: "Thailand’s general election date set for February 8"
+  publisher: "Thai PBS World"
+  accessed_at: "2026-12-30"
+  url: "https://world.thaipbs.or.th/detail/thailands-general-election-date-set-for-february-8/59876"
+  tier: 3
+- id: nation-seats-2026
+  title: "Roadmap for new Thai government takes shape"
+  publisher: "The Nation Thailand"
+  accessed_at: "2026-12-30"
+  url: "https://www.nationthailand.com/news/politics/40063378"
+  tier: 3
+- id: bangkokpost-seats-2026
+  title: "Countdown to new parliament session begins"
+  publisher: "Bangkok Post"
+  accessed_at: "2026-12-30"
+  url: "https://www.bangkokpost.com/thailand/politics/3209729/countdown-to-new-parliament-session-begins"
+  tier: 3
+- id: asiaone-2026
+  title: "Thai poll body certifies election results, clearing path for new parliament"
+  publisher: "AsiaOne / Reuters"
+  accessed_at: "2026-12-30"
+  url: "https://www.asiaone.com/asia/thai-poll-body-certifies-election-results-clearing-path-new-parliament"
+  tier: 3
+- id: thansettakij-referendum
+  title: "เปิดผลประชามติ ใช้สิทธิ 36.8 ล้านคน เห็นชอบ 21.6 ล้าน ไม่เห็นชอบ 11.2 ล้าน"
+  publisher: "ฐานเศรษฐกิจ"
+  accessed_at: "2026-12-30"
+  url: "https://www.thansettakij.com/politics/652490"
+  tier: 3
+- id: ilaw-referendum
+  title: "เจาะผลประชามติ #8กุมภากาเห็นชอบ เสียงรัฐธรรมนูญใหม่ชนะทั้ง 6 ภาค"
+  publisher: "iLaw"
+  accessed_at: "2026-12-30"
+  url: "https://www.ilaw.or.th/articles/57914"
+  tier: 3
+- id: trt-anutin-2026
+  title: "Anutin re-elected Thailand’s PM by new parliament"
+  publisher: "TRT World / AFP"
+  accessed_at: "2026-12-30"
+  url: "https://www.trtworld.com/article/9a2ec4e5297e"
+  tier: 3
+- id: xinhua-barcode-2026
+  title: "Thai Constitutional Court upholds Feb. election result"
+  publisher: "Xinhua"
+  accessed_at: "2026-12-30"
+  url: "https://english.news.cn/20260928/97ae7855211f4ccc9af5f158d51b568b/c.html"
+  tier: 3
+- id: parliament-abdication
+  title: "พระราชหัตถเลขาสละราชสมบัติพระบาทสมเด็จพระปกเกล้าเจ้าอยู่หัว"
+  publisher: "พิพิธภัณฑ์รัฐสภา"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/2564/ar64-royal-writing.html"
+  tier: 1
+- id: line-chatichai
+  title: "การเมืองไทยสมัยชาติชาย จากเปรม-บ้านพิษณุโลก-รถโมบาย สู่รัฐประหาร 23 กุมภาพันธ์ 2534"
+  publisher: "ศิลปวัฒนธรรม (LINE TODAY)"
+  accessed_at: "2026-12-30"
+  url: "https://today.line.me/th/v3/article/la1arB"
+  tier: 3
+- id: ipu-1992-03
+  title: "Thailand: Parliamentary election March 1992"
+  publisher: "Inter-Parliamentary Union"
+  accessed_at: "2026-12-30"
+  url: "http://archive.ipu.org/parline-e/reports/arc/THAILAND_1992_E.PDF"
+  tier: 2
+- id: senate-rama8
+  title: "เฉลิมเกียรติพระบารมี 100 ปี พระอัฐมรามาธิบดินทรราชา"
+  publisher: "วุฒิสภา"
+  accessed_at: "2026-12-30"
+  url: "https://www.senate.go.th/view/386/News/%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%B2Variety/356/TH-TH"
+  tier: 2
+- id: wb-gdp-per-capita
+  title: "GDP per capita (current US$) (NY.GDP.PCAP.CD)"
+  publisher: "World Bank, World Development Indicators"
+  accessed_at: "2026-12-30"
+  url: "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=TH-1W-MY-ID"
+  tier: 1
+- id: wb-inflation
+  title: "Inflation, consumer prices (annual %) (FP.CPI.TOTL.ZG)"
+  publisher: "World Bank, World Development Indicators"
+  accessed_at: "2026-12-30"
+  url: "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TH-1W-MY-ID"
+  tier: 1
+- id: wb-unemployment
+  title: "Unemployment, total (modeled ILO estimate) (SL.UEM.TOTL.ZS)"
+  publisher: "World Bank, World Development Indicators"
+  accessed_at: "2026-12-30"
+  url: "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=TH-1W-MY-ID"
+  tier: 1
+- id: wb-government-debt
+  title: "Central government debt, total (% of GDP) (GC.DOD.TOTL.GD.ZS)"
+  publisher: "World Bank, World Development Indicators"
+  accessed_at: "2026-12-30"
+  url: "https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=TH-1W-MY-ID"
+  tier: 1
+- id: wb-exports
+  title: "Exports of goods and services (% of GDP) (NE.EXP.GNFS.ZS)"
+  publisher: "World Bank, World Development Indicators"
+  accessed_at: "2026-12-30"
+  url: "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=TH-1W-MY-ID"
+  tier: 1
+- id: wb-exchange-rate
+  title: "Official exchange rate (LCU per US$, period average) (PA.NUS.FCRF)"
+  publisher: "World Bank, World Development Indicators"
+  accessed_at: "2026-12-30"
+  url: "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=TH-1W-MY-ID"
+  tier: 1
+- id: wb-tertiary
+  title: "School enrollment, tertiary (% gross) (SE.TER.ENRR)"
+  publisher: "World Bank, World Development Indicators"
+  accessed_at: "2026-12-30"
+  url: "https://data.worldbank.org/indicator/SE.TER.ENRR?locations=TH-1W-MY-ID"
+  tier: 1
+- id: wb-education-spending
+  title: "Government expenditure on education, total (% of GDP) (SE.XPD.TOTL.GD.ZS)"
+  publisher: "World Bank, World Development Indicators"
+  accessed_at: "2026-12-30"
+  url: "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=TH-1W-MY-ID"
+  tier: 1
+- id: wb-life-expectancy
+  title: "Life expectancy at birth, total (years) (SP.DYN.LE00.IN)"
+  publisher: "World Bank, World Development Indicators"
+  accessed_at: "2026-12-30"
+  url: "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=TH-1W-MY-ID"
+  tier: 1
+- id: wb-infant-mortality
+  title: "Mortality rate, infant (per 1,000 live births) (SP.DYN.IMRT.IN)"
+  publisher: "World Bank, World Development Indicators"
+  accessed_at: "2026-12-30"
+  url: "https://data.worldbank.org/indicator/SP.DYN.IMRT.IN?locations=TH-1W-MY-ID"
+  tier: 1
+- id: wb-poverty
+  title: "Poverty headcount ratio at national poverty lines (% of population) (SI.POV.NAHC)"
+  publisher: "World Bank, World Development Indicators"
+  accessed_at: "2026-12-30"
+  url: "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=TH-1W-MY-ID"
+  tier: 1
+- id: wb-gini
+  title: "Gini index (SI.POV.GINI)"
+  publisher: "World Bank, World Development Indicators"
+  accessed_at: "2026-12-30"
+  url: "https://data.worldbank.org/indicator/SI.POV.GINI?locations=TH-1W-MY-ID"
+  tier: 1
+- id: pisa-math
+  title: "PISA mathematics scores for all students"
+  publisher: "OECD ผ่าน Our World in Data"
+  accessed_at: "2026-12-30"
+  url: "https://ourworldindata.org/grapher/pisa-test-score-mean-performance-on-the-mathematics-scale"
+  tier: 1
+- id: pisa-reading
+  title: "PISA reading scores for all students"
+  publisher: "OECD ผ่าน Our World in Data"
+  accessed_at: "2026-12-30"
+  url: "https://ourworldindata.org/grapher/pisa-test-score-mean-performance-on-the-reading-scale"
+  tier: 1
+- id: pisa-science
+  title: "PISA science scores for all students"
+  publisher: "OECD ผ่าน Our World in Data"
+  accessed_at: "2026-12-30"
+  url: "https://ourworldindata.org/grapher/average-performance-of-15-year-olds-on-the-science-scale"
+  tier: 1
+- id: undp-schooling-years
+  title: "Average years of schooling"
+  publisher: "UNDP, Human Development Report ผ่าน Our World in Data"
+  accessed_at: "2026-12-30"
+  url: "https://ourworldindata.org/grapher/average-years-of-schooling"
+  tier: 1
+- id: undp-hdi
+  title: "Human Development Index"
+  publisher: "UNDP, Human Development Report ผ่าน Our World in Data"
+  accessed_at: "2026-12-30"
+  url: "https://ourworldindata.org/grapher/human-development-index"
+  tier: 1
+- id: vdem-electoral-democracy
+  title: "Electoral democracy index"
+  publisher: "V-Dem ผ่าน Our World in Data"
+  accessed_at: "2026-12-30"
+  url: "https://ourworldindata.org/grapher/electoral-democracy-index"
+  tier: 2
+- id: ti-cpi
+  title: "Corruption Perceptions Index"
+  publisher: "Transparency International"
+  accessed_at: "2026-12-30"
+  url: "https://www.transparency.org/en/cpi/2025"
+  tier: 1
+- id: parl-con-01
+  title: "รัฐธรรมนูญฉบับที่ 1 ปี 2475"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-1-2475.html"
+  tier: 1
+- id: parl-con-02
+  title: "รัฐธรรมนูญฉบับที่ 2 ปี 2475"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-2-2475.html"
+  tier: 1
+- id: parl-con-03
+  title: "รัฐธรรมนูญฉบับที่ 3 ปี 2489"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-3-2489.html"
+  tier: 1
+- id: parl-con-04
+  title: "รัฐธรรมนูญฉบับที่ 4 ปี 2490"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-4-2490.html"
+  tier: 1
+- id: parl-con-05
+  title: "รัฐธรรมนูญฉบับที่ 5 ปี 2492"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-5-2492.html"
+  tier: 1
+- id: parl-con-06
+  title: "รัฐธรรมนูญฉบับที่ 6 ปี 2495"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-6-2495.html"
+  tier: 1
+- id: parl-con-07
+  title: "รัฐธรรมนูญฉบับที่ 7 ปี 2502"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-7-2502.html"
+  tier: 1
+- id: parl-con-08
+  title: "รัฐธรรมนูญฉบับที่ 8 ปี 2511"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-8-2511.html"
+  tier: 1
+- id: parl-con-09
+  title: "รัฐธรรมนูญฉบับที่ 9 ปี 2515"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-9-2515.html"
+  tier: 1
+- id: parl-con-10
+  title: "รัฐธรรมนูญฉบับที่ 10 ปี 2517"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-10-2517.html"
+  tier: 1
+- id: parl-con-11
+  title: "รัฐธรรมนูญฉบับที่ 11 ปี 2519"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-11-2519.html"
+  tier: 1
+- id: parl-con-12
+  title: "รัฐธรรมนูญฉบับที่ 12 ปี 2520"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-12-2520.html"
+  tier: 1
+- id: parl-con-13
+  title: "รัฐธรรมนูญฉบับที่ 13 ปี 2521"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-13-2521.html"
+  tier: 1
+- id: parl-con-14
+  title: "รัฐธรรมนูญฉบับที่ 14 ปี 2534"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-14-2534.html"
+  tier: 1
+- id: parl-con-15
+  title: "รัฐธรรมนูญฉบับที่ 15 ปี 2534"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-15-2534.html"
+  tier: 1
+- id: parl-con-16
+  title: "รัฐธรรมนูญฉบับที่ 16 ปี 2540"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-16-2540.html"
+  tier: 1
+- id: parl-con-17
+  title: "รัฐธรรมนูญฉบับที่ 17 ปี 2549"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-17-2549.html"
+  tier: 1
+- id: parl-con-18
+  title: "รัฐธรรมนูญฉบับที่ 18 ปี 2550"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-18-2550.html"
+  tier: 1
+- id: parl-con-19
+  title: "รัฐธรรมนูญฉบับที่ 19 ปี 2557"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-19-2557.html"
+  tier: 1
+- id: parl-con-20
+  title: "รัฐธรรมนูญฉบับที่ 20 ปี 2560"
+  publisher: "พิพิธภัณฑ์รัฐสภา สำนักงานเลขาธิการสภาผู้แทนราษฎร"
+  accessed_at: "2026-12-30"
+  url: "https://parliamentmuseum.go.th/constitution/constitution-20-2560.html"
+  tier: 1
+- id: kpi-senate
+  title: "วุฒิสภา"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%A7%E0%B8%B8%E0%B8%92%E0%B8%B4%E0%B8%AA%E0%B8%A0%E0%B8%B2"
+  tier: 2
+- id: kpi-amnesty
+  title: "นิรโทษกรรม"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%99%E0%B8%B4%E0%B8%A3%E0%B9%82%E0%B8%97%E0%B8%A9%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1"
+  tier: 2
+- id: kpi-privy-council
+  title: "คณะองคมนตรี"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%84%E0%B8%93%E0%B8%B0%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B5"
+  tier: 2
+- id: kpi-drafting-assembly
+  title: "สภาร่างรัฐธรรมนูญ"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%99%E0%B8%B9%E0%B8%8D"
+  tier: 2
+- id: kpi-constitutional-court
+  title: "ศาลรัฐธรรมนูญ"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%99%E0%B8%B9%E0%B8%8D"
+  tier: 2
+- id: kpi-election-commission
+  title: "คณะกรรมการการเลือกตั้ง"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%84%E0%B8%93%E0%B8%B0%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87"
+  tier: 2
+- id: kpi-coup-term
+  title: "รัฐประหาร"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B8%B2%E0%B8%A3"
+  tier: 2
+- id: kpi-dissolution
+  title: "ยุบสภา"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%A2%E0%B8%B8%E0%B8%9A%E0%B8%AA%E0%B8%A0%E0%B8%B2"
+  tier: 2
+- id: kpi-decree
+  title: "พระราชกำหนด"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%94"
+  tier: 2
+- id: kpi-referendum
+  title: "ประชามติ"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%B4"
+  tier: 2
+- id: kpi-supreme-council
+  title: "อภิรัฐมนตรีสภา"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%AA%E0%B8%A0%E0%B8%B2"
+  tier: 2
+- id: kpi-coalition
+  title: "รัฐบาลผสม"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5%E0%B8%9C%E0%B8%AA%E0%B8%A1"
+  tier: 2
+- id: kpi-nla
+  title: "สภานิติบัญญัติแห่งชาติ (สถิตย์ ส่งศรีบุญสิทธิ์)"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%99%E0%B8%B4%E0%B8%95%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4_(%E0%B8%AA%E0%B8%96%E0%B8%B4%E0%B8%95%E0%B8%A2%E0%B9%8C_%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%9A%E0%B8%B8%E0%B8%8D%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B4%E0%B9%8C)"
+  tier: 2
+- id: kpi-dusit-thani
+  title: "ดุสิตธานี"
+  publisher: "สถาบันพระปกเกล้า (ฐานข้อมูลการเมืองการปกครอง)"
+  accessed_at: "2026-12-30"
+  url: "https://wiki.kpi.ac.th/index.php?title=%E0%B8%94%E0%B8%B8%E0%B8%AA%E0%B8%B4%E0%B8%95%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%B5"
+  tier: 2
+- id: ilaw-con
+  title: "พัฒนาการรัฐธรรมนูญไทย 20 ฉบับ หมวด 1 บททั่วไป หมวด 2 พระมหากษัตริย์"
+  publisher: "iLaw"
+  published_at: "2025-02-07"
+  accessed_at: "2026-12-30"
+  url: "https://www.ilaw.or.th/articles/50366"
+  tier: 3
+- id: ilaw-pm-mp
+  title: "เลือกตั้ง 66: ส่องระบบรัฐสภา อังกฤษ อินเดีย ญี่ปุ่น ให้นายกฯ ต้องเป็น ส.ส. ไหม?"
+  publisher: "iLaw"
+  published_at: "2023-03-28"
+  accessed_at: "2026-12-30"
+  url: "https://www.ilaw.or.th/articles/5775"
+  tier: 3
+- id: ilaw-senate-2024
+  title: "ทำความรู้จัก 200 สว. ชุดใหม่ ที่มาจากระบบเลือกกันเอง"
+  publisher: "iLaw"
+  published_at: "2024-08-22"
+  accessed_at: "2026-12-30"
+  url: "https://www.ilaw.or.th/articles/41701"
+  tier: 3
+- id: ilaw-no-confidence
+  title: "เปิดขั้นตอน-เงื่อนไข อภิปรายไม่ไว้วางใจ"
+  publisher: "iLaw"
+  accessed_at: "2026-12-30"
+  url: "https://www.ilaw.or.th/articles/53043"
+  tier: 3
+- id: ilaw-martial-law
+  title: "กฎอัยการศึกคืออะไร ทำความรู้จักกฎหมายพิเศษที่ใช้มาตั้งแต่สมัย ร.6"
+  publisher: "iLaw"
+  accessed_at: "2026-12-30"
+  url: "https://www.ilaw.or.th/articles/53499"
+  tier: 3
+- id: silpa-elections
+  title: "สถิติการเลือกตั้ง 27 ครั้งในไทย"
+  publisher: "ศิลปวัฒนธรรม (ผ่าน LINE TODAY)"
+  published_at: "2019-03-22"
+  accessed_at: "2026-12-30"
+  url: "https://today.line.me/th/v2/article/5rvjpy"
+  tier: 3
+- id: ipu-1969
+  title: "Thailand: Parliamentary election 1969"
+  publisher: "Inter-Parliamentary Union"
+  accessed_at: "2026-12-30"
+  url: "http://archive.ipu.org/parline-e/reports/arc/THAILAND_1969_E.PDF"
+  tier: 2
+- id: ipu-1976
+  title: "Thailand: Parliamentary election 1976"
+  publisher: "Inter-Parliamentary Union"
+  accessed_at: "2026-12-30"
+  url: "http://archive.ipu.org/parline-e/reports/arc/THAILAND_1976_E.PDF"
+  tier: 2
+- id: ipu-1983
+  title: "Thailand: Parliamentary election 1983"
+  publisher: "Inter-Parliamentary Union"
+  accessed_at: "2026-12-30"
+  url: "http://archive.ipu.org/parline-e/reports/arc/THAILAND_1983_E.PDF"
+  tier: 2
+- id: ipu-1986
+  title: "Thailand: Parliamentary election 1986"
+  publisher: "Inter-Parliamentary Union"
+  accessed_at: "2026-12-30"
+  url: "http://archive.ipu.org/parline-e/reports/arc/THAILAND_1986_E.PDF"
+  tier: 2
+- id: ect-2562
+  title: "ข้อมูลสถิติการเลือกตั้งสมาชิกสภาผู้แทนราษฎรเป็นการทั่วไป พ.ศ. 2562"
+  publisher: "สำนักงานคณะกรรมการการเลือกตั้ง"
+  accessed_at: "2026-12-30"
+  url: "https://www.ect.go.th/web-upload/migrate/download/article/article_20201002121233.pdf"
+  tier: 1
+- id: ect-2566
+  title: "ข้อมูลสถิติการเลือกตั้งสมาชิกสภาผู้แทนราษฎรเป็นการทั่วไป พ.ศ. 2566"
+  publisher: "สำนักงานคณะกรรมการการเลือกตั้ง"
+  accessed_at: "2026-12-30"
+  url: "https://www.ect.go.th/web-upload/11xc410600758f76a9b83604e779b2d1de5/202601/m_news/2171/58727/file_download/90f3df4df4f8cc53bc85d31cceda8b9b.pdf"
+  tier: 1
+- id: thaipbs-27-elections
+  title: "การเลือกตั้งทั่วไปของไทย 27 ครั้ง"
+  publisher: "Thai PBS"
+  accessed_at: "2026-12-30"
+  url: "https://www.thaipbs.or.th/now/content/3548"
+  tier: 3
+- id: thaipbs-turnout-2026
+  title: "กกต.สรุปข้อมูลเลือกตั้ง 69 ประชาชนใช้สิทธิ 37.8 ล้านคน คิดเป็น 71.42 %"
+  publisher: "Thai PBS"
+  published_at: "2026-02-27"
+  accessed_at: "2026-12-30"
+  url: "https://www.thaipbs.or.th/news/content/502684"
+  tier: 3
+- id: loc-chakkri
+  title: "Thailand: The Chakkri Dynasty"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/14.htm"
+  tier: 2
+- id: loc-mongkut
+  title: "Thailand: Mongkut's Opening to the West"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/15.htm"
+  tier: 2
+- id: loc-chulalongkorn
+  title: "Thailand: Chulalongkorn's Reforms"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/16.htm"
+  tier: 2
+- id: loc-crisis-1893
+  title: "Thailand: The Crisis of 1893"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/17.htm"
+  tier: 2
+- id: loc-constitutional-era
+  title: "Thailand: Beginning of the Constitutional Era"
+  publisher: "Library of Congress (Country Studies)"
+  accessed_at: "2026-12-30"
+  url: "https://countrystudies.us/thailand/18.htm"
+  tier: 2

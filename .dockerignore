@@ -1,0 +1,13 @@
+node_modules
+dist
+src/generated
+public/app.db
+tests
+test-results
+playwright-report
+docs
+*.md
+.git
+.claude
+.env*
+.DS_Store

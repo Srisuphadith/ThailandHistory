@@ -1,0 +1,52 @@
+id: covid-19
+title: "การระบาดของโควิด-19"
+start_date: "2020-01"
+end_date: "2022"
+category: crisis
+featured: true
+terms: [prayut]
+aliases: ["โควิด", "ล็อกดาวน์", "พรก.ฉุกเฉิน"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      ไทยรายงานผู้ติดเชื้อรายแรกนอกประเทศจีนเมื่อ 13 มกราคม 2563 และประกาศสถานการณ์ฉุกเฉินทั่วประเทศในเดือนมีนาคม
+    sources: [{ id: scirep-covid-2022 }, { id: hrw-2021 }]
+  - section: what
+    kind: fact
+    body: >-
+      มีการปิดสถานที่เสี่ยงและโรงเรียน ประกาศเคอร์ฟิวทั่วประเทศตั้งแต่ 2 เมษายน 2563 และห้ามเที่ยวบินระหว่างประเทศเข้าไทยในสัปดาห์เดียวกัน
+    sources: [{ id: scirep-covid-2022 }, { id: who-covid-2020 }]
+  - section: cause
+    kind: fact
+    body: >-
+      โรคระบาดทั่วโลกทำให้ต้องหยุดเที่ยวบินระหว่างประเทศและปิดกิจการหลายประเภท
+    sources: [{ id: scirep-covid-2022 }, { id: who-covid-2020 }]
+  - section: result
+    kind: fact
+    body: >-
+      GDP ไทยหดตัว 6.1% ในปี 2563 โลกหดตัว 2.9% มาเลเซียหดตัว 5.5% และอินโดนีเซียหดตัว 2.1%
+    sources: [{ id: wb-gdp-growth }]
+  - section: result
+    kind: fact
+    body: >-
+      WHO ระบุว่าไทยไม่พบการติดเชื้อในประเทศ 102 วันระหว่างเดือนพฤษภาคมถึงกันยายน 2563 และให้เหตุผลว่ามาจากการลงทุนในระบบสาธารณสุขมาหลายสิบปี
+    sources: [{ id: who-covid-2020 }]
+  - section: result
+    kind: fact
+    body: >-
+      Human Rights Watch วิจารณ์ว่ารัฐบาลต่ออายุสถานการณ์ฉุกเฉินต่อเนื่อง และใช้ดำเนินคดีกับผู้ชุมนุมทางการเมืองด้วย
+    sources: [{ id: hrw-2021 }]
+  - section: impact
+    kind: fact
+    body: >-
+      เศรษฐกิจไทยโตเฉลี่ยราว 2.4% ต่อปีหลังโรคระบาด ต่ำกว่าประเทศเทียบเคียง
+    sources: [{ id: wb-overview }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      ไทยหดตัวแรงกว่าเพื่อนบ้านน่าจะเพราะพึ่งการท่องเที่ยวมาก แต่การฟื้นช้าในปี 2564 ที่โต 1.6% อาจมาจากหลายเหตุ ทั้งการระบาดระลอกใหม่ การจัดหาวัคซีน หนี้ครัวเรือน และปัญหาโครงสร้างที่มีก่อนโควิด
+    sources: [{ id: wb-gdp-growth }, { id: wb-overview }, { id: who-covid-2020 }]

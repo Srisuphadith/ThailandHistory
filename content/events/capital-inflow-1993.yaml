@@ -1,0 +1,41 @@
+id: capital-inflow-1993
+title: "เปิดเสรีเงินทุนและหนี้ต่างประเทศระยะสั้น"
+start_date: "1993"
+end_date: "1996"
+category: policy
+terms: [chuan-1, banharn]
+aliases: ["วิเทศธนกิจ", "BIBF", "ฟองสบู่"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      การผูกค่าเงินร่วมกับการเปิดเสรีบัญชีทุนทำให้เงินทุนต่างชาติไหลเข้ามาก สินเชื่อโตเร็ว และหนี้ระยะสั้นเพิ่ม
+    sources: [{ id: imf-1998 }]
+  - section: cause
+    kind: fact
+    body: >-
+      ค่าเงินที่นิ่งทำให้ธุรกิจกู้ดอลลาร์โดยไม่ป้องกันความเสี่ยง
+    sources: [{ id: frbsf-1997 }, { id: imf-1998 }]
+  - section: cause
+    kind: fact
+    body: >-
+      รัฐบาลเปิดกิจการวิเทศธนกิจ (BIBF) ให้กู้เงินจากต่างประเทศมาปล่อยต่อในไทยได้สะดวก ขณะนั้นดอกเบี้ยเงินกู้ในไทยอยู่ที่ 14–17% ต่อปี ส่วนต่างประเทศราว 5%
+    sources: [{ id: komchadluek-chavalit }]
+  - section: result
+    kind: fact
+    body: >-
+      ขาดดุลบัญชีเดินสะพัดสูงสุด 8% ของ GDP ในปี 2539 และหนี้ต่างประเทศอยู่ที่ 50% ของ GDP โดยราว 40% เป็นหนี้ระยะสั้น
+    sources: [{ id: imf-1997 }]
+  - section: impact
+    kind: fact
+    body: >-
+      ความเปราะบางนี้เป็นพื้นฐานของวิกฤตปี 2540
+    sources: [{ id: imf-1998 }, { id: frbsf-1997 }, { id: kpi-tomyum }]
+  - section: impact
+    kind: analysis
+    confidence: high
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      IMF ธนาคารกลางสหรัฐฯ สาขาซานฟรานซิสโก และสถาบันพระปกเกล้าชี้ตรงกันว่าความเสี่ยงสะสมก่อนปี 2540 หลายปี ความรับผิดชอบจึงกระจายข้ามหลายรัฐบาลและธนาคารแห่งประเทศไทย ส่วนเงินทุนโลกที่หาผลตอบแทนสูงในตลาดเกิดใหม่เป็นปัจจัยภายนอกร่วม
+    sources: [{ id: imf-1998 }, { id: frbsf-1997 }, { id: kpi-tomyum }]

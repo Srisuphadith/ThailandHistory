@@ -1,0 +1,38 @@
+id: anand-2
+person: anand
+start_date: "1992-06-10"
+end_date: "1992-09-23"
+claims:
+  - section: entry
+    kind: fact
+    body: >-
+      ได้รับแต่งตั้งเป็นนายกรัฐมนตรีครั้งที่สองเมื่อ 10 มิถุนายน 2535 หลังเหตุการณ์พฤษภาคม 2535
+    sources: [{ id: kpi-2535-06-10 }, { id: kpi-anand }, { id: ipu-1992 }]
+  - section: entry
+    kind: fact
+    body: >-
+      ห้าพรรคร่วมเสนอพลอากาศเอกสมบุญ ระหงษ์ แต่อาทิตย์ อุไรรัตน์ ประธานสภาผู้แทนราษฎร นำชื่ออานันท์ขึ้นทูลเกล้าฯ แทน
+    sources: [{ id: kpi-2535-06-10 }]
+  - section: summary
+    kind: fact
+    body: >-
+      ภารกิจหลักคือยุบสภาและจัดการเลือกตั้งใหม่ในวันที่ 13 กันยายน 2535
+    sources: [{ id: kpi-2535-09-13 }, { id: kpi-anand }, { id: ipu-1992 }]
+  - section: summary
+    kind: fact
+    body: >-
+      ยุบสภาเมื่อ 29 มิถุนายน 2535 และตั้งองค์กรกลางเพื่อติดตามการเลือกตั้ง
+    sources: [{ id: kpi-anand }, { id: kpi-2535-06-10 }]
+  - section: exit
+    kind: fact
+    body: >-
+      พ้นตำแหน่งเมื่อรัฐบาลจากการเลือกตั้งเข้ารับหน้าที่
+    sources: [{ id: kpi-2535-09-13 }, { id: gov-pm-4 }, { id: ipu-1992 }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      GDP ปี 2535 ยังโต 8.1% ทั้งที่มีเหตุนองเลือดกลางปี ข้อมูลรายปีจึงไม่แสดงความเสียหายที่ชัดเจน แต่อาจซ่อนผลเฉพาะไตรมาสหรือเฉพาะภาค เช่น การท่องเที่ยว และแรงส่งจากการส่งออกกับเงินทุนไหลเข้าอาจกลบผลนั้นไว้
+    sources: [{ id: wb-gdp-growth }, { id: frbsf-1997 }]

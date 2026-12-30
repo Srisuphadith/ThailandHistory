@@ -1,0 +1,34 @@
+id: sanya
+person: sanya
+start_date: "1973-10-14"
+end_date: "1975-02-15"
+aliases: ["นายกพระราชทาน"]
+claims:
+  - section: entry
+    kind: fact
+    body: >-
+      ได้รับพระราชทานแต่งตั้งเป็นนายกรัฐมนตรีในวันที่ 14 ตุลาคม 2516 หลังรัฐบาลจอมพลถนอมลาออก ขณะนั้นเป็นอธิการบดีมหาวิทยาลัยธรรมศาสตร์
+    sources: [{ id: kpi-sanya }, { id: kpi-sanya-politics }, { id: gov-pm-6 }]
+  - section: summary
+    kind: fact
+    body: >-
+      ภารกิจหลักคือร่างรัฐธรรมนูญใหม่และจัดการเลือกตั้ง
+    sources: [{ id: kpi-2517-10-07 }, { id: kpi-sanya-politics }]
+  - section: summary
+    kind: fact
+    body: >-
+      ยกย่องผู้เสียชีวิตในเหตุการณ์ 14 ตุลาคมในพิธีของรัฐ อนุญาตให้ตั้งพรรคการเมืองในปี 2517 และประกาศใช้รัฐธรรมนูญในเดือนตุลาคมปีเดียวกัน
+    sources: [{ id: loc-1973-77 }]
+  - section: exit
+    kind: fact
+    body: >-
+      พ้นตำแหน่งเมื่อมีรัฐบาลใหม่หลังการเลือกตั้งวันที่ 26 มกราคม 2518
+    sources: [{ id: kpi-sanya-politics }, { id: ipu-1975 }, { id: gov-pm-6 }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      GDP ไทยโต 4.5% ในปี 2517 ลดจาก 10.2% ในปี 2516 แต่โลกก็ชะลอจาก 6.5% เหลือ 2.0% ในปีเดียวกัน จังหวะที่ตรงกันทำให้แรงกระแทกจากภายนอก เช่น วิกฤตน้ำมัน เป็นคำอธิบายที่มีน้ำหนัก แม้ความไม่แน่นอนทางการเมืองในประเทศอาจมีส่วนด้วย
+    sources: [{ id: wb-gdp-growth }, { id: loc-economy }]

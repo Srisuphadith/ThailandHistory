@@ -1,0 +1,59 @@
+id: rebellion-songsuradet
+title: "กบฏพระยาทรงสุรเดช"
+date: "1939-01-29"
+outcome: plot
+during_term: phibun-1
+government: "รัฐบาลหลวงพิบูลสงคราม"
+aliases: ["กบฏ 18 ศพ", "กบฏพระยาทรงสุรเดช 2481"]
+people:
+  - { id: songsuradet, role: accused }
+  - { id: phibun, role: target }
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      รัฐบาลจับกุมผู้ถูกกล่าวหาว่าคิดล้มรัฐบาลเมื่อ 29 มกราคม 2481 มีทั้งทหารและพลเรือน รวมถึงผู้ใกล้ชิดพระยาทรงสุรเดช บางแหล่งลงวันจับกุมพระยาทรงสุรเดชเป็น 28 มกราคม
+    sources: [{ id: kpi-2481-01-29 }, { id: komchadluek-1939 }, { id: pridi-police-state }, { id: kpi-rebellions }]
+  - section: what
+    kind: fact
+    body: >-
+      ผู้ถูกจับกว่า 50 คนมีทั้งขุนนางเก่า เชื้อพระวงศ์ ข้าราชการ และสมาชิกสภาผู้แทนราษฎร
+    sources: [{ id: kpi-2481-01-29 }]
+  - section: cause
+    kind: fact
+    body: >-
+      รัฐบาลให้เหตุผลว่ามีแผนยึดอำนาจที่พระยาทรงสุรเดชเป็นหัวหน้า ส่วนอีกคำอธิบายมองว่าเป็นข้ออ้างเพื่อกวาดล้างคู่แข่งทางการเมือง
+    sources: [{ id: globalsecurity-coups }, { id: pridi-police-state }]
+  - section: cause
+    kind: fact
+    body: >-
+      บทความของสถาบันปรีดี พนมยงค์มองว่าเป็นการกวาดล้างคู่แข่งทางการเมือง หลังหลวงพิบูลสงครามเป็นนายกรัฐมนตรีได้ราว 1 เดือน
+    sources: [{ id: pridi-police-state }]
+  - section: fate
+    kind: fact
+    body: >-
+      พระยาทรงสุรเดช หนึ่งในผู้นำการเปลี่ยนแปลงการปกครอง 2475 ต้องลาออกจากสภาและถูกบีบให้ออกนอกประเทศ ไปอยู่กัมพูชาและเวียดนาม
+    sources: [{ id: kpi-2481-01-29 }, { id: kpi-rebellions }, { id: komchadluek-1939 }]
+  - section: fate
+    kind: fact
+    body: >-
+      จำเลยในศาลพิเศษแต่งตั้งทนายไม่ได้ และอุทธรณ์หรือฎีกาไม่ได้
+    sources: [{ id: pridi-police-state }]
+  - section: fate
+    kind: fact
+    body: >-
+      โทษประหารชีวิตของกรมขุนชัยนาทนเรนทร พระยาเทพหัสดิน และหลวงชำนาญยุทธศิลป์ ลดเหลือจำคุกตลอดชีวิต
+    sources: [{ id: kpi-2481-01-29 }]
+  - section: result
+    kind: fact
+    body: >-
+      มีการตั้งศาลพิเศษขึ้นพิจารณาคดี ผู้ถูกตัดสินประหารชีวิต 3 คนได้ลดโทษเป็นจำคุกตลอดชีวิต ส่วนผู้ที่ถูกประหารจริงมี 18 คน
+    sources: [{ id: kpi-2481-01-29 }, { id: kpi-rebellions }, { id: pridi-police-state }, { id: komchadluek-1939 }]
+  - section: impact
+    kind: analysis
+    confidence: low
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      หากมองว่าเป็นการกวาดล้าง เหตุนี้ช่วยรวมอำนาจของหลวงพิบูลสงครามในช่วงก่อนสงครามโลก แต่เว็บนี้ยังไม่พบแหล่งชั้นปฐมภูมิ เช่น คำพิพากษา จึงควรถือข้อสรุปเรื่องเจตนาของทั้งสองฝ่ายเป็นข้อถกเถียง
+    sources: [{ id: globalsecurity-coups }, { id: pridi-police-state }]

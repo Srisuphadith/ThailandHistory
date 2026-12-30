@@ -1,0 +1,38 @@
+id: oil-price-1980
+title: "วิกฤตราคาน้ำมันและการลาออกกลางสภา"
+start_date: "1979"
+end_date: "1980-02-29"
+category: crisis
+terms: [kriangsak]
+aliases: ["วิกฤตน้ำมันครั้งที่สอง"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      รัฐบาลขึ้นราคาน้ำมันในเดือนกุมภาพันธ์ 2523 และถูกยื่นอภิปรายไม่ไว้วางใจ
+    sources: [{ id: kpi-kriangsak }, { id: kpi-2523-03-03 }]
+  - section: what
+    kind: fact
+    body: >-
+      ราคาก๊าซและไฟฟ้าขึ้นพร้อมกันอย่างกะทันหัน นักศึกษาและแรงงานออกมาประท้วง
+    sources: [{ id: loc-1976-80 }]
+  - section: cause
+    kind: fact
+    body: >-
+      ราคาน้ำมันตลาดโลกสูงขึ้น ขณะที่รัฐบาลไม่มีพรรคการเมืองหนุนหลังและกองทัพลดการสนับสนุน
+    sources: [{ id: kpi-kriangsak }, { id: loc-economy }]
+  - section: cause
+    kind: fact
+    body: >-
+      วิกฤตน้ำมันครั้งที่สองทำให้เงินเฟ้อสูงและมาตรฐานชีวิตในเมืองลดลง ขณะที่นโยบายช่วยเกษตรกรล่าช้า
+    sources: [{ id: loc-1976-80 }]
+  - section: result
+    kind: fact
+    body: >-
+      พลเอกเกรียงศักดิ์ลาออกกลางสภาเมื่อ 29 กุมภาพันธ์ 2523
+    sources: [{ id: kpi-kriangsak }, { id: kpi-2523-03-03 }]
+  - section: impact
+    kind: fact
+    body: >-
+      เปิดทางให้พลเอกเปรมเป็นนายกรัฐมนตรีด้วยเสียงสนับสนุนจากหลายพรรค
+    sources: [{ id: kpi-2523-03-03 }, { id: loc-prem }]

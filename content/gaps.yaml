@@ -1,0 +1,164 @@
+- id: gap-1947
+  label: "ปกครองโดยคณะรัฐประหาร"
+  start_date: "1947-11-08"
+  end_date: "1947-11-10"
+  claims:
+    - section: summary
+      kind: fact
+      body: >-
+        คณะรัฐประหารที่นำโดยพลโทผิน ชุณหะวัณ คุมอำนาจ จนเชิญนายควงมาเป็นนายกรัฐมนตรี
+      sources: [{ id: kpi-2490-11-08 }, { id: kpi-2490-11-10 }]
+
+- id: gap-1957
+  label: "ปกครองโดยคณะทหาร"
+  start_date: "1957-09-16"
+  end_date: "1957-09-21"
+  claims:
+    - section: summary
+      kind: fact
+      body: >-
+        จอมพลสฤษดิ์ ธนะรัชต์ เป็นหัวหน้าคณะผู้ยึดอำนาจ จนมีการแต่งตั้งนายกรัฐมนตรี
+      sources: [{ id: kpi-2500-09-16 }, { id: kpi-2500-09-21 }]
+
+- id: gap-1958
+  label: "ปกครองโดยคณะปฏิวัติ"
+  start_date: "1958-10-20"
+  end_date: "1959-02-09"
+  claims:
+    - section: summary
+      kind: fact
+      body: >-
+        จอมพลสฤษดิ์ ธนะรัชต์ ปกครองในฐานะหัวหน้าคณะปฏิวัติ
+      sources: [{ id: kpi-2501-10-20 }, { id: kpi-2502-02-09 }]
+
+- id: gap-1971
+  label: "ปกครองโดยคณะปฏิวัติ"
+  start_date: "1971-11-17"
+  end_date: "1972-12-18"
+  claims:
+    - section: summary
+      kind: fact
+      body: >-
+        ไม่มีนายกรัฐมนตรีอย่างเป็นทางการ จอมพลถนอมปกครองในฐานะหัวหน้าคณะปฏิวัติ
+      sources: [{ id: kpi-coup-2514 }, { id: tcij-coups }]
+
+- id: gap-1976
+  label: "ปกครองโดยคณะปฏิรูปการปกครองแผ่นดิน"
+  start_date: "1976-10-06"
+  end_date: "1976-10-08"
+  claims:
+    - section: summary
+      kind: fact
+      body: >-
+        พลเรือเอกสงัด ชลออยู่ เป็นหัวหน้าคณะผู้ยึดอำนาจ จนมีการแต่งตั้งนายกรัฐมนตรี
+      sources: [{ id: kpi-2519-10-08 }, { id: kpi-sangad }]
+
+- id: gap-1977
+  label: "ปกครองโดยคณะปฏิวัติ"
+  start_date: "1977-10-20"
+  end_date: "1977-11-11"
+  claims:
+    - section: summary
+      kind: fact
+      body: >-
+        พลเรือเอกสงัด ชลออยู่ เป็นหัวหน้าคณะผู้ยึดอำนาจอีกครั้ง จนพลเอกเกรียงศักดิ์ขึ้นเป็นนายกรัฐมนตรี
+      sources: [{ id: kpi-2520-10-20 }, { id: kpi-2520-11-11 }]
+
+- id: gap-1991
+  label: "ปกครองโดย รสช."
+  start_date: "1991-02-23"
+  end_date: "1991-03-02"
+  claims:
+    - section: summary
+      kind: fact
+      body: >-
+        พลเอกสุนทร คงสมพงษ์ เป็นหัวหน้าคณะรักษาความสงบเรียบร้อยแห่งชาติ จนมีการแต่งตั้งนายกรัฐมนตรี
+      sources: [{ id: kpi-coup-2534 }, { id: kpi-2534-03-02 }]
+
+- id: gap-1992
+  label: "มีชัย ฤชุพันธุ์ รักษาการ"
+  start_date: "1992-05-24"
+  end_date: "1992-06-10"
+  claims:
+    - section: summary
+      kind: fact
+      body: >-
+        นายมีชัย ฤชุพันธุ์ รองนายกรัฐมนตรี รักษาการหลังพลเอกสุจินดาลาออก
+      sources: [{ id: kpi-2535-06-10 }, { id: nation-suchinda }]
+
+- id: gap-2006
+  label: "ปกครองโดยคณะปฏิรูปการปกครองฯ (คปค.)"
+  start_date: "2006-09-19"
+  end_date: "2006-10-01"
+  claims:
+    - section: summary
+      kind: fact
+      body: >-
+        พลเอกสนธิ บุญยรัตกลิน เป็นหัวหน้าคณะผู้ยึดอำนาจ จนมีการแต่งตั้งนายกรัฐมนตรี
+      sources: [{ id: kpi-coup-2549 }, { id: kpi-surayud }]
+
+- id: gap-2008-09
+  label: "สมชาย วงศ์สวัสดิ์ รักษาการ"
+  start_date: "2008-09-09"
+  end_date: "2008-09-18"
+  claims:
+    - section: summary
+      kind: fact
+      body: >-
+        นายสมชาย รองนายกรัฐมนตรี รักษาการหลังนายสมัครพ้นตำแหน่ง ก่อนสภาเลือกให้เป็นนายกรัฐมนตรี
+      sources: [{ id: irish-examiner-2008 }]
+
+- id: gap-2008-12
+  label: "ชวรัตน์ ชาญวีรกูล รักษาการ"
+  start_date: "2008-12-02"
+  end_date: "2008-12-17"
+  claims:
+    - section: summary
+      kind: fact
+      body: >-
+        นายชวรัตน์ รองนายกรัฐมนตรี รักษาการหลังศาลรัฐธรรมนูญยุบพรรคพลังประชาชน
+      sources: [{ id: wiki-pms }, { id: aj-2008 }]
+
+- id: gap-2014
+  label: "นิวัฒน์ธำรง บุญทรงไพศาล รักษาการ"
+  start_date: "2014-05-07"
+  end_date: "2014-05-22"
+  claims:
+    - section: summary
+      kind: fact
+      body: >-
+        นายนิวัฒน์ธำรง รองนายกรัฐมนตรี ปฏิบัติหน้าที่แทนหลังนางสาวยิ่งลักษณ์พ้นตำแหน่ง จนเกิดรัฐประหาร
+      sources: [{ id: kpi-coup-2557 }, { id: wbur-2014 }]
+
+- id: gap-2014-ncpo
+  label: "ปกครองโดย คสช."
+  start_date: "2014-05-22"
+  end_date: "2014-08-24"
+  claims:
+    - section: summary
+      kind: fact
+      body: >-
+        พลเอกประยุทธ์คุมอำนาจในฐานะหัวหน้าคณะรักษาความสงบแห่งชาติ ก่อนได้รับแต่งตั้งเป็นนายกรัฐมนตรี
+      sources: [{ id: kpi-prayut }, { id: hrw-2015 }]
+
+- id: gap-2024
+  label: "ภูมิธรรม เวชยชัย รักษาการ"
+  start_date: "2024-08-14"
+  end_date: "2024-08-16"
+  claims:
+    - section: summary
+      kind: fact
+      body: >-
+        นายภูมิธรรม รองนายกรัฐมนตรี รักษาการหลังนายเศรษฐาพ้นตำแหน่ง
+      sources: [{ id: aj-2024 }, { id: wiki-pms }]
+
+- id: gap-2025
+  label: "ภูมิธรรม เวชยชัย รักษาการ"
+  start_date: "2025-08-29"
+  end_date: "2025-09-07"
+  claims:
+    - section: summary
+      kind: fact
+      body: >-
+        นายภูมิธรรมทำหน้าที่ต่อหลังศาลรัฐธรรมนูญให้นางสาวแพทองธารพ้นตำแหน่ง จนมีนายกรัฐมนตรีคนใหม่
+      sources: [{ id: pbs-court-2025 }, { id: pbs-anutin-2025 }]

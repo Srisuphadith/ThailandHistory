@@ -1,0 +1,32 @@
+id: eight-year-ruling
+title: "คดีนายกฯ 8 ปี"
+start_date: "2022-09-30"
+category: politics
+terms: [prayut]
+aliases: ["วาระนายกรัฐมนตรี 8 ปี"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      ศาลรัฐธรรมนูญมีมติ 6 ต่อ 3 ว่าวาระ 8 ปีของพลเอกประยุทธ์เริ่มนับจากวันประกาศใช้รัฐธรรมนูญ 6 เมษายน 2560
+    sources: [{ id: kpi-eight-years }, { id: aj-prayut-2022 }]
+  - section: what
+    kind: fact
+    body: >-
+      พรรคฝ่ายค้านเป็นผู้ยื่นคำร้อง ศาลรับคำร้องด้วยมติ 9 ต่อ 0 และสั่งให้หยุดปฏิบัติหน้าที่ด้วยมติ 5 ต่อ 4 เมื่อ 24 สิงหาคม 2565
+    sources: [{ id: kpi-eight-years }]
+  - section: cause
+    kind: fact
+    body: >-
+      รัฐธรรมนูญ 2560 ห้ามดำรงตำแหน่งนายกรัฐมนตรีรวมเกิน 8 ปี แต่มีข้อโต้แย้งเรื่องวันเริ่มนับ
+    sources: [{ id: kpi-eight-years }, { id: aj-prayut-2022 }]
+  - section: cause
+    kind: fact
+    body: >-
+      มีการเสนอวันเริ่มนับ 3 แบบ คือ ปี 2557 เมื่อเป็นนายกรัฐมนตรีครั้งแรก ปี 2560 เมื่อรัฐธรรมนูญใช้บังคับ และปี 2562 เมื่อได้รับเลือกหลังการเลือกตั้ง
+    sources: [{ id: aj-prayut-2022 }, { id: kpi-eight-years }]
+  - section: result
+    kind: fact
+    body: >-
+      พลเอกประยุทธ์กลับมาปฏิบัติหน้าที่ และดำรงตำแหน่งได้ถึงเดือนเมษายน 2568 หากได้รับเลือกต่อ
+    sources: [{ id: kpi-eight-years }]

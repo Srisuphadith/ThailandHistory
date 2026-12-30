@@ -1,0 +1,155 @@
+# เครดิตรูปบุคคล 1 รายการต่อ 1 ไฟล์ใน public/people/<person>.jpg ทุกรูปมาจาก Wikimedia Commons
+# สัญญาอนุญาตยึดตามหน้าไฟล์ ณ 30 ธ.ค. 2569 ต้องตรวจซ้ำก่อนเผยแพร่เว็บ
+# ไม่ใส่รูป suchinda chalard manoon sangad เพราะที่มาของไฟล์ไม่น่าเชื่อถือพอ
+- person: thanom
+  credit: "Joost Evers for Anefo"
+  source_url: "https://commons.wikimedia.org/wiki/File:Prime_Minister_Thanom_Kittikachorn.jpg"
+  license: "CC0"
+- person: sanya
+  credit: "Norman Peagam"
+  source_url: "https://commons.wikimedia.org/wiki/File:Sanya_Dharmasakti_1974_(cropped).jpg"
+  license: "CC BY 2.0"
+- person: seni
+  credit: "Joop van Bilsen for Anefo"
+  source_url: "https://commons.wikimedia.org/wiki/File:Seni_Pramot_1961_cropped.jpg"
+  license: "CC0"
+- person: kukrit
+  credit: "Norman Peagam"
+  source_url: "https://commons.wikimedia.org/wiki/File:Kukrit_Pramoj_1974_(cropped-1).jpg"
+  license: "CC BY 2.0"
+- person: thanin
+  credit: "Norman Peagam"
+  source_url: "https://commons.wikimedia.org/wiki/File:Thanin_and_Whitehouse_(cropped).jpg"
+  license: "CC BY 2.0"
+- person: kriangsak
+  credit: "Norman Peagam"
+  source_url: "https://commons.wikimedia.org/wiki/File:Kriangsak_Chomanan_1976.jpg"
+  license: "CC BY 2.0"
+- person: prem
+  credit: "Reagan White House Photographs / U.S. National Archives"
+  source_url: "https://commons.wikimedia.org/wiki/File:Prem_Tinsulanonda_1984.jpg"
+  license: "Public domain"
+- person: chatichai
+  credit: "European Communities"
+  source_url: "https://commons.wikimedia.org/wiki/File:Chatichai_Choonhavan_1990.jpg"
+  license: "CC BY 4.0"
+- person: anand
+  credit: "Regina Kühne / Universitätsarchiv St. Gallen (HSGN 028/01026)"
+  source_url: "https://commons.wikimedia.org/wiki/File:Anan_Panyarachun_1995_cropped.jpg"
+  license: "CC BY-SA 4.0"
+- person: chuan
+  credit: "DMPm1"
+  source_url: "https://commons.wikimedia.org/wiki/File:Chuan_Leekpai_2025-11-21.jpg"
+  license: "CC BY 4.0"
+- person: banharn
+  credit: "Christian Lambiotte, European Union"
+  source_url: "https://commons.wikimedia.org/wiki/File:Banharn_Silpa-Archa_1996.jpg"
+  license: "CC BY 4.0"
+- person: chavalit
+  credit: "Thairath Online"
+  source_url: "https://commons.wikimedia.org/wiki/File:Chavalit_Yongchaiyudh.jpg"
+  license: "CC BY 3.0"
+- person: thaksin
+  credit: "Prime Minister's Office"
+  source_url: "https://commons.wikimedia.org/wiki/File:Thaksin_Shinawatra_03-04-2025.jpg"
+  license: "GODL-India"
+- person: surayud
+  credit: "Ministry of External Affairs"
+  source_url: "https://commons.wikimedia.org/wiki/File:The_Union_Minister_of_External_Affairs,_Shri_Pranab_Mukherjee_meeting_with_the_Prime_Minister_of_the_Kingdom_of_Thailand,_Mr._General_Surayud_Chulanont,_in_New_Delhi_on_June_26,_2007_(cropped).jpg"
+  license: "GODL-India"
+- person: samak
+  credit: "White House photo by Chris Greenberg"
+  source_url: "https://commons.wikimedia.org/wiki/File:Samak_Sundaravej_(enhance_image)_2008.jpg"
+  license: "CC BY 4.0"
+- person: somchai
+  credit: "Prime Minister's Office"
+  source_url: "https://commons.wikimedia.org/wiki/File:The_Prime_Minister_of_Thailand,_Mr._Somchai_Wangsawat_meeting_the_Prime_Minister,_Dr._Manmohan_Singh,_in_New_Delhi_on_November_13,_2008_(cropped)_(cropped).jpg"
+  license: "GODL-India"
+- person: abhisit
+  credit: "Government of Thailand"
+  source_url: "https://commons.wikimedia.org/wiki/File:%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%AA%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%B1%E0%B9%88%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%AF_-_Flickr_-_Abhisit_Vejjajiva_(63)_(cropped).jpg"
+  license: "CC BY 2.0"
+- person: yingluck
+  credit: "Foreign and Commonwealth Office"
+  source_url: "https://commons.wikimedia.org/wiki/File:Prime_Minister_of_Thailand_(8182792228)_cropped.jpg"
+  license: "OGL v1.0"
+- person: prayut
+  credit: "U.S. Secretary of Defense"
+  source_url: "https://commons.wikimedia.org/wiki/File:Prayut_2022.jpg"
+  license: "Public domain"
+- person: srettha
+  credit: "首相官邸ホームページ"
+  source_url: "https://commons.wikimedia.org/wiki/File:PM_Srettha_Thavisin_2023_(cropped).jpg"
+  license: "CC BY 4.0"
+- person: paetongtarn
+  credit: "John Jason Junior"
+  source_url: "https://commons.wikimedia.org/wiki/File:Paetongtarn_Shinawatra_HoS_Davos.jpg"
+  license: "CC0"
+- person: anutin
+  credit: "Jonathan Mazin"
+  source_url: "https://commons.wikimedia.org/wiki/File:Anutin_Charnvirakul_September_2026_(cropped).jpg"
+  license: "CC BY-SA 4.0"
+- person: mano
+  credit: "ไม่ทราบชื่อผู้ถ่าย"
+  source_url: "https://commons.wikimedia.org/wiki/File:Kon_Hutasing.jpg"
+  license: "Public domain"
+- person: phahon
+  credit: "ไม่ทราบชื่อผู้ถ่าย"
+  source_url: "https://commons.wikimedia.org/wiki/File:Phraya_Pahol.jpg"
+  license: "Public domain"
+- person: phibun
+  credit: "Ministry of Defence of Thailand"
+  source_url: "https://commons.wikimedia.org/wiki/File:Field_Marshal_Plaek_Phibunsongkhram.jpg"
+  license: "Public domain"
+- person: phin
+  credit: "ไม่ทราบชื่อผู้ถ่าย"
+  source_url: "https://commons.wikimedia.org/wiki/File:Phin_Choonhavan_(cropped).jpg"
+  license: "Public domain"
+- person: thawan
+  credit: "ไม่ทราบชื่อผู้ถ่าย"
+  source_url: "https://commons.wikimedia.org/wiki/File:Thawal_Thamrong_Navaswadhi.jpg"
+  license: "Public domain"
+- person: khuang
+  credit: "ไม่ทราบชื่อผู้ถ่าย"
+  source_url: "https://commons.wikimedia.org/wiki/File:Khuang_Aphaiwong.jpg"
+  license: "Public domain"
+- person: sarit
+  credit: "ไม่ทราบชื่อผู้ถ่าย"
+  source_url: "https://commons.wikimedia.org/wiki/File:Sarit_Thanarat_portrait.jpg"
+  license: "Public domain"
+- person: sunthorn
+  credit: "Al Chang / U.S. Department of Defense"
+  source_url: "https://commons.wikimedia.org/wiki/File:GEN_Sunthorn_Kongsompong_(1990).jpg"
+  license: "Public domain"
+- person: sonthi
+  credit: "พีรพัฒน์ วิมลรังครัตน์ / The Official Site of The Prime Minister of Thailand"
+  source_url: "https://commons.wikimedia.org/wiki/File:Sonthi_Boonyaratglin_(cropped).png"
+  license: "CC BY 2.0"
+- person: niwatthamrong
+  credit: "World Trade Organization from Switzerland"
+  source_url: "https://commons.wikimedia.org/wiki/File:Niwatthamrong_Boonsongpaisan_at_Ministerial_Conference_2013_crop.jpg"
+  license: "CC BY-SA 2.0"
+- person: boworadet
+  credit: "ไม่ทราบชื่อผู้ถ่าย"
+  source_url: "https://commons.wikimedia.org/wiki/File:Boworadet_(1).jpg"
+  license: "Public domain"
+- person: songsuradet
+  credit: "ไม่ทราบชื่อผู้ถ่าย"
+  source_url: "https://commons.wikimedia.org/wiki/File:Phraya_Songsuradej.jpg"
+  license: "Public domain"
+- person: net
+  credit: "สำนักงานเลขารัฐสภา"
+  source_url: "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B9%80%E0%B8%82%E0%B8%A1%E0%B8%B0%E0%B9%82%E0%B8%A2%E0%B8%98%E0%B8%B4%E0%B8%99.jpg"
+  license: "Public domain"
+- person: pridi
+  credit: "Thai government (รัฐบาลไทย)"
+  source_url: "https://commons.wikimedia.org/wiki/File:Pridi_Banomyong_in_Uniform_Photo_1946.png"
+  license: "Public domain"
+- person: thawi
+  credit: "ไม่ทราบชื่อผู้ถ่าย"
+  source_url: "https://commons.wikimedia.org/wiki/File:Tawee_Boonyaket.jpg"
+  license: "Public domain"
+- person: phote
+  credit: "รัฐบาลไทย"
+  source_url: "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%88%E0%B8%99%E0%B9%8C_%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%B4%E0%B8%99_%E0%B8%8A%E0%B8%B8%E0%B8%94%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3.png"
+  license: "Public domain"

@@ -1,0 +1,36 @@
+id: constitution-1974
+title: "รัฐธรรมนูญ 2517"
+start_date: "1974-10-07"
+category: politics
+terms: [sanya]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      ประกาศใช้รัฐธรรมนูญเมื่อ 7 ตุลาคม 2517 แทนธรรมนูญการปกครอง 2515
+    sources: [{ id: kpi-2517-10-07 }, { id: kpi-sanya-politics }, { id: bangkokbiz-constitutions }]
+  - section: what
+    kind: fact
+    body: >-
+      กำหนดให้สภาผู้แทนราษฎรมาจากการเลือกตั้ง และให้จัดการเลือกตั้งภายใน 120 วัน
+    sources: [{ id: loc-1973-77 }]
+  - section: cause
+    kind: fact
+    body: >-
+      เป็นภารกิจหลักของรัฐบาลที่เกิดจากการเรียกร้องประชาธิปไตยใน 14 ตุลาคม 2516
+    sources: [{ id: kpi-2517-10-07 }]
+  - section: result
+    kind: fact
+    body: >-
+      เปิดทางสู่การเลือกตั้งวันที่ 26 มกราคม 2518
+    sources: [{ id: kpi-sanya-politics }, { id: loc-1973-77 }]
+  - section: result
+    kind: fact
+    body: >-
+      ผู้มีสิทธิออกมาใช้สิทธิร้อยละ 47 และพรรคประชาธิปัตย์ซึ่งใหญ่ที่สุดตั้งรัฐบาลได้โดยมีเสียงเพียง 91 จาก 269 เสียง
+    sources: [{ id: loc-1973-77 }]
+  - section: impact
+    kind: fact
+    body: >-
+      ถูกยกเลิกเมื่อมีการยึดอำนาจในวันที่ 6 ตุลาคม 2519 รวมใช้ราว 2 ปี
+    sources: [{ id: kpi-2519-10-06 }, { id: bangkokbiz-constitutions }]

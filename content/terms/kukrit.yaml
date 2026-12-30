@@ -1,0 +1,28 @@
+id: kukrit
+person: kukrit
+start_date: "1975-03-14"
+end_date: "1976-04-20"
+claims:
+  - section: entry
+    kind: fact
+    body: >-
+      เป็นนายกรัฐมนตรีวันที่ 14 มีนาคม 2518 ในฐานะหัวหน้าพรรคกิจสังคมซึ่งมี 18 ที่นั่ง โดยนำรัฐบาลผสมหลายพรรค
+    sources: [{ id: kpi-2518-03-14 }, { id: loc-1973-77 }]
+  - section: exit
+    kind: fact
+    body: >-
+      ยุบสภาเมื่อ 12 มกราคม 2519 และพ้นตำแหน่งหลังการเลือกตั้งวันที่ 4 เมษายน 2519 ส่วน Library of Congress อธิบายว่ามีแรงกดดันจากกองทัพให้ออก
+    sources: [{ id: kpi-2519-04-04 }, { id: loc-1973-77 }]
+  - section: summary
+    kind: fact
+    body: >-
+      ผันเงินสู่ชนบท เปิดความสัมพันธ์กับจีน และกำกับการถอนทหารสหรัฐฯ แต่ข้อเสนอปฏิรูปหลายเรื่องไม่ผ่านสภา และเผชิญปัญหาแรงงานกับราคาสินค้า
+    sources: [{ id: loc-1973-77 }, { id: kpi-ngernphan }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      เศรษฐกิจไทยโตจาก 5.0% ในปี 2518 เป็น 9.3% ในปี 2519 ขณะที่โลกโตจาก 0.8% เป็น 5.2% การฟื้นตัวพร้อมกันทำให้แยกผลของเงินผันหรือนโยบายในประเทศออกจากวัฏจักรโลกได้ยาก
+    sources: [{ id: wb-gdp-growth }, { id: kpi-ngernphan }]

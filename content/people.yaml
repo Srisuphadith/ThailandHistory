@@ -1,0 +1,130 @@
+# id ใช้เป็นชื่อไฟล์รูป public/people/<id>.jpg
+- id: thanom
+  name: ถนอม กิตติขจร
+  aliases: ["จอมพลถนอม", "Thanom Kittikachorn"]
+- id: sanya
+  name: สัญญา ธรรมศักดิ์
+  aliases: ["Sanya Dharmasakti"]
+- id: seni
+  name: เสนีย์ ปราโมช
+  aliases: ["ม.ร.ว.เสนีย์", "Seni Pramoj"]
+- id: kukrit
+  name: คึกฤทธิ์ ปราโมช
+  aliases: ["ม.ร.ว.คึกฤทธิ์", "Kukrit Pramoj"]
+- id: thanin
+  name: ธานินทร์ กรัยวิเชียร
+  aliases: ["Thanin Kraivichien"]
+- id: kriangsak
+  name: เกรียงศักดิ์ ชมะนันทน์
+  aliases: ["Kriangsak Chamanan"]
+- id: prem
+  name: เปรม ติณสูลานนท์
+  aliases: ["ป๋าเปรม", "Prem Tinsulanonda"]
+- id: chatichai
+  name: ชาติชาย ชุณหะวัณ
+  aliases: ["น้าชาติ", "Chatichai Choonhavan"]
+- id: anand
+  name: อานันท์ ปันยารชุน
+  aliases: ["Anand Panyarachun"]
+- id: suchinda
+  name: สุจินดา คราประยูร
+  aliases: ["Suchinda Kraprayoon"]
+- id: chuan
+  name: ชวน หลีกภัย
+  aliases: ["Chuan Leekpai"]
+- id: banharn
+  name: บรรหาร ศิลปอาชา
+  aliases: ["Banharn Silpa-archa"]
+- id: chavalit
+  name: ชวลิต ยงใจยุทธ
+  aliases: ["บิ๊กจิ๋ว", "Chavalit Yongchaiyudh"]
+- id: thaksin
+  name: ทักษิณ ชินวัตร
+  aliases: ["Thaksin Shinawatra"]
+- id: surayud
+  name: สุรยุทธ์ จุลานนท์
+  aliases: ["Surayud Chulanont"]
+- id: samak
+  name: สมัคร สุนทรเวช
+  aliases: ["Samak Sundaravej"]
+- id: somchai
+  name: สมชาย วงศ์สวัสดิ์
+  aliases: ["Somchai Wongsawat"]
+- id: abhisit
+  name: อภิสิทธิ์ เวชชาชีวะ
+  aliases: ["Abhisit Vejjajiva"]
+- id: yingluck
+  name: ยิ่งลักษณ์ ชินวัตร
+  aliases: ["Yingluck Shinawatra"]
+- id: prayut
+  name: ประยุทธ์ จันทร์โอชา
+  aliases: ["ลุงตู่", "Prayut Chan-o-cha"]
+- id: srettha
+  name: เศรษฐา ทวีสิน
+  aliases: ["Srettha Thavisin"]
+- id: paetongtarn
+  name: แพทองธาร ชินวัตร
+  aliases: ["อุ๊งอิ๊ง", "Paetongtarn Shinawatra"]
+- id: anutin
+  name: อนุทิน ชาญวีรกูล
+  aliases: ["Anutin Charnvirakul"]
+- id: mano
+  name: พระยามโนปกรณ์นิติธาดา
+  aliases: ["มโนปกรณ์", "ก้อน หุตะสิงห์"]
+- id: phahon
+  name: พระยาพหลพลพยุหเสนา
+  aliases: ["พจน์ พหลโยธิน"]
+- id: phibun
+  name: จอมพล ป. พิบูลสงคราม
+  aliases: ["แปลก พิบูลสงคราม", "หลวงพิบูลสงคราม"]
+- id: phin
+  name: ผิน ชุณหะวัณ
+- id: thawan
+  name: ถวัลย์ ธำรงนาวาสวัสดิ์
+- id: khuang
+  name: ควง อภัยวงศ์
+- id: sarit
+  name: สฤษดิ์ ธนะรัชต์
+  aliases: ["จอมพลสฤษดิ์"]
+- id: sangad
+  name: สงัด ชลออยู่
+- id: sunthorn
+  name: สุนทร คงสมพงษ์
+  aliases: ["บิ๊กจ๊อด"]
+- id: sonthi
+  name: สนธิ บุญยรัตกลิน
+  aliases: ["บิ๊กบัง"]
+- id: niwatthamrong
+  name: นิวัฒน์ธำรง บุญทรงไพศาล
+- id: boworadet
+  name: พระองค์เจ้าบวรเดช
+- id: sawat
+  name: สวัสดิ์ มะหะหมัด
+  aliases: ["ส.อ.สวัสดิ์", "สวัสดิ์ มหะมัด"]
+- id: songsuradet
+  name: พระยาทรงสุรเดช
+  aliases: ["เทพ พันธุมเสน"]
+- id: somboon
+  name: สมบูรณ์ ศรานุชิต
+- id: net
+  name: เนตร เขมะโยธิน
+- id: pridi
+  name: ปรีดี พนมยงค์
+  aliases: ["หลวงประดิษฐ์มนูธรรม"]
+- id: anon
+  name: อานนท์ ปุณฑริกาภา
+- id: manat-charupha
+  name: มนัส จารุภา
+- id: chalard
+  name: ฉลาด หิรัญศิริ
+- id: sant
+  name: สัณห์ จิตรปฏิมา
+- id: manoon
+  name: มนูญ รูปขจร
+  aliases: ["มนูญกฤต รูปขจร"]
+- id: thawi
+  name: ทวี บุณยเกตุ
+  aliases: ["Thawi Bunyaket"]
+- id: phote
+  name: พจน์ สารสิน
+  aliases: ["Pote Sarasin"]

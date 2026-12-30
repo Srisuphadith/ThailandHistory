@@ -1,0 +1,43 @@
+id: constitution-2017
+title: "รัฐธรรมนูญ 2560 และวุฒิสภา 250 คน"
+start_date: "2016-08-07"
+end_date: "2017-04-06"
+category: politics
+terms: [prayut]
+aliases: ["ประชามติ 2559", "สว. 250", "มาตรา 272"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      ร่างรัฐธรรมนูญผ่านประชามติวันที่ 7 สิงหาคม 2559 และประกาศใช้วันที่ 6 เมษายน 2560
+    sources: [{ id: kpi-prayut }, { id: kpi-eight-years }, { id: bangkokbiz-constitutions }]
+  - section: what
+    kind: fact
+    body: >-
+      มีผู้ใช้สิทธิ 59.40% เห็นชอบร่าง 61.35% และเห็นชอบคำถามพ่วงให้วุฒิสภาร่วมเลือกนายกรัฐมนตรี 58.07%
+    sources: [{ id: kpi-coup-2557 }]
+  - section: cause
+    kind: fact
+    body: >-
+      คสช. ให้เหตุผลเรื่องการปฏิรูปและป้องกันความขัดแย้งซ้ำ ฝ่ายวิจารณ์เห็นว่าเป็นการวางกลไกสืบทอดอำนาจ
+    sources: [{ id: kpi-coup-2557 }, { id: kpi-cross-bloc }]
+  - section: cause
+    kind: fact
+    body: >-
+      ร่างฉบับแรกถูกสภาปฏิรูปแห่งชาติลงมติไม่รับ คสช. จึงตั้งคณะกรรมการร่างรัฐธรรมนูญชุดใหม่ 21 คน
+    sources: [{ id: kpi-coup-2557 }]
+  - section: result
+    kind: fact
+    body: >-
+      วุฒิสภาแต่งตั้ง 250 คนมีสิทธิร่วมเลือกนายกรัฐมนตรีในช่วง 5 ปีแรก
+    sources: [{ id: kpi-cross-bloc }, { id: kpi-coup-2557 }]
+  - section: result
+    kind: fact
+    body: >-
+      รัฐธรรมนูญกำหนดยุทธศาสตร์ชาติ 20 ปี ใช้ระบบเลือกตั้งแบบจัดสรรปันส่วนผสม และมาตรา 279 รับรองประกาศและคำสั่งของ คสช.
+    sources: [{ id: kpi-coup-2557 }]
+  - section: impact
+    kind: fact
+    body: >-
+      กลไกนี้มีผลต่อการเลือกนายกรัฐมนตรีทั้งปี 2562 และ 2566
+    sources: [{ id: kpi-cross-bloc }]

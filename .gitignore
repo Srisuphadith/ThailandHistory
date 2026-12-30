@@ -1,0 +1,7 @@
+node_modules/
+dist/
+src/generated/
+public/app.db
+test-results/
+playwright-report/
+.DS_Store

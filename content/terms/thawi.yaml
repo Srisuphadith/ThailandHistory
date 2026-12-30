@@ -1,0 +1,28 @@
+id: thawi
+person: thawi
+start_date: "1945-08-31"
+end_date: "1945-09-17"
+claims:
+  - section: entry
+    kind: fact
+    body: >-
+      รับตำแหน่งเมื่อ 31 สิงหาคม 2488 เป็นการชั่วคราว ระหว่างรอหม่อมราชวงศ์เสนีย์ ปราโมช เดินทางกลับจากสหรัฐอเมริกา
+    sources: [{ id: kpi-2488-08-31 }, { id: gov-pm-7 }]
+  - section: summary
+    kind: fact
+    body: >-
+      เป็นสมัยที่สั้นที่สุด คือ 17 วัน และออกประกาศเมื่อ 7 กันยายน 2488 เกี่ยวกับชื่อประเทศในภาษาอังกฤษ
+    sources: [{ id: kpi-2488-08-31 }, { id: kpi-thawi }]
+  - section: exit
+    kind: fact
+    body: >-
+      พ้นตำแหน่งเมื่อ 17 กันยายน 2488 เมื่อหม่อมราชวงศ์เสนีย์รับตำแหน่งต่อ
+    sources: [{ id: kpi-thawi }, { id: kpi-2488-09-17 }, { id: gov-pm-7 }]
+  - section: impact
+    kind: analysis
+    confidence: low
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      รัฐบาลนี้มีเวลาน้อยเกินกว่าจะประเมินผลงานได้ ความสำคัญน่าจะอยู่ที่การรักษาความต่อเนื่องของรัฐบาลในช่วงเปลี่ยนจากสงครามเป็นสันติภาพ
+    sources: [{ id: kpi-2488-08-31 }]

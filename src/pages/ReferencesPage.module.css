@@ -1,0 +1,7 @@
+.list { list-style: none; margin: 0; padding: 0; }
+.list > li { display: grid; grid-template-columns: 3.2em 1fr; padding: 12px 8px 12px 0; border-top: 1px solid var(--rule); overflow-wrap: anywhere; scroll-margin-top: 12px; }
+.list > li:focus { outline: none; background: var(--sunk); box-shadow: -8px 0 0 var(--sunk); }
+.list p { margin: 0; font-size: .9rem; }
+.list summary { font-size: .9rem; padding: 4px 0; width: fit-content; }
+.list ul { margin: 0; padding-left: 20px; font-size: .95rem; }
+.no { font-variant-numeric: tabular-nums; color: var(--ink-2); }

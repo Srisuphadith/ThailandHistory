@@ -1,0 +1,41 @@
+id: export-boom-1987
+title: "เศรษฐกิจส่งออกขยายตัว"
+start_date: "1986"
+end_date: "1990"
+category: external
+terms: [prem, chatichai]
+aliases: ["ยุคโชติช่วงชัชวาล", "ฟองสบู่"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      GDP ไทยโต 5.5% ในปี 2529, 9.5% ในปี 2530, 13.3% ในปี 2531, 12.2% ในปี 2532 และ 11.2% ในปี 2533
+    sources: [{ id: wb-gdp-growth }]
+  - section: cause
+    kind: fact
+    body: >-
+      แหล่งชี้ถึงส่งออก การลงทุนจากต่างประเทศ และค่าเงินที่ผูกใกล้เคียงกับดอลลาร์ซึ่งอ่อนลง
+    sources: [{ id: frbsf-1997 }, { id: unu-thai-exports }]
+  - section: cause
+    kind: fact
+    body: >-
+      ก่อนหน้านั้นไทยโตเฉลี่ย 8.4% ต่อปีในทศวรรษ 2503–2513 และ 7.2% ในทศวรรษถัดมา แล้วสะดุดจากราคาน้ำมันและหนี้ต่างประเทศในต้นทศวรรษ 2520
+    sources: [{ id: loc-economy }]
+  - section: result
+    kind: fact
+    body: >-
+      ไทยโตเร็วกว่าโลก มาเลเซีย และอินโดนีเซียทุกปีระหว่าง 2530–2533
+    sources: [{ id: wb-gdp-growth }]
+  - section: impact
+    kind: fact
+    body: >-
+      IMF ระบุว่าหลังโตเร็วและเงินเฟ้อต่ำกว่าสิบปี แรงกดดันด้านอุปสงค์รุนแรงขึ้นตั้งแต่ปี 2536 และขาดดุลบัญชีเดินสะพัดกว้างขึ้น
+    sources: [{ id: imf-1998 }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      การเติบโตนี้คาบเกี่ยวสองรัฐบาลที่มีที่มาต่างกัน จึงเป็นตัวอย่างว่าปัจจัยภายนอกกับการปรับตัวที่สะสมมาก่อนมีน้ำหนักมาก แต่นโยบายที่ต่อเนื่องและวินัยการคลังก็อาจเป็นเงื่อนไขให้ไทยได้ประโยชน์มากกว่าเพื่อนบ้าน
+    sources: [{ id: wb-gdp-growth }, { id: frbsf-1997 }, { id: loc-economy }]

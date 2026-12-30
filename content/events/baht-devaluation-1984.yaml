@@ -1,0 +1,50 @@
+id: baht-devaluation-1984
+title: "ลดค่าเงินบาท พ.ศ. 2527"
+start_date: "1984-11"
+category: policy
+terms: [prem]
+aliases: ["ลดค่าเงิน 2527", "ค่าเงินบาท"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      รัฐบาลปรับระบบแลกเปลี่ยนเงินตราเมื่อ 2 พฤศจิกายน 2527 ทำให้ค่าเงินบาทลดลงราว 15%
+    sources: [{ id: kpi-prem }, { id: unu-thai-exports }]
+  - section: cause
+    kind: fact
+    body: >-
+      ค่าเงินบาทแข็งเกินจริงเพราะผูกกับดอลลาร์ ขณะที่ประเทศขาดดุลและมีภาระหนี้เพิ่ม
+    sources: [{ id: unu-thai-exports }, { id: loc-economy }]
+  - section: cause
+    kind: fact
+    body: >-
+      ต้นทศวรรษ 2520 ไทยขาดดุลบัญชีเดินสะพัดราว 7% ของ GDP และกลางทศวรรษหนี้ต่างประเทศขึ้นไปถึง 39% ของ GDP
+    sources: [{ id: loc-economy }]
+  - section: cause
+    kind: fact
+    body: >-
+      ก่อนหน้านั้นในช่วงปี 2526–2527 มีวิกฤตบริษัทเงินทุน รัฐบาลจึงตั้งโครงการ 4 เมษายน 2527 และออกพระราชกำหนดเอาผิดการกู้ยืมเงินที่เป็นการฉ้อโกงประชาชน
+    sources: [{ id: kpi-prem }]
+  - section: result
+    kind: fact
+    body: >-
+      พลเอกอาทิตย์ กำลังเอก ผู้บัญชาการทหารบก ออกโทรทัศน์คัดค้าน และเกิดความขัดแย้งกับพลเอกเปรม
+    sources: [{ id: kpi-prem }]
+  - section: result
+    kind: fact
+    body: >-
+      วันที่ 6 พฤศจิกายน นายทหารชั้นผู้ใหญ่ 5 คนทำหนังสือให้ปรับคณะรัฐมนตรี วันต่อมาพลเอกอาทิตย์ออกโทรทัศน์ช่อง 5 และช่อง 7 พลเอกเปรมยืนยันนโยบาย และกล่าวว่าจะลาออกหากสถานการณ์แย่ลงภายใน 6 เดือน
+    sources: [{ id: kpi-prem }]
+  - section: impact
+    kind: fact
+    body: >-
+      แหล่งประเมินว่าการลดค่าเงินมีส่วนทำให้การส่งออกโตในปีต่อๆ มา
+    sources: [{ id: unu-thai-exports }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      การลดค่าเงินน่าจะช่วยปูทางให้ส่งออกโตในช่วงปลายสมัย แต่แยกจากผลของดอลลาร์ที่อ่อนลงหลังปี 2528 ได้ยาก และในระยะสั้น GDP ปี 2528 ชะลอเหลือ 4.7% ซึ่งตรงกับช่วงที่มาเลเซียหดตัว 1.0%
+    sources: [{ id: unu-thai-exports }, { id: wb-gdp-growth }]

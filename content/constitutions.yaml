@@ -1,0 +1,259 @@
+# รัฐธรรมนูญทั้ง 20 ฉบับ: วันที่และจำนวนมาตรายึดพิพิธภัณฑ์รัฐสภา
+# pm ใส่เฉพาะเมื่อพบแหล่งที่ระบุเงื่อนไขของนายกรัฐมนตรีชัดเจน ห้ามเดา
+- id: con-01
+  no: 1
+  name: พระราชบัญญัติธรรมนูญการปกครองแผ่นดินสยามชั่วคราว พุทธศักราช 2475
+  start: "1932-06-27"
+  end: "1932-12-10"
+  articles: 39
+  temporary: true
+  ended_by: replaced
+  origin: { body: คณะราษฎรยกร่างหลังเปลี่ยนแปลงการปกครอง 24 มิถุนายน 2475, sources: [parl-con-01, kpi-2475-06-27] }
+  parliament: { body: สภาเดียว เริ่มด้วยผู้แทนชั่วคราว 70 คนที่คณะผู้รักษาพระนครฝ่ายทหารจัดตั้ง, sources: [parl-con-01] }
+  pm: { body: ใช้ชื่อตำแหน่งว่าประธานกรรมการราษฎร ทำงานร่วมกับกรรมการราษฎรอีก 14 คน, sources: [parl-con-01] }
+  ended: { body: ประกาศใช้รัฐธรรมนูญ 10 ธันวาคม 2475 แทน, sources: [parl-con-01] }
+  href: /term/mano#revolution-1932
+- id: con-02
+  no: 2
+  name: รัฐธรรมนูญแห่งราชอาณาจักรสยาม พุทธศักราช 2475
+  start: "1932-12-10"
+  end: "1946-05-09"
+  articles: 68
+  temporary: false
+  ended_by: replaced
+  origin: { body: คณะกรรมการราษฎรตั้งคณะกรรมการร่าง แล้วสภาผู้แทนราษฎรให้ความเห็นชอบ, sources: [parl-con-02] }
+  parliament: { body: สภาเดียว สมาชิกครึ่งหนึ่งมาจากการเลือกตั้ง อีกครึ่งหนึ่งมาจากการแต่งตั้ง, sources: [parl-con-02, loc-1932] }
+  pm: { body: ต้องเป็นสมาชิกสภาผู้แทนราษฎร, sources: [kpi-2489-03-24] }
+  ended: { body: ประกาศใช้รัฐธรรมนูญ 2489 แทน, sources: [parl-con-02] }
+  note: { body: แก้ไข 3 ครั้ง คือเปลี่ยนชื่อประเทศเป็นไทยในปี 2482 ขยายเวลาให้มีสมาชิกแต่งตั้งจาก 10 ปีเป็น 20 ปีในปี 2483 และให้ขยายวาระสภาระหว่างสงครามโลกครั้งที่สองในปี 2485, sources: [parl-con-02] }
+  href: /term/mano#constitution-1932
+- id: con-03
+  no: 3
+  name: รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2489
+  start: "1946-05-09"
+  end: "1947-11-08"
+  articles: 96
+  temporary: false
+  ended_by: coup
+  origin: { body: สมาชิกสภาเสนอญัตติให้ปรับปรุงรัฐธรรมนูญ 2475 แล้วสภาผู้แทนราษฎรลงมติเห็นชอบ, sources: [parl-con-03, kpi-2489-05-09] }
+  parliament: { body: สองสภาเป็นครั้งแรก สภาผู้แทนมาจากการเลือกตั้ง ส่วนพฤฒสภา 80 คนมาจากการเลือกตั้งทางอ้อม, sources: [parl-con-03, kpi-senate, loc-1944-47] }
+  ended: { body: รัฐประหาร 8 พฤศจิกายน 2490 นำโดยพลโทผิน ชุณหะวัณ, sources: [parl-con-03, kpi-coup-2490] }
+  note: { body: สถาบันพระปกเกล้าลงวันประกาศใช้เป็น 9 พฤษภาคม ส่วนพิพิธภัณฑ์รัฐสภาลงเป็น 10 พฤษภาคม 2489, sources: [kpi-2489-05-09, parl-con-03] }
+  href: /term/pridi#constitution-1946
+- id: con-04
+  no: 4
+  name: รัฐธรรมนูญแห่งราชอาณาจักรไทย (ฉบับชั่วคราว) พุทธศักราช 2490
+  start: "1947-11-09"
+  end: "1949-03-23"
+  articles: 98
+  temporary: true
+  ended_by: replaced
+  origin: { body: คณะรัฐประหารร่างเตรียมไว้ก่อนยึดอำนาจ จึงเรียกกันว่าฉบับใต้ตุ่ม, sources: [parl-con-04, kpi-2490-11-08] }
+  parliament: { body: สองสภา วุฒิสภามาจากการแต่งตั้งและมีจำนวนเท่ากับสภาผู้แทน เป็นฉบับแรกที่ใช้คำว่าวุฒิสภา, sources: [parl-con-04, kpi-senate] }
+  ended: { body: ประกาศใช้รัฐธรรมนูญ 2492 แทน, sources: [parl-con-04] }
+  href: /coup/coup-1947
+- id: con-05
+  no: 5
+  name: รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2492
+  start: "1949-03-23"
+  end: "1951-11-29"
+  articles: 188
+  temporary: false
+  ended_by: coup
+  origin: { body: สภาร่างรัฐธรรมนูญเป็นผู้ร่าง ถือเป็นสภาร่างรัฐธรรมนูญชุดแรก, sources: [parl-con-05, kpi-2492-03-23] }
+  parliament: { body: สองสภา วุฒิสภา 100 คน พระมหากษัตริย์ทรงเลือกและแต่งตั้ง, sources: [parl-con-05, kpi-2492-03-23] }
+  ended: { body: รัฐประหาร 29 พฤศจิกายน 2494 ซึ่งจอมพล ป. พิบูลสงคราม เป็นนายกรัฐมนตรีอยู่แล้ว, sources: [parl-con-05, kpi-coup-2494] }
+  href: /term/phibun-2#constitution-1949
+- id: con-06
+  no: 6
+  name: รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2475 แก้ไขเพิ่มเติม พุทธศักราช 2495
+  start: "1952-03-08"
+  end: "1958-10-20"
+  articles: 123
+  temporary: false
+  ended_by: coup
+  origin: { body: หลังรัฐประหาร 2494 คณะรัฐประหารนำรัฐธรรมนูญ 2475 กลับมาใช้ แล้วให้สภาแก้ไขเพิ่มเติม, sources: [parl-con-06, kpi-coup-2494] }
+  parliament: { body: สภาเดียว สมาชิกครึ่งหนึ่งมาจากการเลือกตั้ง อีกครึ่งหนึ่งมาจากการแต่งตั้ง, sources: [parl-con-06, loc-1951] }
+  ended: { body: รัฐประหาร 20 ตุลาคม 2501 นำโดยจอมพลสฤษดิ์ ธนะรัชต์, sources: [parl-con-06, kpi-2501-10-20] }
+  note: { body: รัฐประหาร 16 กันยายน 2500 ไม่ได้ยกเลิกฉบับนี้ แต่ให้สมาชิกสภาพ้นตำแหน่งและเลือกตั้งใหม่ ส่วนช่วง 29 พฤศจิกายน 2494 ถึง 8 มีนาคม 2495 ใช้รัฐธรรมนูญ 2475 ไปพลางก่อน, sources: [parl-con-05, parl-con-06, kpi-2501-10-20] }
+  href: /coup/coup-1951
+- id: con-07
+  no: 7
+  name: ธรรมนูญการปกครองราชอาณาจักร พุทธศักราช 2502
+  start: "1959-01-28"
+  end: "1968-06-20"
+  articles: 20
+  temporary: true
+  ended_by: replaced
+  origin: { body: คณะปฏิวัติของจอมพลสฤษดิ์จัดทำ, sources: [parl-con-07] }
+  parliament: { body: ไม่มีการเลือกตั้ง มีสภาร่างรัฐธรรมนูญที่มาจากการแต่งตั้ง 240 คน, sources: [parl-con-07, kpi-2511-06-20] }
+  ended: { body: ประกาศใช้รัฐธรรมนูญ 2511 แทน, sources: [parl-con-07] }
+  note: { body: มาตรา 17 ให้นายกรัฐมนตรีสั่งลงโทษได้เอง ซึ่งจอมพลสฤษดิ์ได้ใช้, sources: [kpi-2502-02-09] }
+  href: /coup/coup-1958
+- id: con-08
+  no: 8
+  name: รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2511
+  start: "1968-06-20"
+  end: "1971-11-17"
+  articles: 183
+  temporary: false
+  ended_by: coup
+  origin: { body: สภาร่างรัฐธรรมนูญที่มาจากการแต่งตั้งใช้เวลาร่างตั้งแต่ปี 2502, sources: [parl-con-08, kpi-2511-06-20, loc-1963-71] }
+  parliament: { body: สองสภา วุฒิสภามาจากการแต่งตั้ง มีจำนวน 3 ใน 4 ของสภาผู้แทน, sources: [parl-con-08, kpi-senate] }
+  pm: { body: รัฐมนตรีเป็น ส.ส. หรือ ส.ว. ในเวลาเดียวกันไม่ได้ (มาตรา 139), sources: [kpi-2511-06-20] }
+  ended: { body: จอมพลถนอม กิตติขจร ยึดอำนาจจากรัฐบาลของตนเองเมื่อ 17 พฤศจิกายน 2514, sources: [parl-con-08, kpi-coup-2514] }
+  href: /term/thanom-1#constitution-1968
+- id: con-09
+  no: 9
+  name: ธรรมนูญการปกครองราชอาณาจักร พุทธศักราช 2515
+  start: "1972-12-15"
+  end: "1974-10-07"
+  articles: 23
+  temporary: true
+  ended_by: replaced
+  origin: { body: คณะปฏิวัติของจอมพลถนอมนำธรรมนูญ 2502 มาปรับปรุง, sources: [parl-con-09] }
+  parliament: { body: ไม่มีการเลือกตั้ง มีสภานิติบัญญัติแห่งชาติจากการแต่งตั้ง 299 คน, sources: [parl-con-09, kpi-nla] }
+  ended: { body: ประกาศใช้รัฐธรรมนูญ 2517 แทน หลังเหตุการณ์ 14 ตุลาคม 2516, sources: [parl-con-09, kpi-2517-10-07] }
+  href: /coup/coup-1971
+- id: con-10
+  no: 10
+  name: รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2517
+  start: "1974-10-07"
+  end: "1976-10-06"
+  articles: 238
+  temporary: false
+  ended_by: coup
+  origin: { body: รัฐบาลสัญญา ธรรมศักดิ์ ตั้งคณะกรรมการยกร่าง แล้วสภานิติบัญญัติแห่งชาติให้ความเห็นชอบ, sources: [parl-con-10, kpi-2517-10-07] }
+  parliament: { body: สองสภา สภาผู้แทนราษฎร 240–300 คนมาจากการเลือกตั้ง วุฒิสภา 100 คนมาจากการแต่งตั้ง, sources: [parl-con-10] }
+  pm: { body: ต้องเป็นสมาชิกสภาผู้แทนราษฎร (มาตรา 177), sources: [kpi-2519-04-04] }
+  ended: { body: รัฐประหาร 6 ตุลาคม 2519, sources: [parl-con-10, kpi-2519-10-06] }
+  href: /term/sanya#constitution-1974
+- id: con-11
+  no: 11
+  name: รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2519
+  start: "1976-10-22"
+  end: "1977-10-20"
+  articles: 29
+  temporary: false
+  ended_by: coup
+  origin: { body: คณะปฏิรูปการปกครองแผ่นดินที่ยึดอำนาจเป็นผู้ยกร่าง, sources: [parl-con-11] }
+  parliament: { body: ไม่มีการเลือกตั้ง มีสภาปฏิรูปการปกครองแผ่นดินจากการแต่งตั้ง 300–400 คน, sources: [parl-con-11] }
+  ended: { body: รัฐประหาร 20 ตุลาคม 2520 โดยคณะเดียวกับที่ยึดอำนาจในปี 2519, sources: [kpi-2520-10-20, ilaw-con] }
+  note: { body: พิพิธภัณฑ์รัฐสภาลงวันสิ้นสุดเป็น 21 ตุลาคม 2520 ฉบับนี้ไม่มีคำว่าชั่วคราวในชื่อ แม้มีเพียง 29 มาตรา, sources: [parl-con-11, ilaw-con] }
+  href: /coup/coup-1976
+- id: con-12
+  no: 12
+  name: ธรรมนูญการปกครองราชอาณาจักร พุทธศักราช 2520
+  start: "1977-11-09"
+  end: "1978-12-22"
+  articles: 32
+  temporary: true
+  ended_by: replaced
+  origin: { body: คณะปฏิวัตินำโดยพลเรือเอกสงัด ชลออยู่ จัดทำ, sources: [parl-con-12] }
+  parliament: { body: ไม่มีการเลือกตั้ง มีสภานิติบัญญัติแห่งชาติจากการแต่งตั้ง 300–400 คน, sources: [parl-con-12, ilaw-con] }
+  ended: { body: ประกาศใช้รัฐธรรมนูญ 2521 แทน, sources: [parl-con-12] }
+  href: /coup/coup-1977
+- id: con-13
+  no: 13
+  name: รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2521
+  start: "1978-12-22"
+  end: "1991-02-23"
+  articles: 206
+  temporary: false
+  ended_by: coup
+  origin: { body: สภานิติบัญญัติแห่งชาติที่มาจากการแต่งตั้งตั้งกรรมาธิการยกร่างและให้ความเห็นชอบ, sources: [parl-con-13] }
+  parliament: { body: สองสภา วุฒิสภามาจากการแต่งตั้ง ไม่เกิน 3 ใน 4 ของสภาผู้แทนราษฎร, sources: [parl-con-13, loc-1976-80] }
+  pm: { body: ไม่ต้องมาจากการเลือกตั้ง, sources: [loc-1976-80, ipu-1979] }
+  ended: { body: รัฐประหาร 23 กุมภาพันธ์ 2534 โดย รสช., sources: [parl-con-13, kpi-coup-2534] }
+  href: /term/kriangsak#constitution-1978
+- id: con-14
+  no: 14
+  name: ธรรมนูญการปกครองราชอาณาจักร พุทธศักราช 2534
+  start: "1991-03-01"
+  end: "1991-12-09"
+  articles: 33
+  temporary: true
+  ended_by: replaced
+  origin: { body: รสช. จัดทำหลังยึดอำนาจ, sources: [parl-con-14] }
+  parliament: { body: ไม่มีการเลือกตั้ง มีสภานิติบัญญัติแห่งชาติจากการแต่งตั้ง 200–300 คน, sources: [parl-con-14] }
+  ended: { body: ประกาศใช้รัฐธรรมนูญ 2534 ฉบับที่สองของปีแทน, sources: [parl-con-14] }
+  href: /coup/coup-1991
+- id: con-15
+  no: 15
+  name: รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2534
+  start: "1991-12-09"
+  end: "1997-10-11"
+  articles: 223
+  temporary: false
+  ended_by: replaced
+  origin: { body: สภานิติบัญญัติแห่งชาติซึ่งตั้งขึ้นหลัง รสช. ยึดอำนาจ พิจารณาและให้ความเห็นชอบ, sources: [parl-con-14, parl-con-15] }
+  parliament: { body: สองสภา วุฒิสภาจากการแต่งตั้ง 270 คน ต่อมาแก้ในปี 2538 เป็น 2 ใน 3 ของสภาผู้แทนราษฎร, sources: [parl-con-15, kpi-senate] }
+  pm: { body: เดิมไม่บังคับให้เป็น ส.ส. แต่หลังเหตุการณ์พฤษภาคม 2535 แก้ให้ต้องเป็น ส.ส., sources: [parl-con-15, kpi-2535-06-10] }
+  ended: { body: ประกาศใช้รัฐธรรมนูญ 2540 แทนตามกระบวนการแก้ไขรัฐธรรมนูญ, sources: [parl-con-15, kpi-2540-10-11] }
+  href: /term/anand-1#constitution-1991
+- id: con-16
+  no: 16
+  name: รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2540
+  start: "1997-10-11"
+  end: "2006-09-19"
+  articles: 336
+  temporary: false
+  ended_by: coup
+  origin: { body: สภาร่างรัฐธรรมนูญ 99 คน เป็นตัวแทนจังหวัด 76 คนและผู้เชี่ยวชาญ 23 คน แล้วรัฐสภาให้ความเห็นชอบ, sources: [parl-con-16, kpi-2540-10-11] }
+  parliament: { body: สองสภา วุฒิสภา 200 คนมาจากการเลือกตั้งเป็นครั้งแรก สภาผู้แทนราษฎร 500 คนเริ่มมีแบบบัญชีรายชื่อ, sources: [parl-con-16, kpi-senate, kpi-2540-10-11] }
+  pm: { body: ต้องเป็น ส.ส., sources: [ilaw-pm-mp, kpi-2535-06-10] }
+  ended: { body: รัฐประหาร 19 กันยายน 2549 โดย คปค., sources: [parl-con-16, kpi-coup-2549] }
+  href: /term/banharn#political-reform-1996
+- id: con-17
+  no: 17
+  name: รัฐธรรมนูญแห่งราชอาณาจักรไทย (ฉบับชั่วคราว) พุทธศักราช 2549
+  start: "2006-10-01"
+  end: "2007-08-24"
+  articles: 39
+  temporary: true
+  ended_by: replaced
+  origin: { body: คปค. จัดทำหลังยึดอำนาจ, sources: [parl-con-17] }
+  parliament: { body: ไม่มีการเลือกตั้ง มีสภานิติบัญญัติแห่งชาติจากการแต่งตั้งไม่เกิน 250 คน, sources: [parl-con-17, kpi-nla] }
+  ended: { body: ประกาศใช้รัฐธรรมนูญ 2550 แทน, sources: [parl-con-17] }
+  href: /coup/coup-2006
+- id: con-18
+  no: 18
+  name: รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2550
+  start: "2007-08-24"
+  end: "2014-05-22"
+  articles: 309
+  temporary: false
+  ended_by: coup
+  origin: { body: สภาร่างรัฐธรรมนูญที่ตั้งขึ้นหลังรัฐประหาร 2549 จัดทำ แล้วผ่านประชามติ 19 สิงหาคม 2550 ด้วยเสียงเห็นชอบ 57.81%, sources: [parl-con-18, kpi-referendum] }
+  parliament: { body: สองสภา วุฒิสภา 150 คน มาจากการเลือกตั้งจังหวัดละ 1 คน ที่เหลือมาจากการสรรหา, sources: [parl-con-18, kpi-senate] }
+  pm: { body: ต้องเป็น ส.ส., sources: [ilaw-pm-mp] }
+  ended: { body: รัฐประหาร 22 พฤษภาคม 2557 โดย คสช. ยกเว้นหมวด 2 ว่าด้วยพระมหากษัตริย์ที่ยังใช้ต่อ, sources: [parl-con-18, kpi-coup-2557] }
+  href: /term/surayud#constitution-2007
+- id: con-19
+  no: 19
+  name: รัฐธรรมนูญแห่งราชอาณาจักรไทย (ฉบับชั่วคราว) พุทธศักราช 2557
+  start: "2014-07-22"
+  end: "2017-04-06"
+  articles: 48
+  temporary: true
+  ended_by: replaced
+  origin: { body: คสช. จัดทำหลังยึดอำนาจ, sources: [parl-con-19, kpi-coup-2557] }
+  parliament: { body: ไม่มีการเลือกตั้ง มีสภานิติบัญญัติแห่งชาติจากการแต่งตั้งไม่เกิน 220 คน แก้เป็นไม่เกิน 250 คนในปี 2559, sources: [parl-con-19] }
+  pm: { body: สภานิติบัญญัติแห่งชาติเป็นผู้ลงมติเลือกพลเอกประยุทธ์ในปี 2557, sources: [kpi-prayut, bangkokpost-prayut-2014] }
+  ended: { body: ประกาศใช้รัฐธรรมนูญ 2560 แทน, sources: [parl-con-19] }
+  note: { body: มาตรา 44 ให้หัวหน้า คสช. ออกคำสั่งที่มีผลทางนิติบัญญัติ บริหาร และตุลาการได้, sources: [kpi-coup-2557] }
+  href: /coup/coup-2014
+- id: con-20
+  no: 20
+  name: รัฐธรรมนูญแห่งราชอาณาจักรไทย พุทธศักราช 2560
+  start: "2017-04-06"
+  end: null
+  articles: 279
+  temporary: false
+  ended_by: current
+  origin: { body: คณะกรรมการร่างรัฐธรรมนูญ 21 คนที่ คสช. ตั้งเป็นผู้ร่าง แล้วผ่านประชามติ 7 สิงหาคม 2559 ด้วยเสียงเห็นชอบ 61.35%, sources: [parl-con-20, kpi-coup-2557] }
+  parliament: { body: สองสภา วุฒิสภาชุดแรก 250 คนมาจากการแต่งตั้งที่ คสช. เสนอ ชุดต่อมาในปี 2567 มี 200 คนจากการเลือกกันเองของผู้สมัคร, sources: [parl-con-20, ilaw-senate-2024] }
+  pm: { body: ไม่ต้องเป็น ส.ส. แต่ต้องอยู่ในรายชื่อไม่เกิน 3 คนที่พรรคเสนอก่อนเลือกตั้ง ใน 5 ปีแรกวุฒิสภาร่วมเลือกด้วย, sources: [ilaw-pm-mp, kpi-cross-bloc] }
+  ended: { body: ยังใช้อยู่ ประชามติ 8 กุมภาพันธ์ 2569 เห็นชอบให้จัดทำรัฐธรรมนูญฉบับใหม่, sources: [thansettakij-referendum, ilaw-referendum] }
+  note: { body: แก้ไข 1 ครั้งในปี 2564 เปลี่ยน ส.ส. เป็นแบบแบ่งเขต 400 คนและบัญชีรายชื่อ 100 คน พร้อมแก้เรื่องบัตรเลือกตั้งและวิธีคำนวณที่นั่ง, sources: [parl-con-20] }
+  href: /term/prayut#constitution-2017

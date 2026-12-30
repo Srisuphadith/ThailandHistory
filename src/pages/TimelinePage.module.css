@@ -1,0 +1,38 @@
+.intro { padding: 28px var(--page) 0; }
+.intro p { margin: 8px 0 0; max-width: 64ch; color: var(--ink-2); }
+.tools { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; padding: 20px var(--page) 0; }
+.toggles { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.toggles label { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; cursor: pointer; }
+.swatch { width: 14px; height: 18px; border-radius: 3px; border: 1px solid var(--rule-strong); background: var(--surface); }
+.swatch.event { background: var(--sunk); }
+.swatch.success { background: var(--red); border-color: var(--red); }
+.swatch.failed { background: var(--yellow); border-color: var(--yellow); }
+.nav { display: flex; gap: 8px; margin-left: auto; }
+.nav button { min-width: 48px; min-height: 44px; }
+.decades { display: flex; flex-wrap: wrap; align-items: center; gap: 0 4px; padding: 8px var(--page) 0; font-size: .9rem; }
+.decades button { background: none; border: 0; padding: 6px 8px; min-height: 36px; cursor: pointer; color: var(--link); font-variant-numeric: tabular-nums; }
+.decades button:hover { text-decoration: underline; }
+.empty { padding: 40px var(--page); }
+.scroller { display: flex; gap: 40px; overflow-x: auto; padding: 12px var(--page) 24px; overscroll-behavior-x: contain; }
+.zone { flex: none; }
+.zone + .zone { border-left: 2px solid var(--rule-strong); padding-left: 24px; }
+.head { position: sticky; left: 0; width: min(560px, calc(100vw - 2 * var(--page))); }
+.head h2 { margin: 0; font-size: 1.15rem; }
+.head p { margin: 0 0 14px; font-size: .9rem; color: var(--ink-2); line-height: 1.55; }
+.zone ol { list-style: none; margin: 0; padding: 0; display: flex; gap: var(--gap); align-items: stretch; }
+.zone li { flex: none; width: 256px; min-height: 360px; scroll-margin-inline: 24px; border-radius: 8px; }
+.zone li.gap { width: 184px; }
+.caution { padding: 0 var(--page); max-width: 78ch; color: var(--ink-2); font-size: .95rem; }
+.indicators { margin: 36px var(--page) 0; padding-top: 8px; border-top: 1px solid var(--rule); }
+.indicators:focus { outline: none; }
+.indicators h2 { margin: 20px 0 4px; }
+.indicators > p { margin: 0; max-width: 78ch; }
+@media (max-width: 480px) { .zone li { width: 236px; } }
+@media (max-width: 700px) {
+  .intro { padding-top: 18px; }
+  .tools { flex-wrap: nowrap; padding-top: 10px; }
+  .toggles { display: grid; gap: 0; }
+  .nav { align-self: flex-end; }
+  .decades { flex-wrap: nowrap; overflow-x: auto; padding-top: 4px; }
+  .decades > * { flex: none; }
+}

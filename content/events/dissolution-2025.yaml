@@ -1,0 +1,28 @@
+id: dissolution-2025
+title: "รัฐบาลเสียงข้างน้อยและการยุบสภา 2568"
+start_date: "2025-09-05"
+end_date: "2025-12-12"
+category: politics
+terms: [anutin]
+aliases: ["พรรคประชาชน", "ข้อตกลง 4 เดือน"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      พรรคประชาชนสนับสนุนอนุทินเป็นนายกรัฐมนตรีโดยไม่ร่วมรัฐบาล มีเงื่อนไขให้ยุบสภาใน 4 เดือนและเดินหน้าแก้รัฐธรรมนูญ
+    sources: [{ id: pbs-anutin-2025 }]
+  - section: what
+    kind: fact
+    body: >-
+      อนุทินได้ 311 เสียงในการลงมติวันที่ 5 กันยายน 2568 ก่อนหน้านั้นรัฐบาลรักษาการของพรรคเพื่อไทยขอยุบสภา แต่คำขอถูกตีกลับ
+    sources: [{ id: pbs-anutin-2025 }]
+  - section: result
+    kind: fact
+    body: >-
+      สภาถูกยุบเมื่อ 12 ธันวาคม 2568 และกำหนดเลือกตั้งวันที่ 8 กุมภาพันธ์ 2569
+    sources: [{ id: hrw-2026 }, { id: nation-dissolution }, { id: thaipbs-dissolution }]
+  - section: result
+    kind: fact
+    body: >-
+      กฎหมายกำหนดให้เลือกตั้งภายใน 45–60 วันหลังยุบสภา กกต. จึงกำหนดวันที่ 8 กุมภาพันธ์ และจัดประชามติเรื่องรัฐธรรมนูญในวันเดียวกัน
+    sources: [{ id: thaipbs-dissolution }, { id: nation-dissolution }, { id: thansettakij-referendum }]

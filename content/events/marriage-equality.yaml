@@ -1,0 +1,32 @@
+id: marriage-equality
+title: "กฎหมายสมรสเท่าเทียม"
+start_date: "2024-09"
+category: policy
+terms: [paetongtarn]
+aliases: ["LGBT", "สมรสเท่าเทียม"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      กฎหมายสมรสเท่าเทียมผ่านขั้นตอนสุดท้ายในเดือนกันยายน 2567 และมีผลบังคับใช้ 23 มกราคม 2568
+    sources: [{ id: hrw-2025 }, { id: ohchr-marriage-2025 }]
+  - section: what
+    kind: fact
+    body: >-
+      กฎหมายให้คู่สมรสทุกเพศมีสิทธิเท่ากันในเรื่องการรักษาพยาบาล ทรัพย์สิน มรดก ภาษี และการรับบุตรบุญธรรม
+    sources: [{ id: ohchr-marriage-2025 }]
+  - section: result
+    kind: fact
+    body: >-
+      ไทยเป็นประเทศแรกในเอเชียตะวันออกเฉียงใต้ที่รับรองการสมรสของคนเพศเดียวกัน
+    sources: [{ id: hrw-2025 }]
+  - section: cause
+    kind: fact
+    body: >-
+      เป็นผลจากการรณรงค์ของกลุ่มผู้มีความหลากหลายทางเพศและภาคประชาสังคมมานานกว่าสิบปี
+    sources: [{ id: ohchr-marriage-2025 }]
+  - section: impact
+    kind: fact
+    body: >-
+      สำนักงานสิทธิมนุษยชนสหประชาชาติระบุว่ายังมีการเลือกปฏิบัติในการจ้างงาน การศึกษา และสาธารณสุข และยังมีอุปสรรคในกฎหมายเรื่องการเป็นบิดามารดา
+    sources: [{ id: ohchr-marriage-2025 }]

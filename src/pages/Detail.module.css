@@ -1,0 +1,27 @@
+.head { display: flex; gap: 20px; align-items: flex-start; }
+.head p, .coupHead p { margin: 4px 0; }
+.coupHead h1 { margin: 6px 0; }
+.red, .yellow { display: inline-block; font-weight: 600; font-size: .9rem; border-radius: 4px; padding: 1px 10px; white-space: nowrap; }
+.red { background: var(--red); color: #fff; }
+.yellow { background: var(--yellow); color: #1c1b19; }
+.people { display: grid; grid-template-columns: repeat(auto-fill, minmax(116px, 1fr)); gap: 16px; margin-top: 20px; }
+.group { display: grid; align-content: start; font-size: .95rem; line-height: 1.5; }
+.stats { display: flex; flex-wrap: wrap; gap: 12px 40px; margin: 0 0 16px; }
+.stats dt { color: var(--ink-2); font-size: .9rem; }
+.stats dd { margin: 0; color: var(--ink-2); font-size: .9rem; }
+.stats dt + dd { color: var(--ink); font-size: 1.6rem; font-weight: 600; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.events { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.events > li { border-bottom: 1px solid var(--rule); }
+.events details { padding: 0 0 4px; scroll-margin-top: 12px; }
+.events details[open] { padding-bottom: 16px; }
+.events summary { padding: 12px 0; list-style: none; display: grid; grid-template-columns: 1fr auto; column-gap: 12px; line-height: 1.5; }
+.events summary::-webkit-details-marker { display: none; }
+.events summary::after { content: '+'; grid-column: 2; grid-row: 1 / 3; align-self: center; font-size: 1.4rem; color: var(--ink-2); }
+.events details[open] summary::after { content: '−'; }
+.events summary h3 { margin: 0; }
+.events summary:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
+.events summary .muted, .events summary > span { font-size: .9rem; }
+.coup { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; padding: 12px 0; color: var(--ink); text-decoration: none; }
+.coup > span:last-child { display: grid; line-height: 1.5; }
+.coup:hover strong { text-decoration: underline; }
+@media (max-width: 480px) { .head { gap: 14px; } }

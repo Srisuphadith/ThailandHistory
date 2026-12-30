@@ -1,0 +1,32 @@
+id: global-crisis-2008
+title: "วิกฤตการเงินโลก"
+start_date: "2008-09"
+end_date: "2009"
+category: external
+featured: true
+terms: [somchai, abhisit]
+aliases: ["แฮมเบอร์เกอร์", "ซับไพรม์"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      GDP โลกโต 2.1% ในปี 2551 และหดตัว 1.3% ในปี 2552 ส่วนไทยโต 1.7% แล้วหดตัว 0.7%
+    sources: [{ id: wb-gdp-growth }]
+  - section: result
+    kind: fact
+    body: >-
+      มาเลเซียหดตัว 1.5% แต่อินโดนีเซียยังโต 4.6% ในปี 2552
+    sources: [{ id: wb-gdp-growth }]
+  - section: impact
+    kind: fact
+    body: >-
+      ปี 2553 ไทยกลับมาโต 7.5% และมาเลเซียโต 7.4%
+    sources: [{ id: wb-gdp-growth }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      ไทยกับมาเลเซียซึ่งพึ่งส่งออกมากหดตัวและฟื้นเกือบเท่ากัน ขณะที่อินโดนีเซียซึ่งมีตลาดในประเทศใหญ่ไม่หดตัว รูปแบบนี้สนับสนุนคำอธิบายว่าแรงกระแทกผ่านการค้าโลก มากกว่าเหตุการเมืองในประเทศ แต่การเทียบเพียง 3 ประเทศไม่ใช่ข้อพิสูจน์
+    sources: [{ id: wb-gdp-growth }]

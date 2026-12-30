@@ -1,0 +1,62 @@
+# การเลือกตั้งทั่วไปทุกครั้ง รวม 2 ครั้งที่เป็นโมฆะ ไม่รวมการเลือกตั้งเพิ่มเติม 5 ส.ค. 2489 และ 5 มิ.ย. 2492
+# first: นายกฯ มาจากพรรคที่ได้ที่นั่งมากสุดหรือไม่ — yes | no | changed (เปลี่ยนระหว่างทาง) | none (ไม่มีผลแยกตามพรรค) | void
+list:
+  - { id: el-1933, date: "1933-11-15", seats: 78, turnout: 41.45, first: none, terms: [phahon], sources: [silpa-elections, kpi-2476-11-02],
+      note: { body: "เลือกทางอ้อมครั้งเดียว ประชาชนเลือกผู้แทนตำบล แล้วผู้แทนตำบลเลือกผู้แทนราษฎร Library of Congress ให้ตัวเลขผู้ใช้สิทธิไม่ถึงร้อยละ 10 ซึ่งต่างจากสถิติในตารางมาก", sources: [silpa-elections, loc-1932] } }
+  - { id: el-1937, date: "1937-11-07", seats: 91, turnout: 40.22, first: none, terms: [phahon], sources: [silpa-elections],
+      note: { body: "ประชาชนเลือกผู้แทนโดยตรงเป็นครั้งแรก", sources: [silpa-elections] } }
+  - { id: el-1938, date: "1938-11-12", seats: 91, turnout: 35.05, first: none, terms: [phibun-1], sources: [silpa-elections, kpi-2481-12-16],
+      note: { body: "พระยาพหลพลพยุหเสนาปฏิเสธที่จะเป็นนายกรัฐมนตรีต่อ หลวงพิบูลสงครามจึงขึ้นดำรงตำแหน่ง", sources: [kpi-2481-12-16] } }
+  - { id: el-1946, date: "1946-01-06", seats: 96, turnout: 32.52, first: none, terms: [khuang-2], sources: [silpa-elections, kpi-2489-01-06, kpi-khuang] }
+  - { id: el-1948, date: "1948-01-29", seats: 99, turnout: 29.5, first: "yes", party: ประชาธิปัตย์, party_seats: 54, terms: [khuang-3], sources: [silpa-elections, kpi-khuang-2491],
+      note: { body: "แหล่งพิมพ์ร้อยละผู้ใช้สิทธิไว้ 26.54 แต่จำนวนคนในแหล่งเดียวกันคือ 2.1 จาก 7.1 ล้านคน คิดได้ราวร้อยละ 29.5 ตารางนี้จึงใช้ค่าที่คำนวณ คณะรัฐประหารบังคับให้ควงลาออกในเดือนเมษายนปีเดียวกัน", sources: [silpa-elections, kpi-2491-04-06] } }
+  - { id: el-1952, date: "1952-02-26", seats: 123, turnout: 38.95, first: none, terms: [phibun-2], sources: [silpa-elections, loc-1951],
+      note: { body: "จัดหลังรัฐประหาร 2494 สมาชิกสภาอีกครึ่งหนึ่งมาจากการแต่งตั้ง", sources: [silpa-elections, loc-1951] } }
+  - { id: el-1957-02, date: "1957-02-26", seats: 160, turnout: 57.5, first: "yes", party: เสรีมนังคศิลา, party_seats: 86, terms: [phibun-2], sources: [kpi-2500-02-26, silpa-elections],
+      note: { body: "ถูกกล่าวหาว่าโกงการเลือกตั้งและมีการประท้วง ก่อนเกิดรัฐประหารในเดือนกันยายน", sources: [kpi-2500-02-26, loc-1957] } }
+  - { id: el-1957-12, date: "1957-12-15", seats: 160, turnout: 44.07, first: "no", party: สหภูมิ, party_seats: 44, terms: [thanom-1958], sources: [kpi-2500-12-15, silpa-elections, kpi-2501-01-01],
+      note: { body: "หลังเลือกตั้ง จอมพลสฤษดิ์ตั้งพรรคชาติสังคมรวม ส.ส. หลายกลุ่ม และเลือกพลโทถนอมเป็นนายกรัฐมนตรี สถาบันพระปกเกล้าให้ผู้ใช้สิทธิร้อยละ 40.10 ต่างจากในตาราง", sources: [kpi-2501-01-01, kpi-2500-12-15] } }
+  - { id: el-1969, date: "1969-02-10", seats: 219, turnout: 49.16, first: "yes", party: สหประชาไทย, party_seats: 75, terms: [thanom-1], sources: [silpa-elections, ipu-1969, loc-1963-71],
+      note: { body: "ห่างจากครั้งก่อน 11 ปี", sources: [silpa-elections] } }
+  - { id: el-1975, date: "1975-01-26", seats: 269, turnout: 47.17, first: changed, party: ประชาธิปัตย์, party_seats: 72, terms: [seni-1, kukrit], sources: [silpa-elections, ipu-1975, loc-1973-77],
+      note: { body: "เสนีย์ ปราโมช จากพรรคอันดับหนึ่งตั้งรัฐบาลก่อนแต่ไม่ได้รับความไว้วางใจ คึกฤทธิ์ ปราโมช จากพรรคกิจสังคมซึ่งมี 18 ที่นั่งจึงตั้งรัฐบาลผสมแทน", sources: [kpi-2518-03-06, kpi-2518-03-14, loc-1973-77] } }
+  - { id: el-1976, date: "1976-04-04", seats: 279, turnout: 43.99, first: "yes", party: ประชาธิปัตย์, party_seats: 114, terms: [seni-2], sources: [silpa-elections, ipu-1976, kpi-2519-04-04] }
+  - { id: el-1979, date: "1979-04-22", seats: 301, turnout: 43.9, first: "no", party: กิจสังคม, party_seats: 82, terms: [kriangsak], sources: [silpa-elections, ipu-1979, kpi-2522-04-22],
+      note: { body: "พลเอกเกรียงศักดิ์เป็นนายกรัฐมนตรีต่อโดยได้เสียงสนับสนุนจากวุฒิสภาที่มาจากการแต่งตั้ง", sources: [kpi-2522-04-22] } }
+  - { id: el-1983, date: "1983-04-18", seats: 324, turnout: 50.76, first: "no", party: กิจสังคม, party_seats: 92, terms: [prem], sources: [silpa-elections, ipu-1983],
+      note: { body: "พรรคกิจสังคมร่วมรัฐบาล แต่นายกรัฐมนตรีคือพลเอกเปรมซึ่งไม่ได้ลงเลือกตั้ง", sources: [ipu-1983, kpi-half-democracy] } }
+  - { id: el-1986, date: "1986-07-27", seats: 347, turnout: 61.43, first: "no", party: ประชาธิปัตย์, party_seats: 100, terms: [prem], sources: [silpa-elections, ipu-1986],
+      note: { body: "พรรคประชาธิปัตย์ร่วมรัฐบาลผสม และพลเอกเปรมได้รับแต่งตั้งเป็นนายกรัฐมนตรีอีกครั้ง", sources: [ipu-1986] } }
+  - { id: el-1988, date: "1988-07-24", seats: 357, turnout: 63.56, first: "yes", party: ชาติไทย, party_seats: 87, terms: [chatichai], sources: [silpa-elections, ipu-1988],
+      note: { body: "พลเอกเปรมไม่รับตำแหน่งต่อ พลเอกชาติชาย หัวหน้าพรรคอันดับหนึ่งจึงได้เป็นนายกรัฐมนตรี", sources: [ipu-1988] } }
+  - { id: el-1992-03, date: "1992-03-22", seats: 360, turnout: 59.35, first: "no", party: สามัคคีธรรม, party_seats: 79, terms: [suchinda], sources: [silpa-elections, ipu-1992-03],
+      note: { body: "ณรงค์ วงศ์วรรณ จากพรรคอันดับหนึ่งถูกเสนอชื่อก่อน แล้วเปลี่ยนเป็นพลเอกสุจินดาซึ่งไม่ได้ลงเลือกตั้ง นำไปสู่การประท้วงในเดือนพฤษภาคม", sources: [kpi-2535-04-07, ipu-1992-03] } }
+  - { id: el-1992-09, date: "1992-09-13", seats: 360, turnout: 61.59, first: "yes", party: ประชาธิปัตย์, party_seats: 79, terms: [chuan-1], sources: [silpa-elections, ipu-1992] }
+  - { id: el-1995, date: "1995-07-02", seats: 391, turnout: 62.04, first: "yes", party: ชาติไทย, party_seats: 92, terms: [banharn], sources: [silpa-elections, ipu-1995] }
+  - { id: el-1996, date: "1996-11-17", seats: 393, turnout: 62.42, first: "yes", party: ความหวังใหม่, party_seats: 125, terms: [chavalit], sources: [silpa-elections, ipu-1996],
+      note: { body: "พรรคประชาธิปัตย์ได้ 123 ที่นั่ง ห่างเพียง 2 ที่นั่ง และกลับมาตั้งรัฐบาลในเดือนพฤศจิกายน 2540 โดยไม่มีการเลือกตั้งใหม่", sources: [ipu-1996, kpi-cobra] } }
+  - { id: el-2001, date: "2001-01-06", seats: 500, turnout: 69.94, first: "yes", party: ไทยรักไทย, party_seats: 248, terms: [thaksin], sources: [kpi-2544-01-06, silpa-elections, ipu-2001] }
+  - { id: el-2005, date: "2005-02-06", seats: 500, turnout: 72.56, first: "yes", party: ไทยรักไทย, party_seats: 377, terms: [thaksin], sources: [silpa-elections, ipu-2005, thaipbs-27-elections] }
+  - { id: el-2006, date: "2006-04-02", first: void, terms: [], sources: [kpi-coup-2549, abc-2006],
+      note: { body: "พรรคฝ่ายค้านหลักไม่ส่งผู้สมัคร ศาลรัฐธรรมนูญตัดสินให้เป็นโมฆะ และเกิดรัฐประหารก่อนมีการเลือกตั้งใหม่", sources: [kpi-coup-2549, abc-2006, kpi-abhisit] } }
+  - { id: el-2007, date: "2007-12-23", seats: 480, turnout: 74.45, first: "yes", party: พลังประชาชน, party_seats: 233, terms: [samak], sources: [ipu-2007, kpi-samak],
+      note: { body: "หลังศาลยุบพรรคพลังประชาชน อภิสิทธิ์ เวชชาชีวะ จากพรรคประชาธิปัตย์ซึ่งได้อันดับสองขึ้นเป็นนายกรัฐมนตรีในเดือนธันวาคม 2551 โดยไม่มีการเลือกตั้งใหม่", sources: [kpi-abhisit, ipu-2007] } }
+  - { id: el-2011, date: "2011-07-03", seats: 500, turnout: 75.03, first: "yes", party: เพื่อไทย, party_seats: 265, terms: [yingluck], sources: [kpi-2554-07-03, silpa-elections, ipu-2011] }
+  - { id: el-2014, date: "2014-02-02", first: void, terms: [], sources: [kpi-yingluck, kpi-coup-2557],
+      note: { body: "หลายเขตจัดการเลือกตั้งไม่ได้ ศาลรัฐธรรมนูญตัดสินให้เป็นโมฆะ และเกิดรัฐประหารในเดือนพฤษภาคม", sources: [kpi-yingluck, kpi-coup-2557] } }
+  - { id: el-2019, date: "2019-03-24", seats: 500, turnout: 74.87, first: "no", party: เพื่อไทย, party_seats: 136, terms: [prayut], sources: [ect-2562, thaipbs-27-elections, kpi-cross-bloc],
+      note: { body: "พรรคพลังประชารัฐรวมเสียงจากพรรคอื่นตั้งรัฐบาล และรัฐสภาซึ่งรวมวุฒิสภาแต่งตั้ง 250 คนเลือกพลเอกประยุทธ์", sources: [thaipbs-27-elections, aj-prayut-2019] } }
+  - { id: el-2023, date: "2023-05-14", seats: 500, turnout: 75.71, first: "no", party: ก้าวไกล, party_seats: 151, terms: [srettha], sources: [ect-2566, kpi-cross-bloc],
+      note: { body: "พิธา ลิ้มเจริญรัตน์ ได้ 324 เสียงจากที่ต้องใช้ 376 เสียงในรัฐสภา พรรคเพื่อไทยจึงรวมกับพรรคจากขั้วเดิมตั้งรัฐบาล", sources: [kpi-cross-bloc] } }
+  - { id: el-2026, date: "2026-02-08", seats: 500, turnout: 71.42, first: "yes", party: ภูมิใจไทย, party_seats: 192, terms: [anutin], sources: [thaipbs-turnout-2026, thaipbs-2026, nation-seats-2026],
+      note: { body: "ผู้ใช้สิทธิเป็นตัวเลขที่ กกต. สรุปเมื่อ 27 กุมภาพันธ์ 2569 ยังไม่รวมหน่วยที่เลือกตั้งใหม่และนับคะแนนใหม่", sources: [thaipbs-turnout-2026] } }
+systems:
+  - { when: "2476", body: เลือกทางอ้อมผ่านผู้แทนตำบล, sources: [silpa-elections] }
+  - { when: "2480–2489", body: เลือกโดยตรง แบ่งเขต เขตละ 1 คน, sources: [silpa-elections] }
+  - { when: "2491–2512", body: ใช้จังหวัดเป็นเขต จำนวนผู้แทนต่อเขตขึ้นกับประชากร, sources: [silpa-elections] }
+  - { when: "2518–2539", body: แบ่งเขตเรียงเบอร์ เขตหนึ่งมีผู้แทนได้หลายคน ส่วนใหญ่ไม่เกิน 3 คน, sources: [silpa-elections] }
+  - { when: "2544–2548", body: แบ่งเขต เขตละ 1 คน รวม 400 คน และเริ่มมีบัญชีรายชื่อ 100 คน พรรคต้องได้คะแนนบัญชีรายชื่ออย่างน้อยร้อยละ 5, sources: [parl-con-16, kpi-2544-01-06] }
+  - { when: "2550", body: แบ่งเขต เขตละไม่เกิน 3 คน รวม 400 คน และแบบสัดส่วน 80 คนจาก 8 กลุ่มพื้นที่, sources: [parl-con-18, kpi-2554-07-03] }
+  - { when: "2554", body: แบ่งเขต เขตละ 1 คน รวม 375 คน และบัญชีรายชื่อ 125 คนใช้ทั้งประเทศเป็นเขตเดียว, sources: [parl-con-18, kpi-2554-07-03] }
+  - { when: "2562", body: แบบจัดสรรปันส่วนผสม แบ่งเขต 350 คนและบัญชีรายชื่อ 150 คน, sources: [parl-con-20, kpi-coup-2557] }
+  - { when: "ตั้งแต่ 2566", body: แบ่งเขต 400 คนและบัญชีรายชื่อ 100 คน, sources: [parl-con-20] }

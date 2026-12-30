@@ -1,0 +1,46 @@
+id: thaksin-populism
+title: "นโยบายสามสิบบาท กองทุนหมู่บ้าน และ OTOP"
+start_date: "2001"
+end_date: "2006"
+category: policy
+terms: [thaksin]
+aliases: ["30 บาทรักษาทุกโรค", "บัตรทอง", "ประชานิยม", "หนึ่งตำบล หนึ่งผลิตภัณฑ์", "พักหนี้เกษตรกร"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      รัฐบาลใช้นโยบาย 30 บาทรักษาทุกโรค กองทุนหมู่บ้าน OTOP และพักหนี้เกษตรกร
+    sources: [{ id: kpi-populism }, { id: kpi-thaksin }, { id: suehiro-2014 }]
+  - section: what
+    kind: fact
+    body: >-
+      กองทุนหมู่บ้านให้เงินทุนหมู่บ้านละ 1 ล้านบาท เกษตรกรรายย่อยพักหนี้ได้ 3 ปี และมีโครงการอื่น เช่น ธนาคารประชาชน บ้านเอื้ออาทร และบรรษัทบริหารสินทรัพย์ไทยสำหรับแก้หนี้เสีย
+    sources: [{ id: kpi-thaksin }, { id: kpi-thaksinomics }]
+  - section: cause
+    kind: fact
+    body: >-
+      มุ่งลดรายจ่าย เพิ่มรายได้ และเปิดแหล่งทุนให้คนชนบทและผู้มีรายได้น้อย ตามที่หาเสียงไว้
+    sources: [{ id: kpi-populism }, { id: kpi-thaksinomics }]
+  - section: result
+    kind: fact
+    body: >-
+      ได้คะแนนนิยมสูงจนได้รับเลือกตั้งสมัยที่สอง
+    sources: [{ id: kpi-populism }, { id: suehiro-2014 }, { id: ipu-2005 }]
+  - section: impact
+    kind: fact
+    body: >-
+      นักวิชาการถกเถียงว่านโยบายช่วยการเข้าถึงบริการ แต่อาจสร้างภาระการคลังและการพึ่งพารัฐ
+    sources: [{ id: kpi-populism }, { id: kpi-thaksinomics }]
+  - section: impact
+    kind: fact
+    body: >-
+      คำว่าประชานิยมเริ่มใช้เรียกนโยบายลักษณะนี้ในสื่อและวงวิชาการไทยตั้งแต่ราวต้นปี 2544
+    sources: [{ id: kpi-populism }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      หลักประกันสุขภาพอยู่ต่อข้ามหลายรัฐบาล จึงเป็นนโยบายที่ส่งผลยาวกว่าอายุรัฐบาล ส่วนผลต่อการเติบโตแยกยาก เพราะ GDP 7.2% ในปี 2546 เกิดในช่วงที่การค้าโลกฟื้นและฐานหลังวิกฤตยังต่ำ
+    sources: [{ id: kpi-populism }, { id: kpi-surayud }, { id: wb-gdp-growth }]

@@ -1,0 +1,43 @@
+id: surayud
+person: surayud
+start_date: "2006-10-01"
+end_date: "2008-01-29"
+claims:
+  - section: entry
+    kind: fact
+    body: >-
+      เป็นนายกรัฐมนตรีวันที่ 1 ตุลาคม 2549 หลังการยึดอำนาจ เดิมเป็นอดีตผู้บัญชาการทหารบกและองคมนตรี
+    sources: [{ id: kpi-surayud }, { id: bbc-timeline }]
+  - section: summary
+    kind: fact
+    body: >-
+      รัฐบาลมีภารกิจจัดทำรัฐธรรมนูญใหม่และจัดการเลือกตั้ง ซึ่งมีขึ้นวันที่ 23 ธันวาคม 2550
+    sources: [{ id: kpi-surayud }, { id: hrw-2008 }]
+  - section: summary
+    kind: fact
+    body: >-
+      นโยบายของรัฐบาลรวมถึงเปลี่ยนโครงการ 30 บาทเป็นรักษาฟรี ยกเลิกหวยบนดิน และจำกัดเวลาโฆษณาเครื่องดื่มแอลกอฮอล์
+    sources: [{ id: kpi-surayud }]
+  - section: summary
+    kind: fact
+    body: >-
+      กล่าวขอโทษต่อเหตุการณ์ตากใบในนามรัฐ และตั้งคณะกรรมการตรวจสอบการเสียชีวิตในสงครามยาเสพติดปี 2546
+    sources: [{ id: hrw-takbai-2024 }, { id: kpi-surayud }]
+  - section: summary
+    kind: fact
+    body: >-
+      Human Rights Watch รายงานว่ากฎอัยการศึกยังใช้ในหลายจังหวัด และมีการปิดกั้นสื่อและเว็บไซต์ที่วิจารณ์ทหารในช่วงนี้
+    sources: [{ id: hrw-2008 }]
+  - section: exit
+    kind: fact
+    body: >-
+      พ้นตำแหน่งเมื่อรัฐบาลจากการเลือกตั้งเข้ารับหน้าที่
+    sources: [{ id: bbc-timeline }, { id: ipu-2007 }, { id: gov-pm-3 }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      GDP โต 5.4% ในปี 2550 สูงกว่า 5.0% ในปี 2549 ทั้งที่มีรัฐประหารและมาตรการเงินทุนที่ทำให้หุ้นตกแรง ตัวเลขรวมอาจได้แรงหนุนจากส่งออกในช่วงที่โลกโต 4.4% การเทียบก่อน–หลังจึงไม่ได้บอกว่ารัฐประหารไม่มีต้นทุน
+    sources: [{ id: wb-gdp-growth }, { id: taipeitimes-2006 }]

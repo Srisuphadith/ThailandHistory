@@ -1,0 +1,52 @@
+id: indochina-war
+title: "สงครามอินโดจีน"
+start_date: "1940"
+end_date: "1941-03"
+category: external
+featured: true
+terms: [phibun-1]
+aliases: ["กรณีพิพาทอินโดจีน", "สงครามไทย–ฝรั่งเศส", "Franco-Thai War"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      ไทยสู้รบกับอินโดจีนของฝรั่งเศสตามแนวชายแดนตะวันออก ตั้งแต่ปลายปี 2483 ถึงต้นปี 2484
+    sources: [{ id: loc-ww2 }, { id: kpi-2481-12-16 }]
+  - section: what
+    kind: fact
+    body: >-
+      ฝรั่งเศสทิ้งระเบิดนครพนมในเดือนพฤศจิกายน 2483 และโจมตีทางอรัญประเทศ ฝ่ายไทยส่งทหารเข้าไปทางกัมพูชา
+    sources: [{ id: kpi-phibun }]
+  - section: cause
+    kind: fact
+    body: >-
+      รัฐบาลเรียกร้องดินแดนในลาวและกัมพูชาที่เคยอยู่ใต้อำนาจของไทย
+    sources: [{ id: loc-phibun }]
+  - section: cause
+    kind: fact
+    body: >-
+      ข้อพิพาทอีกส่วนหนึ่งคือการใช้ร่องน้ำลึกในแม่น้ำโขงเป็นเส้นเขตแดน ซึ่งฝรั่งเศสไม่ยอมตกลง
+    sources: [{ id: kpi-phibun }]
+  - section: result
+    kind: fact
+    body: >-
+      ญี่ปุ่นเข้ามาไกล่เกลี่ย และฝรั่งเศสยอมยกดินแดน 54,000 ตารางกิโลเมตรในลาว กับพื้นที่ส่วนใหญ่ของพระตะบองให้ไทยในเดือนมีนาคม 2484
+    sources: [{ id: loc-ww2 }, { id: kpi-2481-12-16 }]
+  - section: result
+    kind: fact
+    body: >-
+      ลงนามอนุสัญญาสันติภาพที่กรุงโตเกียวเมื่อ 9 พฤษภาคม 2484 และความสำเร็จนี้ทำให้หลวงพิบูลสงครามได้รับความนิยมมากขึ้น
+    sources: [{ id: kpi-phibun }, { id: loc-ww2 }]
+  - section: impact
+    kind: fact
+    body: >-
+      หลังสงครามโลก ฝรั่งเศสไม่ยอมให้ไทยเข้าสหประชาชาติจนกว่าจะคืนดินแดนเหล่านี้
+    sources: [{ id: loc-1944-47 }, { id: frus-1946 }]
+  - section: impact
+    kind: analysis
+    confidence: medium
+    model: claude-opus-5-6
+    analyzed_at: "2026-12-30"
+    body: >-
+      ผลของสงครามทำให้คะแนนนิยมของรัฐบาลเพิ่มขึ้น แต่ก็ทำให้ไทยพึ่งพาญี่ปุ่นมากขึ้น ดินแดนที่ได้มาขึ้นกับดุลอำนาจในช่วงสงครามโลก จึงรักษาไว้ไม่ได้เมื่อญี่ปุ่นแพ้
+    sources: [{ id: loc-ww2 }, { id: loc-1944-47 }]

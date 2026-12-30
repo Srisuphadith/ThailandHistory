@@ -1,0 +1,33 @@
+id: sor-por-kor-4-01
+title: "กรณี ส.ป.ก. 4-01"
+start_date: "1994-11-19"
+end_date: "1995-05-19"
+category: politics
+terms: [chuan-1]
+aliases: ["สปก. 4-01", "ปฏิรูปที่ดิน", "ภูเก็ต"]
+claims:
+  - section: what
+    kind: fact
+    body: >-
+      มีการแจกเอกสารสิทธิ ส.ป.ก. 4-01 ในภูเก็ต สถาบันพระปกเกล้าระบุผู้รับ 486 ราย รวมผู้มีฐานะ 10 ตระกูล ส่วนไทยรัฐระบุ 489 ราย และ 11 ตระกูล
+    sources: [{ id: kpi-chuan }, { id: thairath-spk }]
+  - section: cause
+    kind: fact
+    body: >-
+      ฝ่ายค้านกล่าวหาว่าที่ดินสำหรับเกษตรกรตกถึงคนรวยและผู้ใกล้ชิดพรรคการเมือง
+    sources: [{ id: kpi-chuan }, { id: kpi-2538-05-19 }, { id: workpoint-spk }, { id: ipu-1995 }]
+  - section: cause
+    kind: fact
+    body: >-
+      ส.ป.ก. 4-01 เป็นเอกสารสิทธิให้เกษตรกรไร้ที่ดินเข้าทำกินในเขตปฏิรูปที่ดิน จึงเกิดคำถามเมื่อผู้รับบางรายมีฐานะดี
+    sources: [{ id: kpi-chuan }]
+  - section: result
+    kind: fact
+    body: >-
+      สุเทพ เทือกสุบรรณ รัฐมนตรีช่วยว่าการกระทรวงเกษตรฯ ลาออกในเดือนธันวาคม 2537 ต่อมารัฐบาลยุบสภาเมื่อ 19 พฤษภาคม 2538 ก่อนลงมติไม่ไว้วางใจ
+    sources: [{ id: kpi-chuan }, { id: kpi-2538-05-19 }, { id: thairath-spk }, { id: workpoint-spk }, { id: ipu-1995 }]
+  - section: impact
+    kind: fact
+    body: >-
+      พรรคชาติไทยชนะการเลือกตั้งวันที่ 2 กรกฎาคม 2538 และบรรหาร ศิลปอาชา เป็นนายกรัฐมนตรี
+    sources: [{ id: kpi-2538-07-13 }, { id: ipu-1995 }]
